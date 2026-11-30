@@ -10,9 +10,11 @@ import json
 import time
 import urllib.parse
 import xml.etree.ElementTree as ET
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
-from fetch_news import POLITICAL_RE, fetch, is_positive, normalize, read_feed
+from fetch_news import (
+    MAX_AGE_DAYS, POLITICAL_RE, fetch, is_positive, normalize, parse_date, read_feed,
+)
 
 STATES = [
     "Alabama", "Alaska", "Arizona", "Arkansas", "California", "Colorado",
@@ -29,6 +31,8 @@ STATES = [
 
 MAX_PER_STATE = 10
 PAUSE_SECONDS = 1.5          # wait between requests to be polite
+MAX_TRIES = 3                # tries per state before giving up
+RETRY_SECONDS = 5            # wait before trying again
 OUTPUT_FILE = "local.json"
 
 # Words added to the search so the results lean positive.
@@ -53,17 +57,55 @@ def split_source(title):
     return title, "Google News"
 
 
+def read_state(state):
+    """Return the feed items for a state, or None if every try fails."""
+    for attempt in range(MAX_TRIES):
+        if attempt:
+            print("  trying again...")
+            time.sleep(RETRY_SECONDS)
+        data = fetch(feed_url(state))
+        if data is None:
+            continue
+        try:
+            items = read_feed(data)
+        except ET.ParseError:
+            print("  feed could not be read")
+            continue
+        if items:
+            return items
+        print("  feed was empty")
+    return None
+
+
+def load_previous():
+    """Return the states saved by the last run, or {} if there are none."""
+    try:
+        with open(OUTPUT_FILE, encoding="utf-8") as file:
+            return json.load(file).get("states", {})
+    except (OSError, ValueError, AttributeError):
+        return {}
+
+
+def still_good(story, cutoff):
+    """True if a story from the last run is recent and passes the filters."""
+    date = parse_date(story["published"])
+    if date is None or date < cutoff:
+        return False
+    return is_positive(story["title"]) and not POLITICAL_RE.search(story["title"])
+
+
 def main():
+    previous = load_previous()
+    cutoff = datetime.now(timezone.utc) - timedelta(days=MAX_AGE_DAYS)
     result = {}
     for state in STATES:
         print(f"Reading {state}...")
-        data = fetch(feed_url(state))
-        stories = []
-        if data is not None:
-            try:
-                items = read_feed(data)
-            except ET.ParseError:
-                items = []
+        items = read_state(state)
+        if items is None:
+            stories = [s for s in previous.get(state, []) if still_good(s, cutoff)]
+            print("  feed failed, keeping stories from the last run")
+        else:
+            stories = []
             seen = set()
             for raw_title, link, date in items:
                 title, source = split_source(raw_title)
