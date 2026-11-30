@@ -3,46 +3,97 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Uplifting news from around the world and from your state, updated daily.">
 <title>Good News Daily</title>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#EAF4FB; --surface:#FFFFFF; --ink:#12263A; --muted:#4F6579; --line:#C9DDEC;
-  --sun:#FFC83D; --sun-ink:#12263A; --accent:#0B6BA8;
+  --bg:#EEF6FB; --surface:#FFFFFF; --ink:#10253A; --muted:#51677B; --line:#D3E3EF;
+  --sun:#FFC83D; --sun-ink:#10253A; --sky:#CFE6F5; --accent:#0B6BA8; --hover:#E3F0F9;
   --head:"Bricolage Grotesque","Trebuchet MS",system-ui,sans-serif;
   --body:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
 }
 @media (prefers-color-scheme:dark){
-  :root{--bg:#0E1B28;--surface:#16293A;--ink:#EAF4FB;--muted:#9DB6C9;--line:#264058;--accent:#6CC0F2;color-scheme:dark}
+  :root{--bg:#0D1A27;--surface:#15283A;--ink:#EAF4FB;--muted:#9CB5C8;--line:#243D54;--sky:#1B3A55;--accent:#6CC0F2;--hover:#1A3248;color-scheme:dark}
 }
 *{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);line-height:1.55;
   padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}
-main{max-width:680px;margin:0 auto;padding:28px 18px 56px}
-h1{font-family:var(--head);font-weight:800;font-size:clamp(2rem,8vw,3rem);line-height:1.05;margin:0 0 6px;letter-spacing:-.02em}
-.date{color:var(--muted);margin:0 0 22px}
-a{color:inherit}
+main{max-width:680px;margin:0 auto;padding:0 18px 56px}
+
+/* Header: the sun rises behind the title */
+.masthead{position:relative;overflow:hidden;padding:34px 0 22px}
+.masthead .sun{position:absolute;right:-18px;top:14px;width:150px;height:90px;pointer-events:none;z-index:0}
+.masthead .sun svg{display:block;width:100%;height:100%}
+.sun-rise{transform-origin:100px 120px;animation:rise 1.1s cubic-bezier(.2,.8,.2,1) both}
+@keyframes rise{from{transform:translateY(58px)}to{transform:translateY(0)}}
+h1{position:relative;z-index:1;font-family:var(--head);font-weight:800;font-size:clamp(2.3rem,10vw,3.4rem);
+  line-height:1;margin:0 0 10px;letter-spacing:-.03em;max-width:5.6em}
+.date{position:relative;color:var(--muted);margin:0;font-size:1rem}
+
+/* Tabs */
+.tabs{display:flex;gap:4px;padding:4px;background:var(--sky);border-radius:999px;width:max-content;max-width:100%;margin:6px 0 16px}
+.tabs button{font:inherit;font-weight:600;padding:9px 20px;border-radius:999px;border:0;background:transparent;color:var(--ink);cursor:pointer;min-height:44px}
+.tabs button[aria-pressed="true"]{background:var(--sun);color:var(--sun-ink)}
 a:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
-.tabs{display:flex;gap:8px;margin-bottom:14px}
-.tabs button{font:inherit;font-weight:600;padding:9px 18px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
-.tabs button[aria-pressed="true"]{background:var(--sun);color:var(--sun-ink);border-color:var(--sun)}
-.place{margin:0 0 14px}
-.place label{margin-right:8px;color:var(--muted)}
-.place select{font:inherit;padding:8px 10px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--ink);max-width:100%}
-.lead{background:var(--sun);color:var(--sun-ink);border-radius:18px;padding:24px 22px;margin-bottom:8px}
-.lead h2{font-family:var(--head);font-size:clamp(1.4rem,6vw,1.9rem);line-height:1.2;margin:0 0 8px}
-.story{padding:16px 2px;border-bottom:1px solid var(--line)}
-.story h3{font-family:var(--head);font-size:1.15rem;line-height:1.3;margin:0 0 4px}
-.src{font-size:.85rem;color:var(--muted);margin:0}
-.lead .src{color:inherit;opacity:.8}
-.msg{color:var(--muted)}
-footer{margin-top:26px;color:var(--muted);font-size:.85rem}
+
+/* State picker */
+.place{margin:0 0 16px}
+.place label{display:block;color:var(--muted);font-size:.9rem;margin-bottom:6px}
+.place select{font:inherit;font-size:1rem;width:100%;max-width:320px;min-height:46px;padding:9px 12px;border-radius:12px;border:1px solid var(--line);background:var(--surface);color:var(--ink)}
+
+/* Stories */
+.lead{position:relative;background:var(--sun);color:var(--sun-ink);border-radius:20px;padding:26px 22px 22px;margin-bottom:10px}
+.lead h2{font-family:var(--head);font-weight:700;font-size:clamp(1.5rem,6.4vw,2.1rem);line-height:1.15;margin:0 0 14px;letter-spacing:-.015em}
+.story{position:relative;padding:18px 12px;margin:0 -12px;border-radius:14px}
+.story + .story::before{content:"";position:absolute;top:0;left:12px;right:12px;height:1px;background:var(--line)}
+.story h3{font-family:var(--head);font-weight:600;font-size:1.2rem;line-height:1.28;margin:0 0 6px}
+.story:hover{background:var(--hover)}
+.story:focus-within{outline:3px solid var(--accent);outline-offset:-3px}
+.lead:focus-within{outline:3px solid var(--accent);outline-offset:3px}
+.lead a:focus-visible,.story a:focus-visible{outline:none}
+.card a{color:inherit;text-decoration:none}
+.card a::after{content:"";position:absolute;inset:0}
+.meta{display:flex;flex-wrap:wrap;gap:2px 14px;font-size:.88rem;color:var(--muted)}
+.meta .name{font-weight:600}
+.lead .meta{color:inherit;opacity:.8}
+
+.msg{color:var(--muted);padding:10px 0}
+.skel{height:76px;border-radius:14px;background:var(--sky);margin-bottom:12px;animation:pulse 1.4s ease-in-out infinite}
+.skel.big{height:150px;border-radius:20px}
+@keyframes pulse{50%{opacity:.5}}
+
+footer{margin-top:30px;color:var(--muted);font-size:.85rem}
+footer p{margin:0 0 4px}
+
+@media (prefers-reduced-motion:reduce){
+  .sun-rise,.skel{animation:none}
+}
 </style>
 </head>
 <body>
 <main>
-  <h1>Good News Daily</h1>
-  <p class="date" id="date"></p>
+  <header class="masthead">
+    <div class="sun" aria-hidden="true">
+      <svg viewBox="0 0 200 120" xmlns="http://www.w3.org/2000/svg">
+        <g class="sun-rise">
+          <g stroke="#FFC83D" stroke-width="6" stroke-linecap="round">
+            <line x1="100" y1="12" x2="100" y2="2"/>
+            <line x1="52" y1="26" x2="45" y2="18"/>
+            <line x1="148" y1="26" x2="155" y2="18"/>
+            <line x1="22" y1="62" x2="12" y2="58"/>
+            <line x1="178" y1="62" x2="188" y2="58"/>
+          </g>
+          <circle cx="100" cy="120" r="84" fill="#FFC83D"/>
+        </g>
+      </svg>
+    </div>
+    <h1>Good News Daily</h1>
+    <p class="date" id="date"></p>
+  </header>
 
   <div class="tabs" role="group" aria-label="News area">
     <button id="tab-global" aria-pressed="true">Global</button>
@@ -54,8 +105,12 @@ footer{margin-top:26px;color:var(--muted);font-size:.85rem}
     <select id="state"><option value="">Choose a state</option></select>
   </div>
 
-  <div id="list" aria-live="polite"><p class="msg">Loading today's good news...</p></div>
-  <footer id="foot"></footer>
+  <div id="list" aria-live="polite"></div>
+
+  <footer>
+    <p id="foot"></p>
+    <p>Headlines link to the original publishers.</p>
+  </footer>
 </main>
 
 <script>
@@ -73,8 +128,19 @@ function el(tag, cls, text){
   return e;
 }
 
+const rtf = new Intl.RelativeTimeFormat(undefined, {numeric:"auto"});
+function ago(iso){
+  if (!iso) return "";
+  const t = new Date(iso).getTime();
+  if (isNaN(t)) return "";
+  const secs = Math.min(0, Math.round((t - Date.now()) / 1000));
+  if (secs > -3600) return rtf.format(Math.round(secs / 60), "minute");
+  if (secs > -86400) return rtf.format(Math.round(secs / 3600), "hour");
+  return rtf.format(Math.round(secs / 86400), "day");
+}
+
 function card(story, isLead){
-  const box = el(isLead ? "div" : "article", isLead ? "lead" : "story");
+  const box = el(isLead ? "div" : "article", "card " + (isLead ? "lead" : "story"));
   const h = el(isLead ? "h2" : "h3");
   const a = el("a", "", story.title);
   if (story.link && story.link.startsWith("https://")) {
@@ -82,8 +148,18 @@ function card(story, isLead){
   }
   h.appendChild(a);
   box.appendChild(h);
-  box.appendChild(el("p", "src", story.source));
+  const meta = el("div", "meta");
+  meta.appendChild(el("span", "name", story.source));
+  const when = ago(story.published);
+  if (when) meta.appendChild(el("span", "", when));
+  box.appendChild(meta);
   return box;
+}
+
+function skeleton(){
+  list.textContent = "";
+  list.appendChild(el("div", "skel big"));
+  for (let i = 0; i < 4; i++) list.appendChild(el("div", "skel"));
 }
 
 function showStories(stories, emptyText){
@@ -98,7 +174,7 @@ function setUpdated(iso){
 
 function showGlobal(){
   $("place").hidden = true;
-  if (!globalData) { list.textContent = "Loading..."; return; }
+  if (!globalData) { skeleton(); return; }
   showStories(globalData.stories || [], "No stories yet today. Check back soon.");
   setUpdated(globalData.updated);
 }
@@ -106,10 +182,11 @@ function showGlobal(){
 function showLocal(){
   $("place").hidden = false;
   const state = $("state").value;
-  if (!localData) { list.textContent = "Loading state news..."; return; }
+  if (!localData) { skeleton(); return; }
   if (!state) {
     list.textContent = "";
     list.appendChild(el("p", "msg", "Choose your state to see its good news."));
+    foot.textContent = "";
     return;
   }
   showStories((localData.states || {})[state] || [],
@@ -121,8 +198,8 @@ function setMode(mode){
   $("tab-global").setAttribute("aria-pressed", mode === "global");
   $("tab-local").setAttribute("aria-pressed", mode === "local");
   if (mode === "global") { showGlobal(); return; }
-  if (localData) { showLocal(); return; }
   showLocal();
+  if (localData) return;
   fetch("local.json", {cache: "no-cache"})
     .then(r => { if (!r.ok) throw new Error("not found"); return r.json(); })
     .then(data => {
@@ -149,6 +226,7 @@ $("state").onchange = () => {
   showLocal();
 };
 
+skeleton();
 fetch("news.json", {cache: "no-cache"})
   .then(r => { if (!r.ok) throw new Error("not found"); return r.json(); })
   .then(data => {
