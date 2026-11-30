@@ -52,6 +52,13 @@ WEAK_RE = re.compile(
     r"\b(win|wins|won|winning|victory|victories|record-breaking|affordable"
     r"|innovat\w*|awarded)\b", re.IGNORECASE)
 
+# "charity" only counts as good news when someone is giving something.
+CHARITY_WORD_RE = re.compile(r"\bcharit\w*", re.IGNORECASE)
+GIVING_RE = re.compile(
+    r"\b(raises?|raised|raising|donat\w*|gives?|gave|giving|drive|race|ride|concert"
+    r"|show|bikes?|tradition|campaign|fundrais\w*|hosts event|tournament|recognized|trees|toys|food)\b",
+    re.IGNORECASE)
+
 SPORTS_RE = re.compile(
     r"\b(football|basketball|volleyball|softball|baseball|soccer|hockey|lacrosse"
     r"|wrestling|wrestlers?|swimmers?|ncaa|nfl|nba|wnba|mlb|nhl|nwsl|mls|fbs|fcs"
@@ -60,7 +67,7 @@ SPORTS_RE = re.compile(
     r"|athletes?|athletics|tournament|championships?|halftime|rivalry|rivals?"
     r"|recruits?|recruiting|roster|overtime|buzzer-beater|senior day"
     r"|all-american|predictions?|odds|vs|vols|tennessee volunteers"
-    r"|injury update|hero ball|unsung hero|receiver|running back|kicker|td|dt|ot|triple-ot|routs"
+    r"|injury update|xc|national title!?|sun belt|cusa|celebrates a point|hero ball|unsung hero|receiver|running back|kicker|td|dt|ot|triple-ot|routs"
     r"|senior night|locker room|athletic director|edges|charity stripe|sweeping"
     r"|out for (the )?season|superfan|win over|game win|blue devils|utes"
     r"|[a-z]+-[a-z]+ game|milestone\W? game|semifinals?|penalty[- ]kick|world series|speedway|red bull|hall of fame"
@@ -84,7 +91,8 @@ ELECTION_RE = re.compile(
 POLITICIAN_RE = re.compile(
     r"\b(governors?|gov|lt|sen|rep|reps|attorney general|ag|lawmakers?|legislators?"
     r"|legislature|treasurer|governor-elect|trump|president|presidential|speaker"
-    r"|mayor|newsom|against campaign|wins .* seat)\b",
+    r"|mayor|newsom|evers|hoyer|morrisey|pillen|dewine|desantis|whitmer"
+    r"|pritzker|hochul|noem|stein celebrates|against campaign|wins .* seat)\b",
     re.IGNORECASE)
 POLITICIAN_SOURCE_RE = re.compile(
     r"senate\.gov|senator|representative|governor|house\.gov|gregabbott"
@@ -93,11 +101,14 @@ POLITICIAN_SOURCE_RE = re.compile(
 # Too grim, or a dispute or opinion piece, even with a positive word in it.
 GRIM_RE = re.compile(
     r"\b(sentenced|deplorable|horrific|squalid|filthy|abuse|abused|cruelty"
-    r"|buried alive|guilty|trial|lawsuit|suit|sued|prosecut\w*|neglect\w*"
-    r"|dog-?fighting|crash\w*|shortage|rejects?|audit|auditors?"
+    r"|buried alive|guilty|trials?|lawsuits?|suit|sued|prosecut\w*|neglect\w*"
+    r"|dog-?fighting|crash\w*|shortages?|rejects?|audits?|auditors?"
     r"|mismanaged|banned|casualties|protesters?|livestock kept|opinion"
     r"|commentary|letters?|decline|losses|storms?|power (outages?|restored)"
-    r"|prisoners?|pileup|overturns?|plows|bullet|demonize|underperformance|protests?|ice (tip|custody|detention|agents?|raids?|arrests?)|fell by|epstein|strikes down|rent|rents|debate)\b", re.IGNORECASE)
+    r"|prisoners?|pileup|overturns?|plows|bullet|demonize|underperformance|protests?|ice (tip|custody|detention|agents?|raids?|arrests?)|fell by|epstein|strikes down|rent|rents|debate"
+    r"|disputes?|appeals court|inhumane|explosives|backlog"
+    r"|deficit|defunct|abandoned in|are abandoned|populism|approval process"
+    r"|permitting|rewards perk|atmospheric river|mysterious donation|how to vet)\b", re.IGNORECASE)
 
 # Fine in a rescue story, as long as nobody died.
 SOFT_GRIM_RE = re.compile(r"\b(flood\w*|drown\w*)\b", re.IGNORECASE)
@@ -110,17 +121,18 @@ CHARITY_RE = re.compile(
 
 # Phrases that contain a state's name but aren't about that state.
 NOT_THE_STATE = {
-    "Delaware": r"Delaware (County|River|Valley)",
+    "Delaware": r"Delaware (County|River|Valley|crossings?)",
     "Georgia": r"(Georgia('s|\u2019s)? Tbilisi|Tbilisi,? Georgia|Republic of Georgia)",
     "Idaho": r"Idaho Springs",
     "Indiana": r"Indiana (County|Borough|, Pa)",
     "Iowa": r"Iowa Park",
     "Kansas": r"(Kansas City|Arkansas)",
     "Michigan": r"(Lake Michigan|Michigan (Avenue|Ave|City))",
-    "Mississippi": r"Mississippi River",
+    "Mississippi": r"(Mississippi (River|Mills)|on the Mississippi)",
     "Missouri": r"Missouri (River|City)",
     "Nevada": r"(Sierra Nevada|Nevada County|Nevada City)",
     "New Mexico": r"New Mexico, Mexico",
+    "New York": r"New York (Times|Post)",
     "Ohio": r"Ohio (River|Valley)",
     "Oregon": r"Oregon (City, |Trail|, Ohio)",
     "Virginia": r"West Virginia",
@@ -165,6 +177,12 @@ def is_about(state, title):
     return bool(re.search(r"\b" + re.escape(state) + r"(ns?|ans?)?\b", title, re.IGNORECASE))
 
 
+def mostly_english(title):
+    """False for headlines written mainly in another alphabet."""
+    letters = [c for c in title if c.isalpha()]
+    return sum(c.isascii() for c in letters) >= 0.7 * len(letters)
+
+
 def is_state_story(state, title, source):
     """True if a headline is good news about this state."""
     if POLITICAL_RE.search(title) or ELECTION_RE.search(title):
@@ -180,7 +198,12 @@ def is_state_story(state, title, source):
         return False
     if SOFT_GRIM_RE.search(title) and not is_rescue(title):
         return False
-    return is_about(state, title) and is_positive(WEAK_RE.sub(" ", title))
+    if not mostly_english(title):
+        return False
+    strong = WEAK_RE.sub(" ", title)
+    if not GIVING_RE.search(title):
+        strong = CHARITY_WORD_RE.sub(" ", strong)
+    return is_about(state, title) and is_positive(strong)
 
 
 # Words too common in these headlines to help spot repeats.
@@ -190,6 +213,8 @@ COMMON_WORDS = set(
     "abc news video watch photos celebrate celebrates honored north south east "
     "west northern southern eastern western northwest northeast southwest "
     "southeast central between saturday small business injured injury".split())
+SAME_WORDS = {"soybe": "silo", "grain": "silo", "bin": "silo"}
+REOPEN_WORDS = set("reope years year week frida monda nov dec ameri".split())
 RARE_LIMIT = 6               # a word used in this many states or fewer is rare
 
 
@@ -197,7 +222,7 @@ def key_words(title, state):
     """The distinctive words of a headline, shortened so rescue = rescued."""
     skip = COMMON_WORDS | set(state.lower().split())
     words = re.findall(r"[a-z0-9]+", title.lower().replace("\u2019", "'").replace("'s", ""))
-    return {w[:5] for w in words if len(w) > 2 and w not in skip}
+    return {SAME_WORDS.get(w[:5], w[:5]) for w in words if len(w) > 2 and w not in skip}
 
 
 def is_repeat(words, earlier, rare):
@@ -207,6 +232,8 @@ def is_repeat(words, earlier, rare):
     """
     for other in earlier:
         shared = words & other
+        if "reope" in shared and shared - REOPEN_WORDS:      # the same place reopening
+            return True
         if len(shared) >= 3 and (
                 len(shared) >= 0.6 * min(len(words), len(other)) or len(shared & rare) >= 2):
             return True
