@@ -77,6 +77,13 @@ REVERSAL_WORDS = [
     "beats", "beat", "defeat", "defeats", "eradicated", "eliminated",
 ]
 
+# Headlines with these terms are skipped for every source, even positive ones.
+POLITICAL_WORDS = [
+    "maga", "make america great again", "far-right", "far right", "hard-right",
+    "hard right", "alt-right", "right-wing", "right wing", "right-winger",
+    "right-wingers", "ultraconservative", "ultra-conservative",
+]
+
 
 def _make_pattern(stems, words):
     parts = [r"\b" + re.escape(s) + r"\w*" for s in stems]
@@ -88,6 +95,7 @@ POSITIVE_RE = _make_pattern(POSITIVE_STEMS, POSITIVE_WORDS)
 NEGATIVE_RE = _make_pattern(NEGATIVE_STEMS, NEGATIVE_WORDS)
 REVERSIBLE_RE = _make_pattern([], REVERSIBLE_WORDS)
 REVERSAL_RE = _make_pattern([], REVERSAL_WORDS)
+POLITICAL_RE = _make_pattern([], POLITICAL_WORDS)
 
 
 def is_positive(title):
@@ -185,6 +193,8 @@ def main():
             if not title or not link.startswith("https://"):
                 continue
             if date and date < cutoff:
+                continue
+            if POLITICAL_RE.search(title):
                 continue
             if source["kind"] == "general" and not is_positive(title):
                 continue
