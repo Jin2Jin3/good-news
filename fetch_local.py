@@ -7,13 +7,14 @@ Only headline + link + source are saved.
 """
 
 import json
+import re
 import time
 import urllib.parse
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 
 from fetch_news import (
-    MAX_AGE_DAYS, POLITICAL_RE, fetch, is_positive, normalize, parse_date, read_feed,
+    POLITICAL_RE, fetch, is_positive, is_rescue, normalize, parse_date, read_feed,
 )
 
 STATES = [
@@ -30,21 +31,116 @@ STATES = [
 ]
 
 MAX_PER_STATE = 10
+MAX_AGE_DAYS = 14            # longer than fetch_news.py so small states have stories
 PAUSE_SECONDS = 1.5          # wait between requests to be polite
 MAX_TRIES = 3                # tries per state before giving up
 RETRY_SECONDS = 5            # wait before trying again
 OUTPUT_FILE = "local.json"
 
 # Words added to the search so the results lean positive.
-# The positive filter still checks every headline afterwards.
+# The filters still check every headline afterwards. Don't add "-word"
+# exclusions here: Google then ignores the date limit and returns old stories.
 LEAN_POSITIVE = (
-    "(celebrate OR volunteers OR donates OR rescued OR reunited OR wins "
-    "OR breakthrough OR \"grand opening\" OR community OR honored OR record)"
+    "(celebrates OR volunteers OR donates OR donation OR rescued OR reunited "
+    "OR honored OR milestone OR charity OR kindness OR graduates OR reopens "
+    "OR fundraiser OR hero)"
 )
+
+# These show up in sports, election and lottery headlines, or describe bad
+# weather, so they don't count as good news for state stories.
+WEAK_RE = re.compile(
+    r"\b(win|wins|won|winning|victory|victories|record-breaking|affordable"
+    r"|innovat\w*|awarded)\b", re.IGNORECASE)
+
+SPORTS_RE = re.compile(
+    r"\b(football|basketball|volleyball|softball|baseball|soccer|hockey|lacrosse"
+    r"|wrestling|wrestlers?|swimmers?|ncaa|nfl|nba|wnba|mlb|nhl|nwsl|mls|fbs|fcs"
+    r"|cfp|acc|sec|wbb|mbb|ap poll|top 25|big ten|big 12|mountain west|heisman"
+    r"|quarterbacks?|qb|linebackers?|touchdowns?|playoffs?|coach|coaches|bowl"
+    r"|athletes?|athletics|tournament|championships?|halftime|rivalry|rivals?"
+    r"|recruits?|recruiting|roster|overtime|buzzer-beater|senior day"
+    r"|all-american|predictions?|odds|vs|vols|tennessee volunteers"
+    r"|injury update|hero ball|unsung hero|receiver|running back|kicker|td|dt|ot|triple-ot|routs"
+    r"|senior night|locker room|athletic director|edges|charity stripe|sweeping"
+    r"|out for (the )?season|superfan|win over|game win|blue devils|utes"
+    r"|[a-z]+-[a-z]+ game|milestone\W? game|semifinals?|penalty[- ]kick|world series|speedway|red bull|hall of fame"
+    r"|buckeyes|huskers|hawkeyes|badgers|gamecocks?|longhorns|razorbacks"
+    r"|wolverines|sooners|crimson tide|bulldogs|bobcats|grizzlies"
+    r"|no\. ?\d+ (?=[A-Z]))\b"
+    r"|(?<![\d-])\d{1,3}-\d{1,3}(?![\d-])",       # scores like 26-10
+    re.IGNORECASE)
+SPORTS_SOURCE_RE = re.compile(
+    r"sport|espn|athletic|247|\bon3\b|barstool|rivals|bleacher|ncaa|conference\b",
+    re.IGNORECASE)
+
+ELECTION_RE = re.compile(
+    r"\b(elections?|elected|reelected|re-elected|electoral|recounts?|runoffs?"
+    r"|ballots?|midterms?|primary|voters?|votes?|voting|candidates?|senate"
+    r"|senators?|house (seat|district|majority|race)|congress|congressional"
+    r"|congressman|congresswoman|democrats?|democratic|dems?|dfl|trifecta"
+    r"|straw poll)\b", re.IGNORECASE)
+
+# Politicians of any party.
+POLITICIAN_RE = re.compile(
+    r"\b(governors?|gov|lt|sen|rep|reps|attorney general|ag|lawmakers?|legislators?"
+    r"|legislature|treasurer|governor-elect|trump|president|presidential|speaker"
+    r"|mayor|newsom|against campaign|wins .* seat)\b",
+    re.IGNORECASE)
+POLITICIAN_SOURCE_RE = re.compile(
+    r"senate\.gov|senator|representative|governor|house\.gov|gregabbott"
+    r"|americans for prosperity", re.IGNORECASE)
+
+# Too grim, or a dispute or opinion piece, even with a positive word in it.
+GRIM_RE = re.compile(
+    r"\b(sentenced|deplorable|horrific|squalid|filthy|abuse|abused|cruelty"
+    r"|buried alive|guilty|trial|lawsuit|suit|sued|prosecut\w*|neglect\w*"
+    r"|dog-?fighting|crash\w*|shortage|rejects?|audit|auditors?"
+    r"|mismanaged|banned|casualties|protesters?|livestock kept|opinion"
+    r"|commentary|letters?|decline|losses|storms?|power (outages?|restored)"
+    r"|prisoners?|pileup|overturns?|plows|bullet|demonize|underperformance|protests?|ice (tip|custody|detention|agents?|raids?|arrests?)|fell by|epstein|strikes down|rent|rents|debate)\b", re.IGNORECASE)
+
+# Fine in a rescue story, as long as nobody died.
+SOFT_GRIM_RE = re.compile(r"\b(flood\w*|drown\w*)\b", re.IGNORECASE)
+
+# Sports words that are fine in a charity story.
+SOFT_SPORTS = {"bowl", "hockey", "hall of fame", "tournament", "speedway"}
+CHARITY_RE = re.compile(
+    r"\b(charity|benefit|blood donation|food bank|food drive|toys for tots"
+    r"|donation night|frozen turkeys?)\b", re.IGNORECASE)
+
+# Phrases that contain a state's name but aren't about that state.
+NOT_THE_STATE = {
+    "Delaware": r"Delaware (County|River|Valley)",
+    "Georgia": r"(Georgia('s|\u2019s)? Tbilisi|Tbilisi,? Georgia|Republic of Georgia)",
+    "Idaho": r"Idaho Springs",
+    "Indiana": r"Indiana (County|Borough|, Pa)",
+    "Iowa": r"Iowa Park",
+    "Kansas": r"(Kansas City|Arkansas)",
+    "Michigan": r"(Lake Michigan|Michigan (Avenue|Ave|City))",
+    "Mississippi": r"Mississippi River",
+    "Missouri": r"Missouri (River|City)",
+    "Nevada": r"(Sierra Nevada|Nevada County|Nevada City)",
+    "New Mexico": r"New Mexico, Mexico",
+    "Ohio": r"Ohio (River|Valley)",
+    "Oregon": r"Oregon (City, |Trail|, Ohio)",
+    "Virginia": r"West Virginia",
+    "Wyoming": r"Wyoming (County|Valley)",
+}
+# "Washington" alone usually means the capital or a person.
+WASHINGTON_RE = re.compile(
+    r"\b(Washington state|Washingtonians?|(western|eastern|central|southwest"
+    r"|northwest|southeast) Washington)\b", re.IGNORECASE)
 
 
 def feed_url(state):
-    query = f'"{state}" {LEAN_POSITIVE} when:7d'
+    name = f'intitle:"{state}"'
+    if state == "Washington":
+        name = ('(intitle:"Washington state" OR intitle:"western Washington" '
+                'OR intitle:"eastern Washington" OR intitle:"central Washington")')
+    words = LEAN_POSITIVE
+    if state == "Tennessee":     # "Volunteers" is its university's team
+        words = words.replace("volunteers OR ", "")
+    query = f"{name} {words} when:{MAX_AGE_DAYS}d"
     return ("https://news.google.com/rss/search?q=" + urllib.parse.quote_plus(query)
             + "&hl=en-US&gl=US&ceid=US:en")
 
@@ -55,6 +151,61 @@ def split_source(title):
         headline, source = title.rsplit(" - ", 1)
         return headline.strip(), source.strip()
     return title, "Google News"
+
+
+def is_about(state, title):
+    """True if the headline names this state, not just a similar place."""
+    if state == "Washington":
+        return bool(WASHINGTON_RE.search(title)) and "Camp Washington" not in title
+    # Skip street names such as "Vermont Ave".
+    title = re.sub(re.escape(state) + r" (Ave|Avenue|Street|St|Blvd|Village)\b", " ",
+                   title, flags=re.IGNORECASE)
+    if state in NOT_THE_STATE:
+        title = re.sub(NOT_THE_STATE[state], " ", title, flags=re.IGNORECASE)
+    return bool(re.search(r"\b" + re.escape(state) + r"(ns?|ans?)?\b", title, re.IGNORECASE))
+
+
+def is_state_story(state, title, source):
+    """True if a headline is good news about this state."""
+    if POLITICAL_RE.search(title) or ELECTION_RE.search(title):
+        return False
+    sports = {m.group(0).lower() for m in SPORTS_RE.finditer(title)}
+    if CHARITY_RE.search(title):
+        sports -= SOFT_SPORTS
+    if sports or SPORTS_SOURCE_RE.search(source):
+        return False
+    if POLITICIAN_RE.search(title) or POLITICIAN_SOURCE_RE.search(source):
+        return False
+    if GRIM_RE.search(title):
+        return False
+    if SOFT_GRIM_RE.search(title) and not is_rescue(title):
+        return False
+    return is_about(state, title) and is_positive(WEAK_RE.sub(" ", title))
+
+
+# Words too common in these headlines to help spot repeats.
+COMMON_WORDS = set(
+    "the and for from with that this into over after before near their his her "
+    "its has have was are will been new how who what when where they you your "
+    "abc news video watch photos celebrate celebrates honored north south east "
+    "west northern southern eastern western northwest northeast southwest "
+    "southeast central".split())
+
+
+def key_words(title, state):
+    """The distinctive words of a headline, shortened so rescue = rescued."""
+    skip = COMMON_WORDS | set(state.lower().split())
+    words = re.findall(r"[a-z0-9]+", title.lower().replace("\u2019", "'").replace("'s", ""))
+    return {w[:5] for w in words if len(w) > 2 and w not in skip}
+
+
+def is_repeat(words, earlier):
+    """True if a headline shares most of its words with an earlier one."""
+    for other in earlier:
+        shared = len(words & other)
+        if shared >= 3 and shared >= 0.6 * min(len(words), len(other)):
+            return True
+    return False
 
 
 def read_state(state):
@@ -86,12 +237,12 @@ def load_previous():
         return {}
 
 
-def still_good(story, cutoff):
+def still_good(state, story, cutoff):
     """True if a story from the last run is recent and passes the filters."""
     date = parse_date(story["published"])
     if date is None or date < cutoff:
         return False
-    return is_positive(story["title"]) and not POLITICAL_RE.search(story["title"])
+    return is_state_story(state, story["title"], story["source"])
 
 
 def main():
@@ -102,21 +253,28 @@ def main():
         print(f"Reading {state}...")
         items = read_state(state)
         if items is None:
-            stories = [s for s in previous.get(state, []) if still_good(s, cutoff)]
+            stories = [s for s in previous.get(state, []) if still_good(state, s, cutoff)]
             print("  feed failed, keeping stories from the last run")
         else:
             stories = []
             seen = set()
+            kept_words = []
             for raw_title, link, date in items:
                 title, source = split_source(raw_title)
                 if not title or not link.startswith("https://"):
                     continue
-                if POLITICAL_RE.search(title) or not is_positive(title):
+                if date and date < cutoff:
+                    continue
+                if not is_state_story(state, title, source):
                     continue
                 key = normalize(title)
                 if key in seen:
                     continue
                 seen.add(key)
+                words = key_words(title, state)
+                if is_repeat(words, kept_words):
+                    continue
+                kept_words.append(words)
                 stories.append({
                     "title": title,
                     "link": link,

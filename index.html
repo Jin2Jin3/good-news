@@ -113,7 +113,7 @@ function showLocal(){
     return;
   }
   showStories((localData.states || {})[state] || [],
-    "No positive stories found for " + state + " this week. Check back tomorrow.");
+    "No positive stories found for " + state + " in the last two weeks. Check back tomorrow.");
   setUpdated(localData.updated);
 }
 

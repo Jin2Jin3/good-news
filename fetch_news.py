@@ -96,7 +96,21 @@ POLITICAL_WORDS = [
 DISPUTE_WORDS = ["row", "closure", "closures"]
 
 # "cancer" is fine next to one of these.
-CANCER_HOPE_WORDS = ["could help", "blood test", "blood tests"]
+CANCER_HOPE_WORDS = [
+    "could help", "blood test", "blood tests", "donates", "donate", "donation",
+    "celebrates", "reunited", "cancer free", "cancer-free",
+]
+
+# These are fine in a rescue story, as long as nobody died.
+SOFT_WORDS = {"fire", "missing", "flood", "floods", "injured", "injury", "injuries"}
+RESCUE_WORDS = [
+    "rescue", "rescued", "rescues", "rescuing", "reunited", "reunites", "saved",
+    "saves", "saving", "hero", "heroes", "honored", "honoured", "survives", "survived",
+]
+DEATH_WORDS = [
+    "dead", "death", "deaths", "dies", "died", "die", "killed", "kills", "deadly",
+    "fatal", "fatally", "victim", "victims", "fallen", "late", "remembered", "memorial",
+]
 
 # A bravery story may mention a shooting, unless it also has one of these
 # signs that the shooting was severe.
@@ -118,18 +132,32 @@ REVERSAL_RE = _make_pattern([], REVERSAL_WORDS)
 POLITICAL_RE = _make_pattern([], POLITICAL_WORDS)
 DISPUTE_RE = _make_pattern([], DISPUTE_WORDS)
 CANCER_HOPE_RE = _make_pattern([], CANCER_HOPE_WORDS)
+RESCUE_RE = _make_pattern([], RESCUE_WORDS)
+DEATH_RE = _make_pattern([], DEATH_WORDS)
+WORLD_WAR_RE = re.compile(r"\b(world war (ii|i|2|1|two|one)|wwii)\b", re.IGNORECASE)
 BRAVERY_RE = _make_pattern([], BRAVERY_WORDS)
 SEVERE_RE = _make_pattern([], SEVERE_WORDS)
 
 
+def is_rescue(title):
+    """True if a headline is about a rescue or a hero, with no deaths."""
+    return bool(RESCUE_RE.search(title)) and not DEATH_RE.search(title)
+
+
 def is_positive(title):
     """True if a headline looks like good news."""
+    title = WORLD_WAR_RE.sub(" ", title)      # veterans, not the war itself
+    rescue = is_rescue(title)
     negative = {m.lower() for m in NEGATIVE_RE.findall(title)}
+    if rescue:
+        negative -= SOFT_WORDS
     if negative:
         mild_shooting = negative <= {"shooting", "shot"} and not (
             SEVERE_RE.search(title) or REVERSIBLE_RE.search(title))
         return bool(mild_shooting and BRAVERY_RE.search(title))
     reversible = {m.lower() for m in REVERSIBLE_RE.findall(title)}
+    if rescue:
+        reversible -= SOFT_WORDS
     if reversible:
         if reversible == {"cancer"} and CANCER_HOPE_RE.search(title):
             return True
