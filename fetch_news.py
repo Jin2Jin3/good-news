@@ -16,16 +16,21 @@ from email.utils import parsedate_to_datetime
 
 SOURCES = [
     {"name": "Good News Network", "url": "https://www.goodnewsnetwork.org/feed/", "kind": "positive"},
-    {"name": "Positive News", "url": "https://www.positive.news/feed/", "kind": "positive"},
     {"name": "Reasons to be Cheerful", "url": "https://reasonstobecheerful.world/feed/", "kind": "positive"},
+    {"name": "The Optimist Daily", "url": "https://www.optimistdaily.com/feed/", "kind": "positive"},
+    {"name": "Sunny Skyz", "url": "https://feeds.feedburner.com/SunnySkyz", "kind": "positive"},
+    {"name": "The Good News Movement", "url": "https://www.thegoodnewsmovement.com/feed/", "kind": "positive"},
     {"name": "BBC News", "url": "https://feeds.bbci.co.uk/news/rss.xml", "kind": "general"},
     {"name": "BBC World", "url": "https://feeds.bbci.co.uk/news/world/rss.xml", "kind": "general"},
     {"name": "PBS NewsHour", "url": "https://www.pbs.org/newshour/feeds/rss/headlines", "kind": "general"},
+    {"name": "BBC Science", "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml", "kind": "general"},
+    {"name": "BBC Health", "url": "https://feeds.bbci.co.uk/news/health/rss.xml", "kind": "general"},
+    {"name": "NPR", "url": "https://feeds.npr.org/1001/rss.xml", "kind": "general"},
 ]
 
 MAX_AGE_DAYS = 7
-MAX_PER_SOURCE = 10
-MAX_TOTAL = 60
+MAX_PER_SOURCE = 15
+MAX_TOTAL = 80
 OUTPUT_FILE = "news.json"
 
 POSITIVE_STEMS = [
