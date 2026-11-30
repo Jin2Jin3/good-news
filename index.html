@@ -123,7 +123,7 @@ function setMode(mode){
   if (mode === "global") { showGlobal(); return; }
   if (localData) { showLocal(); return; }
   showLocal();
-  fetch("local.json")
+  fetch("local.json", {cache: "no-cache"})
     .then(r => { if (!r.ok) throw new Error("not found"); return r.json(); })
     .then(data => {
       localData = data;
@@ -149,7 +149,7 @@ $("state").onchange = () => {
   showLocal();
 };
 
-fetch("news.json")
+fetch("news.json", {cache: "no-cache"})
   .then(r => { if (!r.ok) throw new Error("not found"); return r.json(); })
   .then(data => {
     globalData = data;
