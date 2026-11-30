@@ -12,7 +12,7 @@ import urllib.parse
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 
-from fetch_news import fetch, is_positive, normalize, read_feed
+from fetch_news import POLITICAL_RE, fetch, is_positive, normalize, read_feed
 
 STATES = [
     "Alabama", "Alaska", "Arizona", "Arkansas", "California", "Colorado",
@@ -69,7 +69,7 @@ def main():
                 title, source = split_source(raw_title)
                 if not title or not link.startswith("https://"):
                     continue
-                if not is_positive(title):
+                if POLITICAL_RE.search(title) or not is_positive(title):
                     continue
                 key = normalize(title)
                 if key in seen:
