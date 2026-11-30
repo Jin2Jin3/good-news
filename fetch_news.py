@@ -20,12 +20,17 @@ SOURCES = [
     {"name": "The Optimist Daily", "url": "https://www.optimistdaily.com/feed/", "kind": "positive"},
     {"name": "Sunny Skyz", "url": "https://feeds.feedburner.com/SunnySkyz", "kind": "positive"},
     {"name": "The Good News Movement", "url": "https://www.thegoodnewsmovement.com/feed/", "kind": "positive"},
+    {"name": "Good Good Good", "url": "https://www.goodgoodgood.co/articles/rss.xml", "kind": "positive"},
+    {"name": "Fix The News", "url": "https://fixthenews.com/feed", "kind": "positive"},
     {"name": "BBC News", "url": "https://feeds.bbci.co.uk/news/rss.xml", "kind": "general"},
     {"name": "BBC World", "url": "https://feeds.bbci.co.uk/news/world/rss.xml", "kind": "general"},
     {"name": "PBS NewsHour", "url": "https://www.pbs.org/newshour/feeds/rss/headlines", "kind": "general"},
     {"name": "BBC Science", "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml", "kind": "general"},
     {"name": "BBC Health", "url": "https://feeds.bbci.co.uk/news/health/rss.xml", "kind": "general"},
     {"name": "NPR", "url": "https://feeds.npr.org/1001/rss.xml", "kind": "general"},
+    {"name": "Nice News", "url": "https://nicenews.com/feed/", "kind": "general"},
+    {"name": "Smithsonian", "url": "https://www.smithsonianmag.com/rss/latest_articles/", "kind": "general"},
+    {"name": "ScienceDaily", "url": "https://www.sciencedaily.com/rss/top/science.xml", "kind": "general"},
 ]
 
 MAX_AGE_DAYS = 7
@@ -38,7 +43,7 @@ POSITIVE_STEMS = [
     "donat", "charit", "kindness", "generous", "inspir", "hopeful",
     "milestone", "achiev", "triumph", "thriv", "flourish",
     "restor", "reforest", "reviv", "innovat", "discover", "invent",
-    "renewable", "graduat", "reopen", "grateful", "gratitude", "heroic",
+    "renewable", "reopen", "grateful", "gratitude", "heroic",
     "improv", "cleanup", "pioneer",
 ]
 
@@ -50,7 +55,8 @@ POSITIVE_WORDS = [
     "boost", "boosts", "cheer", "friendship", "thanks",
     "thank", "puppy", "puppies", "kitten", "kittens", "record-breaking",
     "first-ever", "affordable", "cleaner", "greener", "healthier",
-    "wedding", "reunion",
+    "wedding", "reunion", "graduation", "graduations", "hope", "born",
+    "cheaper", "bravery",
 ]
 
 NEGATIVE_STEMS = ["massacre", "tortur", "kidnap", "evacuat", "terror", "tragic", "tragedy", "disaster"]
@@ -62,6 +68,7 @@ NEGATIVE_WORDS = [
     "wildfire", "threat", "threatens", "warns", "fears", "layoffs",
     "recession", "hostage", "hostages", "assault", "flood", "floods",
     "earthquake", "hurricane", "storm", "missing", "body", "shutdown",
+    "bars",
 ]
 
 REVERSIBLE_WORDS = [
@@ -82,12 +89,25 @@ POLITICAL_WORDS = [
     "maga", "make america great again", "far-right", "far right", "hard-right",
     "hard right", "alt-right", "right-wing", "right wing", "right-winger",
     "right-wingers", "ultraconservative", "ultra-conservative",
+    "republican", "republicans", "gop",
 ]
+
+# "volunteer" doesn't count as good news next to one of these.
+DISPUTE_WORDS = ["row", "closure", "closures"]
+
+# "cancer" is fine next to one of these.
+CANCER_HOPE_WORDS = ["could help", "blood test", "blood tests"]
+
+# A bravery story may mention a shooting, unless it also has one of these
+# signs that the shooting was severe.
+BRAVERY_WORDS = ["bravery", "brave", "hero", "heroes", "heroic", "heroism"]
+SEVERE_WORDS = ["mass", "deadly", "fatal", "fatally", "school", "critical", "critically", "bondi"]
 
 
 def _make_pattern(stems, words):
     parts = [r"\b" + re.escape(s) + r"\w*" for s in stems]
-    parts += [r"\b" + re.escape(w) + r"\b" for w in words]
+    # The last part stops "won" from matching "won't".
+    parts += [r"\b" + re.escape(w) + r"\b(?!['\u2019]t\b)" for w in words]
     return re.compile("|".join(parts), re.IGNORECASE)
 
 
@@ -96,15 +116,28 @@ NEGATIVE_RE = _make_pattern(NEGATIVE_STEMS, NEGATIVE_WORDS)
 REVERSIBLE_RE = _make_pattern([], REVERSIBLE_WORDS)
 REVERSAL_RE = _make_pattern([], REVERSAL_WORDS)
 POLITICAL_RE = _make_pattern([], POLITICAL_WORDS)
+DISPUTE_RE = _make_pattern([], DISPUTE_WORDS)
+CANCER_HOPE_RE = _make_pattern([], CANCER_HOPE_WORDS)
+BRAVERY_RE = _make_pattern([], BRAVERY_WORDS)
+SEVERE_RE = _make_pattern([], SEVERE_WORDS)
 
 
 def is_positive(title):
     """True if a headline looks like good news."""
-    if NEGATIVE_RE.search(title):
-        return False
-    if REVERSIBLE_RE.search(title):
+    negative = {m.lower() for m in NEGATIVE_RE.findall(title)}
+    if negative:
+        mild_shooting = negative <= {"shooting", "shot"} and not (
+            SEVERE_RE.search(title) or REVERSIBLE_RE.search(title))
+        return bool(mild_shooting and BRAVERY_RE.search(title))
+    reversible = {m.lower() for m in REVERSIBLE_RE.findall(title)}
+    if reversible:
+        if reversible == {"cancer"} and CANCER_HOPE_RE.search(title):
+            return True
         return bool(REVERSAL_RE.search(title))
-    return bool(POSITIVE_RE.search(title))
+    matches = [m.lower() for m in POSITIVE_RE.findall(title)]
+    if DISPUTE_RE.search(title):
+        matches = [m for m in matches if not m.startswith("volunteer")]
+    return bool(matches)
 
 
 ATOM = "{http://www.w3.org/2005/Atom}"
