@@ -189,7 +189,8 @@ COMMON_WORDS = set(
     "its has have was are will been new how who what when where they you your "
     "abc news video watch photos celebrate celebrates honored north south east "
     "west northern southern eastern western northwest northeast southwest "
-    "southeast central".split())
+    "southeast central between saturday small business injured injury".split())
+RARE_LIMIT = 6               # a word used in this many states or fewer is rare
 
 
 def key_words(title, state):
@@ -199,13 +200,41 @@ def key_words(title, state):
     return {w[:5] for w in words if len(w) > 2 and w not in skip}
 
 
-def is_repeat(words, earlier):
-    """True if a headline shares most of its words with an earlier one."""
+def is_repeat(words, earlier, rare):
+    """True if a headline tells the same story as an earlier one.
+
+    That means sharing most of its words, or three words of which two are rare.
+    """
     for other in earlier:
-        shared = len(words & other)
-        if shared >= 3 and shared >= 0.6 * min(len(words), len(other)):
+        shared = words & other
+        if len(shared) >= 3 and (
+                len(shared) >= 0.6 * min(len(words), len(other)) or len(shared & rare) >= 2):
             return True
     return False
+
+
+def rare_words(stories_by_state):
+    """Words that appear in the headlines of only a few states."""
+    states_using = {}
+    for state, stories in stories_by_state.items():
+        for story in stories:
+            for word in key_words(story["title"], state):
+                states_using.setdefault(word, set()).add(state)
+    return {word for word, states in states_using.items() if len(states) <= RARE_LIMIT}
+
+
+def remove_repeats(state, stories, rare):
+    """Keep the first headline of each story."""
+    kept, groups = [], []
+    for story in stories:
+        words = key_words(story["title"], state)
+        group = next((g for g in groups if is_repeat(words, g, rare)), None)
+        if group is None:
+            groups.append([words])
+            kept.append(story)
+        else:
+            group.append(words)
+    return kept
 
 
 def read_state(state):
@@ -248,7 +277,7 @@ def still_good(state, story, cutoff):
 def main():
     previous = load_previous()
     cutoff = datetime.now(timezone.utc) - timedelta(days=MAX_AGE_DAYS)
-    result = {}
+    found = {}
     for state in STATES:
         print(f"Reading {state}...")
         items = read_state(state)
@@ -258,7 +287,6 @@ def main():
         else:
             stories = []
             seen = set()
-            kept_words = []
             for raw_title, link, date in items:
                 title, source = split_source(raw_title)
                 if not title or not link.startswith("https://"):
@@ -271,22 +299,23 @@ def main():
                 if key in seen:
                     continue
                 seen.add(key)
-                words = key_words(title, state)
-                if is_repeat(words, kept_words):
-                    continue
-                kept_words.append(words)
                 stories.append({
                     "title": title,
                     "link": link,
                     "source": source,
                     "published": date.isoformat() if date else None,
                 })
-                if len(stories) >= MAX_PER_STATE:
-                    break
+        found[state] = stories
+        print(f"  found {len(stories)} stories")
+        time.sleep(PAUSE_SECONDS)
+
+    rare = rare_words(found)
+    result = {}
+    for state, stories in found.items():
+        stories = remove_repeats(state, stories, rare)[:MAX_PER_STATE]
         stories.sort(key=lambda s: s["published"] or "", reverse=True)
         result[state] = stories
-        print(f"  kept {len(stories)} stories")
-        time.sleep(PAUSE_SECONDS)
+        print(f"{state}: kept {len(stories)} stories")
 
     output = {"updated": datetime.now(timezone.utc).isoformat(), "states": result}
     with open(OUTPUT_FILE, "w", encoding="utf-8") as file:

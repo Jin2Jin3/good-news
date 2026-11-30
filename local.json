@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T02:02:30.100039+00:00",
+  "updated": "2026-11-30T02:08:37.176854+00:00",
   "states": {
     "Alabama": [
       {
@@ -109,10 +109,10 @@
         "published": "2026-11-25T07:15:21+00:00"
       },
       {
-        "title": "'I'm not a hero,' says Arizona man who found lost toddler alone in the desert",
-        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5tMlhMSUpyU2dJN2RoR0lJQ1JNdWJLNzNYVlNDanh4OXNremh1WVpjam8zSFU0RVh1WDN5dFVNTjJsV3RoTjJxOVdHaTdaTFV0djVJcWoyWWNFSjQ4Smxtdm9KTzZBc0FiS1ZtOFZ1dnJOU25MMjdUbw?oc=5",
-        "source": "CBC",
-        "published": "2026-11-23T23:16:05+00:00"
+        "title": "Yesway Celebrates Grand Opening of its Second Allsup's Store in Arizona",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRGZiUHpEX2NRMGE0LUVmRnF1dnZjVDlWNlEzZ0E4Y2NIai1RZHFuS19FVk5wRzdYa01FVE5yMEVkXzVhc2EwODN4WE5qT09ENlFvN1JjZTU3a2VlLVAwTlBuQl9Hc3ZXLXhwYWNvQXBfLXdOODJZX3hxalMyNEhRRkoyNWFlWDNQMHFybzNDUnFJblV6OExtT20zOTNJNEVsNWtwNlRR?oc=5",
+        "source": "Yahoo Finance",
+        "published": "2026-11-23T19:38:00+00:00"
       },
       {
         "title": "Arizona grandfather hailed as a hero after finding missing toddler in desert",
@@ -209,6 +209,12 @@
         "published": "2026-11-18T08:00:00+00:00"
       },
       {
+        "title": "Dolores Huerta honored in ceremony at California state capitol",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVllpWXhLTHpmaEJPZTU5Z01jYmhvdm1DUkQzeXJObS1Tc0tJbFJNSkozXzJLMG5FYTBDSm1HRmVLZU9rNWl0UEJxRjRNMFVOY3dLMXBDRkVQOW42VlE2NExidmQ2Um5uakUyWVlwYjY1X056eWk3c2hjNmQ4ZFFhcnVtYlFzUm01?oc=5",
+        "source": "The Guardian",
+        "published": "2026-11-17T08:00:00+00:00"
+      },
+      {
         "title": "Former chief justices George, Cantil-Sakauye honored for reshaping California courts",
         "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbThORVJ0Tjh6LXcwOHFvVkl3cUpCVzRZR250U2VpZ0gtN2doRi1LdmJQOUlQMmZ0bTFGQmxQckpCQV9iOFdBOGI2a1hpSURvU2dPbTQwdlpnTnY3eEJiSWEwWXRldmt6RzJiYXhoWFFrQXpYUFNmY183MFJNOUVKeEpiSUMtQjlZY0dacHR6T1BibTc5YVl1TnhZOGpncFRROGRSUHJNREpRVml2X2N0TGZoM0VoV2xyQkRiekw3ZTZpMmdBRC00?oc=5",
         "source": "Daily Journal",
@@ -218,12 +224,6 @@
         "title": "California donates 1,300 hospital beds and medical supplies to Ukraine",
         "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMzh3Tk00a1BNUnNzdWdqSUE3dFBpMXE4eDhGM2E0dmwtUmNNb2JhY1NBdVY1TC1lRVp4QVRNS2lEWFZ4b0s2TUF6aEgxMVhrN2RFaVI0N2dLb1ZRdHhvZGJfVmpDQTVMbWlEdmhXSUZxQXEyRzd6bTNOVExaM1RVMHhHV0ctamt2QmZDaGFYRHR2U1R3eS1sV2VXbGNkU1dmR0R5cmJ5WmpDbzNqeUxDd2VNNnlpd9IBvgFBVV95cUxPOURNT3BYdV82dGFmWU1tM25ZUFdjam5DdlRaNHBnOGJYaENvRHYweEQ2dl85QVd4VWFLVkJGWk42dnFnek12YXZ5T2NOc0l4a2pRVzVpRU9MZHNGUW15WnhjRm5LZk5SYjFuRnBiU3lOX212ZWRSTG00bDVBM0NGUUxROENiNDQ4YzYzT2RqTW16NGtoZE4zdjZaa0xmRzU2dEg4TVBGWTRoZlUxQTF6UktIOUNBNVU1RWlHYWt3?oc=5",
         "source": "NBC Bay Area",
-        "published": "2026-11-16T08:00:00+00:00"
-      },
-      {
-        "title": "Dolores Huerta honored in ceremony at California state capitol",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVllpWXhLTHpmaEJPZTU5Z01jYmhvdm1DUkQzeXJObS1Tc0tJbFJNSkozXzJLMG5FYTBDSm1HRmVLZU9rNWl0UEJxRjRNMFVOY3dLMXBDRkVQOW42VlE2NExidmQ2Um5uakUyWVlwYjY1X056eWk3c2hjNmQ4ZFFhcnVtYlFzUm01?oc=5",
-        "source": "The Guardian",
         "published": "2026-11-16T08:00:00+00:00"
       },
       {
@@ -265,6 +265,12 @@
         "published": "2026-11-20T19:49:26+00:00"
       },
       {
+        "title": "Elderly Couple Rescued After SUV Slides Into Colorado Creek",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBwem0wLW50d1gxV3VUMzIxOWhHOVNYMVFUU0dHV1JyNTV0NnN3RFZrS2FMRWpmMGZJeno5T2M4Q2dscWhWQk9acktVSFRjbVYzLTJXaDd4UU5rUjlDeU9XR1I5bFR4SEpaQ21yU2hmMWNCWTlIOHU5YXEweXBHUQ?oc=5",
+        "source": "Unofficial Networks",
+        "published": "2026-11-20T17:25:30+00:00"
+      },
+      {
         "title": "WM of Colorado Makes a Generous Donation of $5,000 to Fighting Food Insecurity in Colorado",
         "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQTjBTSXRLbFZ6OEdIVC1KNDNpOE8yMXVaUHE5TEwzcVdsLWtXVjFkMS1RV3IzTEJ4bUpoX2dBLWZpTE5zWktUQlBoR295Tk0tZDVuWTRDMURBcVVURXdFam1sbWtXSlFMNF96SHg4a053b2dxRzBlS1Y5cGZhMmJJZlgxbkUtWkQ3MzQ4elA5d2FxOG9uM2JXRVBLMDQxaUlDX2hZMk90X1JXbzl1eTJxY0ZFNURpMXJNWTI1ZW1kM0tZcnNISTQ4S1d4M245MXloejhWSjctWmR6WTJySGs0QlRWOEpuOC1kUXI5RTNjRy0wU2RfYmx2bmFielczRDRnb0hHSEVkM2JHTTFkNmtaeUo4ejJzeEVaclBPZFpnOHB1UkdVbk9VeTZJbGZRRi11WUdOdlJB?oc=5",
         "source": "9News",
@@ -283,12 +289,6 @@
         "published": "2026-11-19T08:00:00+00:00"
       },
       {
-        "title": "$1 donation to 9Cares Colorado Shares can provide 3 meals to those struggling with food insecurity",
-        "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNV3Z5bi1KTjUxYmg3cjVuYUU3TVZnenVjZGVBLTNsSDBWQks0YjhTSDBpS2ZXaTQ4TGxHVlNRRzZieWVNU2JtS3NLNGN6d2U2UEo1YjR6dzdRWm94TXlCaVh0MDlORnpsXzhXV0xkWUlGZ2pxUDNGdTdidmw1bjlwdFJpeEQzQTJQT0hLUDdlblcycGkxYlJHb2pYazlwWVB4dnlKR0lfcVdvVThKcmE4aUR0Z05UaU1UazNwNlkwaFZ5WS1NZmt4cWNuZkJVTW9nVFlydjNxR0hyY3pnSTVVaGZRYzVEQ3F5NEpzTWNR?oc=5",
-        "source": "9News",
-        "published": "2026-11-18T08:00:00+00:00"
-      },
-      {
         "title": "The Great Colorado Payback Program hits milestone of $1 billion in returns",
         "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYmVMV2NPMWVNQVFzc2l2UTE0RTZjbkhQVXR4NzZKbEVqQ2JuTTJCSDhjV3VxNW1ZS2R6MTloODhEOXNITTgxN3JHTVJubVRrcG9YZy1DLUZwN3Y0STRHa2NkVnhfb2s2UjY4OXhKWGxpRk9BSEtHT1J0TWxZT1hnZ0luQ3IwWTZ2NHR2YkFTcFNYdk9JZ3ZYYUtoQUxLUTNiMm9HRNIBqgFBVV95cUxPRXR3MXZjdzlOelV0WWptNldnOVl6ZnJsOVNrTldKRlhHY0dNNVNkNV9oYWRYOXpVYVAtTGRyNkVMZWZOTWlFRXhTd1BiMVBqN2xYSG5VM0YwMmlkMFdMcy1QRllnZENJcEJVVGRJc0xDT2d4TXZWbUhwRUpSV1oxMkdZd2lTQXJSeHFCbklxRHZ5UmdselFzRFkzMEdsdFZIc3Q1MTlQTDU3QQ?oc=5",
         "source": "KDVR",
@@ -303,16 +303,16 @@
     ],
     "Connecticut": [
       {
-        "title": "Eastern Connecticut nonprofit CEO earns national leadership award",
-        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNSU1VZm04RzllS3Z2bGJQcy1YbGlpLTJIMnpzQWY4cnlnZll3U3BGZ2c0UmV0ckJIZFU4VjdKOW82Vkl1RGhsRko2cTd0eHRST2sxdTV0YVdscFIwYXhRdWtZNV9saFR3UFlhQzVaby04Vy1vN3JfNXBaRWdZLUgtRkZKc2U1ZXF6aElKcW5CeGllZE1ydXFjNURQRUVMODNzMnVQQkZzT0lQMGRiY2Q1NW40cE00QlVYS2xlaGtKNE9oRzVqS0pJaHExc3FLZ2swZ0VLWHZScHZWdzVzOE1r?oc=5",
-        "source": "Norwich Bulletin",
-        "published": "2026-11-27T09:47:00+00:00"
+        "title": "Hip Hop for the Homeless charity concert series returns to Connecticut this December",
+        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbGQzNGhVcWs3Y09Yal9QU3pJNjBaUGRCc1h4M0FoQ0JlcFk5a3dOUTljNmdkVmtkTUlheGVOOVBwcmVCWkRNemhaRjljS0ltdTZGdVhRLS1OVFg1X0dhSllSVHpTTVJQSjdITFYwMExGV09jZFQ1UExfVVpSVW9rRUZBVGpmOG41d00tbGJQWmJZdFN0OWIxM1NJV2w5UEZrbmloNFVlRkREc09LYmplN25uLXBCanhfVmU3MWdVQTlMLXNubE5KLUxkVW44ZTUzR0xKcA?oc=5",
+        "source": "NewsBreak: Local News & Alerts",
+        "published": "2026-11-29T03:59:55+00:00"
       },
       {
-        "title": "Connecticut couple gives record-breaking $25 million donation to Stamford Health",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOU3htam9pMThmU2hTVDVIV2V5SmFOdTBwcFRPQk84WW4wR01va19yX3hwbXFzbmc5X1Q3Rm92UERpQy0xakdtNkFsYWxjZEVkM25vb3ZlXzBmYjhzSnRwT21veHlPUzY1QU1SNlVtWFhQTzFQY0FmanhfbkJpbDRESTNnWWFWRkpacnR6R1BDQjhwd2NJbUVqcXRaMlBpWHhuV3c?oc=5",
-        "source": "CT Insider",
-        "published": "2026-11-23T21:36:06+00:00"
+        "title": "A man rescued 1,132 ancient Mexican artefacts from a Massachusetts dumpster; Connecticut students spent nearly two years documenting the collection | Hindustan Times",
+        "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxPQ0dJd2o5NjNuaUx6aUhidENia0x1bWFTM1hKbWl3YlljLUFfSnpZUzdST18xSkhhdjEtVjBMNVRlRC1aN2c1QXVSWnRScHkyM3FCMEFiM2NMVV9SOHZoMlc4YjZ5SEtNZ0VoZXV3aERFV1o4emVlbWVVSmNwRkFRQmQ3b3M0WmVWWDVZUHdFZGpYT3RlU080ZkxaYldyX2J1a05tMUN6VThrbE05bFlpY3VQZXk5WmZpTGl0YWhaOFQ5S1ZoSzV1OXlRU1d4cGxqTXpZUGV3MHpnNDZBZ2xfTzJNWGZiOWtYX1A5SE1fRk5nM1JzWHAyam1JVW56TTktTEF6SkN6WXdxd25SNFBVV1Z4OGcyNS1SdEFTNUZWbU4wd2JUTURBMUlfU25zVU01MVMzX2hQenFDUWJtdWxNaDJpb9IBwwJBVV95cUxPQ0dJd2o5NjNuaUx6aUhidENia0x1bWFTM1hKbWl3YlljLUFfSnpZUzdST18xSkhhdjEtVjBMNVRlRC1aN2c1QXVSWnRScHkyM3FCMEFiM2NMVV9SOHZoMlc4YjZ5SEtNZ0VoZXV3aERFV1o4emVlbWVVSmNwRkFRQmQ3b3M0WmVWWDVZUHdFZGpYT3RlU080ZkxaYldyX2J1a05tMUN6VThrbE05bFlpY3VQZXk5WmZpTGl0YWhaOFQ5S1ZoSzV1OXlRU1d4cGxqTXpZUGV3MHpnNDZBZ2xfTzJNWGZiOWtYX1A5SE1fRk5nM1JzWHAyam1JVW56TTktTEF6SkN6WXdxd25SNFBVV1Z4OGcyNS1SdEFTNUZWbU4wd2JUTURBMUlfU25zVU01MVMzX2hQenFDUWJtdWxNaDJpbw?oc=5",
+        "source": "Hindustan Times",
+        "published": "2026-11-26T05:10:53+00:00"
       },
       {
         "title": "Volunteers pack 500 Thanksgiving meal boxes for Connecticut families",
@@ -337,33 +337,15 @@
         "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOUJIbXFVenlGenNwb0JYdktJRTRyRG8ybEt5eDFSLXlxSmdTLXN1ek5hU0RiS3N0Qkh2ZDRGY0xoQ3YyMGhuQTYtWmk5Q2xLVF9WanNGN3d2bjBfYVVvUThzcWtSelZ5WUdxVG9ienJBaldIcXN3eUh2OWtzZDdSSlc0LVJUSlkwRGtoejRkY0g5djZUeGVGbGFvSGQ?oc=5",
         "source": "CT Insider",
         "published": "2026-11-19T08:00:00+00:00"
-      },
-      {
-        "title": "These 5 Connecticut GoFundMe stories inspired people to give",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeGhhMkd6ejdOQ1FUWHB3anRsWlhhZEg2azhHaXVrRk12Z2lLVjMxZkF5NWJocVFzdHN3N0JoRmhmdFg2VlRkQXRldEw0TFhBdTM1S2t3Q25VblJGOGxrVkhXbWQ1RU1oNHVXQ0U5ZWRjdC1tbjZ4bDZ6NEQ0YUMzS2ZTaDNyTGd6Ry0zdk9B?oc=5",
-        "source": "CT Insider",
-        "published": "2026-11-18T08:00:00+00:00"
-      },
-      {
-        "title": "Connecticut Children’s receives $3M donation for emergency behavioral healthcare",
-        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNenNJaEpTLVpJdXQtbWlnMUVjUW1QYWx6SUQ1UWJHNUVHX0tva3Q0TXNCMkRUWFVVZ3NUMEh0TUQxRTYtUTFhVzkxbTdqZEpjSzQtNncxT1NBUGdJTmpiM2k1WmRvekg0NnNnYWxneUNkUTdMUl9LU2tWUC1xc1JZaEl5OWtndDFvOUpNdlpxZ3AtU0hsN3g2ajB0SUdwdXhNbVpQcXN0bEZ0THVuQlllYXRST2xzWGZ5WkFRaVNINy0yTUpX0gHKAUFVX3lxTE83NjNRd1JlVE8yTmtWeVhxak53TzZDLWQ5MWNNWi1yNGY4VlUzWEN5ODU0YzQ3Rm5rVHlKbmNWYjJscVVSd3A2QTg1M1J6ZWhzVmdxZmVGU1VXYmRLcDJmQ1lXTmFNUnB2TTRwMXlRUVZSQzZxZEZ1S2xERUtWR0wyRXYwbjJ5cFNDeGctTWxRYl9iM0F5X01TNml1cXUtdEF4Q2FnbURWb0pGRmdQaFdzRkZrMHI4d1Z2T01lRGxYZXRlblF2M0hTNWc?oc=5",
-        "source": "WTNH.com",
-        "published": "2026-11-17T08:00:00+00:00"
-      },
-      {
-        "title": "Connecticut family makes $3 million donation to Connecticut Children's",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNY0dKaTE0b0ZsNzUzcmYxQTdGYU5FQUhhWkUzd1NzbXNRdTVhZzY2MGJVMkNpQUZpYTVPeVNDbF9US2tNMzlRd0xZMEV1ZXhoQWNodl9VZG5YOUU4Vk1DRnVLSHVvdnM5MmpiQ0lVWHB5cXZnM3VwNFZDc2NPMnQxY2hJQW5hVzFTMTh2NXN1NUpnMDdYMnhWMnE0dlpMa01rM1pLTEVLTFNRTGNoYS0wdC0xVXg0Zkp3UlJJ0gHDAUFVX3lxTFBmM2RRdnVYSWVFOF9FdG5rbC1mUDRKZ2NZZVhYS21LV3Y5WWk4TFp3UzhobHlCLU54WVdJdU5ZMzFkcXRySG1LS2ZGRmM1NTNZLXhTYkhrX0ZldXdiLS1SNVhtbXRHZTdUMHlCZUhUeGZkVURROTYzNWlBcUthLVREdlZkMmpsS3NTZjhXVXMycHpkckhSLWhPaGZOQmZWdGNOZ2hoQmVySTVCUkhJS3Vic0JKMXBaZDNCQWlueWN4cWJFTQ?oc=5",
-        "source": "NBC Connecticut",
-        "published": "2026-11-17T08:00:00+00:00"
-      },
-      {
-        "title": "Turkey Tuesday: Volunteers help Connecticut Foodshare send Thanksgiving meals to food pantries across the state",
-        "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQZGdzYXZiVnV3QWRPTkp2dWNLejh3cENnRXNlRmU5UjVIcHIzN0xiYWFna1VjRnZGXy03OWZkRDBIUmN1M0Yxc0FoaW8wMWxzTUh5M3gzV3E1cGNLczBvQXZEOTVseHd3RWVkNlFISkxnUG1DZkNZLUsyR0YwdXN0TU9Pbkw0WHNDMFlMQ1RHaHVna01lZW1PMzFtYlI1YkdQcUhyZEFscmJUYm1JSkQ0RExYYlA3M3l1OGgxMjFPVjQ1U1p2ZlN1dV9yTWtpek4wU0MtaVp1NWRyZmpReTlsYUpnd05KRENhckF2S3JOLW3SAfYBQVVfeXFMTnRQY0VDY2VtVDBvMW1DSnJmT3RNSlBrX0Y3ZUdYVWY3WGstZnlFUERtS0lPOGtyTEhRNndTajdzRU1FOHppemRxRzFyYVhkVWF4OEtfZTdySHlXZXZSbkRjbkFJeXZkeEZnVkVfTjE4OHZJRE1acE5NcDZESnRzLU5WMFFnaWlhaTRlUTd6NkVXTEpOVXVpcXQ2T2xmdmtlamc0QWRzeElYekRXUWhuOGJGa3JYdFh2VUUzYnk0aEVJTzVXQ0FTbXZoUXZSU2hZUzI3TFdtbEh4Q2ZXUk1HcDdWeFdpdWQ5Sm15MkJyc3hIOEt1bFd3?oc=5",
-        "source": "WTNH.com",
-        "published": "2026-11-17T08:00:00+00:00"
       }
     ],
     "Delaware": [
+      {
+        "title": "Washington Crossing celebrates 250th with pair of Delaware crossings",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQV8yS0txSmduNjB3UThvUVVDTUdGZjdNUHBRN2xKQlpZTWdwQlA2SVJKVDRERkNKYkhxTTNIcHdTSXhJSEtCdjVHM3ZCTDhmX2NRdlQwMFlYUWRiTk9KY1lHU2dib2tlYXoxbVp2WmlZdUxDQlpIbGY3ckdDUFd4WFVBeFFrM0tHczJibEtxVU5wYTQ3SmhNXzE5cTZxS3VIWVNmSUFiMFg4SzQ?oc=5",
+        "source": "Trentonian",
+        "published": "2026-11-30T01:59:59+00:00"
+      },
       {
         "title": "What a Giving Tuesday donation can do close to home in Delaware",
         "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNY3cyaW1pWWkwNEV0MlBSemYwWUthWWRfWGxBTjlMWHZ3ZFlYVjhDQlB5Y2dEWVZhUTZvLUVCZENiRkxMcjZxMFZDUmlYOHdiNFVQaUtfcEN1V0lWZ1pfZWNuTDNubFpERUFEU1dBR1UyMXAwX0RrWnBpVXNsMFVNXzM5OV82ZjJqYmhvcGQ0eEtjdzQ?oc=5",
@@ -465,6 +447,12 @@
         "published": "2026-11-26T11:02:00+00:00"
       },
       {
+        "title": "Publix reopens remodeled store in Mableton, Georgia",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRnNqdGg2NVJDVUx4Ujd6SHpQai1kbEIwdk5iRjVCOTRnNExndnlBMXpKQzc0Qnl3dThWS21MWFNvSExwclpiSmZLcDhFbXl4bDRxQjZuLWI3MS10Rlhhb2VEYmtiWldic2NEMkNIcHFyTjdiclVCZ3dRZERqOUttb2VuMXY0Q3ZNVXd3?oc=5",
+        "source": "Mass Market Retailers",
+        "published": "2026-11-25T19:55:21+00:00"
+      },
+      {
         "title": "PCOM Georgia celebrates November White Coat ceremonies",
         "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPU0VhYWRKb3RtSHQ2LWFEY2lLRnhEZTlXcC14MnFtQUFaODR5eTBFN3AxSjBoYzNPSFZMVUdEcVFEWDAxM0hUY3BQMGlMcmd1eWVvN09qQXBtclNuczJTWHViMm1ZdnNlY3lHclNwZkFTaG9BTG1vZ2VXbFlkOHdqVEJuTmNocnl4R0xCdkZ3TDV1aUI3Z1hTbUFCZmtncWRfYVdUYzVWLTdpdzZyVjQxckdIN3FSam00YjN1R2wyWXZOeDBGTmtSWTNUWjVRUWdvTnQ0YXB4bnR4X09mQkg3dQ?oc=5",
         "source": "Gwinnett Daily Post",
@@ -477,28 +465,22 @@
         "published": "2026-11-25T02:34:59+00:00"
       },
       {
-        "title": "MacKenzie Scott donates $12.5 million to Georgia nonprofits supporting students' futures",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObDVIM2JiMGRIc0NhS2ZKdGQzSFBVWEJXa2VxTURUMm9CRDVBbTZCSXVqeHI0WUdFU2h1ZzVpMlRSdkxCOWtWTmVwQm9Yenl0cDVfTzVIamo4VzlMNkhYdW90LUdXb0xBQk4zTzUtWWhDeUVad3JRUXpCZ2t6Rk1LdVJGbjlNeUxkWk9JRi1UeEVoVUQ1QlNNS054SG05QmFuNHRiSEZDMVZQZG95M2ZRdlRvMWRES0NrVFgyTFlRU0lDZw?oc=5",
-        "source": "CBS News",
-        "published": "2026-11-23T17:50:20+00:00"
+        "title": "Georgia Power celebrates 100 years of Network Underground service in communities across Georgia",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPanI2LWxSSVlxMU9pX05zdlk1bWpLVXE4cXhiai11b2x4UHpvWlhud1JHQlVzZnRDT3RTNm5Zb1VmeVhUTVp6a3ZvMUo2R1RGZ2U1SVFHSDB2NEdlbFRsc3d4ZEFhOHVRZDlzVXF5ZzNOMDhaazhVYTNsaTFsSkh6N1lIa0RFM1JSa3dQY2ROMjlKTTJoNWtvSUZaZWhuNEE2M05CY204bEotMElpUExmdWRodENDMGNOcnc?oc=5",
+        "source": "Nasdaq",
+        "published": "2026-11-24T17:57:00+00:00"
+      },
+      {
+        "title": "Georgia Power makes donation to Go Fish Education Center",
+        "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNLTA4RzlxaV8xZ2dyWlNJWmVkSWVFbmtndHZ3N3RGZ0dKYnBiMjJzbi1TeWVOdG4tTDZOSExlMXJrRGV3dWFyWUVlNHh3T2xjbFZhYUJuWUdxeHdlaXFvOEtHTmdiOTVDanluYm53NHRWRTk4eFBuc3lpQ3YzbEFZX2lNRXNoQUNYOTVSRlg2bXN6YmZ6Nkozb09BNmpuVlN6V2NTZHBnNEs5V2k1Y0t4X3ZZODZ2WlI5YjlWV1RaTW1fZ1Q1X1lJbWhBRlhLZVp3TEdmd3pnQTBja2RF?oc=5",
+        "source": "Griffin Daily News",
+        "published": "2026-11-21T08:00:00+00:00"
       },
       {
         "title": "Southeast Georgia Health System Volunteers Hosts One Stop Shop Fundraiser",
         "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTHpEb0l2LXR6cThsbG1aWkU2TndoRktPSDdhTTR5bDU1LV9hSkEwd19FTlNBbFl4N084Wk5tZEZ5aWVLUjBXbmI2WFRra01UcXpUV2dvcHZmY3BnN1ExeV8zUVNMeDJON0Ezbjg3WXRUZmhtdE9qdmV3eXN3bTNXY05ITGFlakRSODF6dlFLN2gxc09IbUwxLTkzd2JLenNjYy1uTFlqSWZINWdyaHc?oc=5",
         "source": "Southeast Georgia Health System",
         "published": "2026-11-21T04:55:20+00:00"
-      },
-      {
-        "title": "Hospice Savannah Celebrates Opening of The Kole Center for PACE Georgia with Ribbon Cutting",
-        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZFJmOXdEbnY5OGpvWUNaOWhCZGhoTjhadndyeWVBdDBUa2ZuRDU5Vm5DTzhmS3FiNWlOWTJMaUp6QVhNOVpCWko1QmhKREg0WmZQb3ZISThkTVhrOFhBNnZDMkJ3aTdCS3E3RHhNSER6cm9yc3lBa2xXTVY5UGVSc0hVVk96RkRjVl9XTlpTajZEa1dOeWwxbmZJM0xsdjRPazFRRmdEcUJXcXc1ODdKRTZ4QXJFbldDSkdQVEd4WkhON2x5VmVDMXJibjJkQQ?oc=5",
-        "source": "The Savannah Tribune",
-        "published": "2026-11-18T14:10:43+00:00"
-      },
-      {
-        "title": "Luke Bryan talks returning to Georgia as 'American Idol' marks its milestone 25th season",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA1T29zS1lHTmE2dmRkbC1QZU9YSlZZd0pycmx0YjZ0NkhwR3NTdHlRcTRHZ05nRmNkbWNPajU4Q19NNDk5cXdLQ0dxWFhnaVk?oc=5",
-        "source": "ABC7 New York",
-        "published": "2026-11-18T08:00:00+00:00"
       },
       {
         "title": "Georgia family donates 50-year-old red cedar for state's official Christmas tree",
@@ -521,12 +503,6 @@
     ],
     "Hawaii": [
       {
-        "title": "Rosa Lopez rescued nine discarded photo albums outside her Hawaii home and spent weeks tracing their owne",
-        "link": "https://news.google.com/rss/articles/CBMikgNBVV95cUxPVzBNOGg4X29raVNteWlwU3dCVmxmMjREcjRBM180bGhJZ1k4ZzV4Ni1BeWk3cUd5UmJ1ZlpLVy1zeGViNi1LcnhzM2RqU0pBdmpRcTJPdXIwUTF0dndnT2lxT3BqX2JuZXRpSHN0dmdGX3o3VkdVVk8zbFR1ejR6X3lqUlJFUU5oakpPRktDVkJwMHVqVjF0ZDRTRkR1QTRHOTFXWWEtd1IxdWlNVE5jbXVJcUc4MmxsNTczSzRQM3ZzRWY5dUhMQ044RFhLWWtFdGRvdjBTVnpaVWw0QW9Nb1VsakVGb09MU2VGVGdsQngydzhvSjBYeEUzaXRmcGZRRWlwdWZ4S05oRGxFbEJzY2E2UjlONVFrUWpNYlB6UHlDd3dDTUJWUTdxOE02QzhlTzFjSVQ4ajZjSUJZd05aanNtQ3dZbFliUjhJNG4tZjZJNGxqUHo5RE1kRU84LUZDaEVXQ3psdXNrb25WT29ydzBrWU9tLUVqVUZINExfQUZPSWJqWWh2ZV82aXp6SW1OY0HSAZcDQVVfeXFMUE42dnBPLVBhdmR3clg3MjhkVklVWXF1cVJySXVIQnlqN2V5Z0R3a3duSGhnWFE4Y1dIRUVaX2ZhR2VZS1N0VTJpQWZ1MEwtSWdfWGxIY3VCMEQ4VWdmQ2ljNTdSTUNMWmhlOEhiUVBlazdnNlhjRVVxUWZnX1ZBVlNmT3FLRnowS2F6VDlNYkdMNHZxeFotcXdnMWljQ1VaaGFhZ1Y0Q3VFWGkxcTFVWDE0NFp5Y3UxanBNQkJReDBRUk1KRzR1d28yaFpQaWlNZDhJRkg2dEdSZmRCOVk4NHBCQWdCWWNSMkE5VjhpTDBzcU1hUFEtek9OQ3pFTEtnV1N0NVlMZmZoQi1YalpOODFXaWJuMHQzaEFWMzAwOXZ5V1pXZHZ3eW1fQ2luY2N4V3ExLVFtamRnaURzTDc4eUR4RE0yU3JZMWs0b0lCbGowbUtBM0otUlpRX0dUWVNNWkswXzZSTnFOTjUwRmtjQ2J1MURoRDZlY2FDVGVLUmdwMTRnampBeEJYNS1sUFVWYWNmaWlRU2M?oc=5",
-        "source": "The Times of India",
-        "published": "2026-11-28T06:32:00+00:00"
-      },
-      {
         "title": "Hawaii's Lyman Koike Joins Blood Donation Hall of Fame",
         "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSGhseFRSZTdaYnUxWURVVngxRENVZ0VCR0R0ejloYUJzcW1IUDFlSFNHQzdYUHYwTnJSWE1vU0JpMGwxcmNSQnp3MnRRcmt2NWszaXE1MnZfZkVGT3l1d0dxbzhka0JDVlZDV0ZkaVo4czRqVXRQY19OdUVtVlpBbzZOMkZabEUxaDBIQURwamRpWGlCUXNJQ21pY3A3TEFOYWZuR042czNRel9Ka0R6WTVwWXpKUQ?oc=5",
         "source": "Hoodline",
@@ -534,9 +510,9 @@
       },
       {
         "title": "KTA celebrates 110 years of serving Hawaii Island",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNT0NERjhlM0N1MXcyTE5nbU8wUUtoVFE0Vm03QkhIUmdwVUVTSlpZVlpjY09LY1JvdUZaMkxZNUVoNzg0VkFBZ2Naem8xUG42X1VqTjFWSlE1NFVGbEhONDloUXl5TUpLelJuS0tCMmFabVdGQzdFOGxicGNISXhJZVZDbFpIdXl1emlKd2d6bEd2eC00ODRxQng0MlliLVpLMUdnWDdHMjB4ZG5NeU1N?oc=5",
-        "source": "Hawaii Tribune-Herald",
-        "published": "2026-11-26T10:05:00+00:00"
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcnNwY0hpWHdXRUstWnJhbkRMc053SnA2UDYzZHpqN3JqQmNoc1hfRlZYLUtfTlFSX1JBRWc0Q2ppSm10NGd0bmtuMHV0QnFIY19zTXNhWmRfUUZnWktwN05EZ29VLWNLcHYwYWZ6UE1ocVdWZ3FDT19BbFR1cXR6WEY3RHY2bEE3V0R5ZVdvQXVYV05VQjRUUEFhM2JaajZQc3hHeUJYOUM?oc=5",
+        "source": "West Hawaii Today",
+        "published": "2026-11-27T10:05:00+00:00"
       },
       {
         "title": "A Hawaii Woman Reunited a Chicago Family With Nine Tossed-Out Photo Albums",
@@ -557,18 +533,6 @@
         "published": "2026-11-20T10:05:00+00:00"
       },
       {
-        "title": "UTEP celebrates a point at Memorial Gym against Hawaii on Wednesday, Nov. 18.",
-        "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNSGpjZHVuM1g4VVJRel9nMU1reVVrWTlETURhbUtFUXZscnVsUUZ1aFplSmNKS29ERDAzQ21MN0xxa01oQVRpRFpkcGVmajNFMkVLX2hIQWdJNExTNFBYakcwcVZEbEx2d21SSm9mZkY3TElPWmdmMjEwSl9YOEVXQjg5NldjdEZDSHQ3OEVMTExsdDJVZTYzQ3VzM2tMWTVNVmJVWEtYekYwYTFuaTVHRldVSkF3VUQ4QXFELUE5OXRRMzVSWVJRaVBPTEd6TFRIbGlUbUJKZ0tzbjBmV2l6cDRfNEphQzRCVTQ1RUo1a0JnYnA2WkQ2WFRKbF9yQQ?oc=5",
-        "source": "The Lufkin Daily News",
-        "published": "2026-11-19T04:24:39+00:00"
-      },
-      {
-        "title": "Darius Rucker Reveals Hollywood Actor Rescued Him From Drowning in Hawaii",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOX3I1QjJFRVBmdVJsM1R1ZzI4d3ZaT0liQW1EbS1mS1k3SmZZaWtrR3pQVDF3bVNIVHZZNnk5WlJHTTNGM0Q2ck15MWtDOTRPUnEtU2k1UHVYZW1nelZhQlNMQm0tS1JFeXRFY1diTkhNVmFjSUl5YnV1YWFSdllLNWdCZXI3OG5PeGVIS1F6Q0Nyc3NnZl90anVKNmpmQWVXcEJDSkpnaWNpZw?oc=5",
-        "source": "Wide Open Country",
-        "published": "2026-11-18T17:42:53+00:00"
-      },
-      {
         "title": "Hawaii musicians honored with Lifetime Achievement Awards",
         "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQckprLXFHc1R2b3FSUi10R3p5bklOTkFqSnFQeEd6TEQ4UVdXeVM0YklrRUphRlJVLUxpb1gwLWpOVG5vUWM0dVRtOHk5bkZwdkJyRHNBWkFnVGlDR19RN044VGZWYWtVYllHVVhSaEJyMkZWMmVCQmZWWUR1bkZDa3dkZlFKWnVNbGtXeVlQaWxDTk10bnkyZTNXNlNrSWdnZWZmLWtXYnU?oc=5",
         "source": "Hawaii News Now",
@@ -577,10 +541,22 @@
     ],
     "Idaho": [
       {
+        "title": "Donated patriotic books to North Idaho libraries now available",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZmhpaTVCNFlhZFZMQVZQYlRKbzdiYlRqN1J4RlMtazVkWkozcWNELTI2a3ptbGRDNWpZT2ZUWHhhWDRGS3ZibFZ1Z0JScUJsejFjYm9nLVlQS1N5d0VfM3IzTUFlYUxsLUlDN0pXaFBTOVBVUG51SkRTbXU3U2VJTjJiS2I1WUZXSXdZaUw3NWc0Sjhvak5SbUhfaHE2eGxGUnp4ODRKQmMxZGJuakRaandn?oc=5",
+        "source": "Hagadone News Network",
+        "published": "2026-11-28T08:05:00+00:00"
+      },
+      {
         "title": "Idaho veteran and local business owner turn Veterans Day act of kindness into friendship",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaDF2M0ZoRURMRkl2TjRONjlPVEo3MHVxenAtWTVuMVR5bkN0RnFkenNwV1JSWlJMUnA3NVV4WEFpMVFTUW1Jck5HMklXZ2NZbzY3M3FUQWs2UEY4bGZJdnFfdGZSSXBBSXdWWW9SemZKbkRQb1JJLTFjNkpxX1Q2d21lV08tTThOQ0RnYVR4aGNUbGdl?oc=5",
-        "source": "Yahoo",
+        "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQTU44V183TlBwRzRtSmsyNmFLY1RQNjRZTDU5eVhCakVHZzczbF9nckVmQXZ0Z2R3aWtTU0VkUjRIMHdrWGx0RU9OQk80eWNxc09MVmN5UmtLVUoxazFaRXBCdTJxVW9KNFBMUHdlSEV2UmJXbmk0cDlCb0FRdUhxLTRDTjQxVmNCMno2TjZSdWc2ekM2akpRUkJIMlZIbXRsRE56Q0NxUXA2MWdUTVlHVVl1SzJfc3E2WXVMNnZPT0l1ZHpENThZTGp1anU2WmMyVWh0Q1VBSDhoMXBySWRoOV9WNllRbVhjcmU3VW1NUE8xb095YTVaTVNBeU5UbUR2elJyZUFGSDl4VG8?oc=5",
+        "source": "KTVB",
         "published": "2026-11-26T00:37:00+00:00"
+      },
+      {
+        "title": "Great Idaho Food Drive wraps up with final donations to Idaho Foodbank",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMHJMTEJlRDgxM0dGUFZsZFQ4OElzMVpMUk1GR1dWeWdhVlA2aGl6YXpOazAtYVNOdWp3alpSc2dkNHdPVDZSWmN1R3FQOXNucHc0V3F1Mkx6NlMxQW10X0xaZW9aUjhGX2ltUHdpWUhfWmVreHlEY24xWm1iRDFXSWE3Ukd0LTJ4WmVxdTMtdFU2OE05LVZVRnRvLUZvNUUxOHNmSmV3?oc=5",
+        "source": "KBOI",
+        "published": "2026-11-20T08:00:00+00:00"
       },
       {
         "title": "North Idaho College celebrates new American Indian Student Center",
@@ -593,9 +569,21 @@
         "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYWJCS2FrSURyd0piUlpzaURJWm1rclZoSUdoZnlWajhNbDZVWlp4WkZrLUhtRkJtOWdxV2d2cUpQRGlKbXRVYmdqVFNxbXN6WmNNamZiWHVXMkxTNVZGbDlUcUVOWWFkMjFZT0FPc3ZPNEpjR2xBejFVVkN3Vy1LOTZrWDZLb2RyNFZkbXR0dzBJS1dELXg0bkJDOV9TWG5ZX28tQtIBuAFBVV95cUxQb1hSZTA0NmROTlV6YTVxNE5taW9qMUQtcDJTT21FRDhQd1RoVzFWUmp3V2R1Q1hISXJ4bEJOTVZTbV9RTHVTRFhOTUt1R3E5VlNDcDJNc2tvY3dGMTZ0X2FfcWc1UmJ3SFFoWUUzUXd4UVhURklQV0NsVFV3LWVsSURYWFJUMVF4a01KQ2VDR1FLdGJ0VzdqOWxscmhVRXZiRVNhbVdCQW1rVE9BVU0tMW1kZkJrWFI5?oc=5",
         "source": "KMVT",
         "published": "2026-11-18T08:00:00+00:00"
+      },
+      {
+        "title": "Idaho Environmental Coalition, LLC (IEC) Sets Sight on High-Profile Cleanup Projects",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONzNUck1lMkE0QkxSV2RyVmJsa1BnNEt2amNndVFIYk1ycDlfQzVzbDlLRDdjRkdjTVJDZjl5cURscUI1bWwwaXk0NFlvaFdINWc1Ylp6ZkZyLVZwQzVtS1NhM2VGNjNGdTdxbmp6akM0emFzb2xRT2FqcmdIUmdMLUhYbklLMjQyQTdYZnBqN2g3dmZPa1Q3YUNCSV8xcWVESEt0N2RuRzBKazJwa1FSaldaNWVuSTJjSUtPUg?oc=5",
+        "source": "Department of Energy (.gov)",
+        "published": "2026-11-18T08:00:00+00:00"
       }
     ],
     "Illinois": [
+      {
+        "title": "Illinois Pork Producers Association Donates Over 101,000 Pounds of Pork",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTmhYczlwTXpqLXU5NHZEMjlxMENxclprNF9IMFFtR1FyNFZMckNiYkpibnMxNmdyTzJDUnZBNVk1UndRNnBDX0xOd1JmS2xla0RrcUxINjRtYmlRanl6bHdZQ3dWZm5PaHVaWl9NTi03SWVrcmhjYllpQzkzVzBmUHJ5LXpwTV9JWnp6eFU2VXI4d29VZ2c4b3BuQ29kWGV2?oc=5",
+        "source": "Radio Monmouth, IL",
+        "published": "2026-11-28T11:50:08+00:00"
+      },
       {
         "title": "Sending money overseas? New Illinois law adds DREAM Fund donation option in 2027",
         "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBQVkU1VDNTNnM5UTBCcHo2WkR1NnhLNl9SZFF6a0JSSWZrTVowa2hGNWxBU3VmYUNGc0l0Z3ZDZFI3UHcyWXpZbm92M0E2ZkxzU1lqV01lVjNZWnNJd2lxX2tJZGNCMTBrY0lHSjluWm16NGIyMXNhWmtaSEXSAYIBQVVfeXFMTnZZLWctN1NQRnVFOTFLekJRYXU3UzBDQ2MtVGluTXNNUXlaUGpHZ3VvNnd3OG1maTJfSk5ZUk1GaHFzMTg3N1FkQ1pFTHlqYk5HaXM5c2xVUlppZXBIUlV0Ymo4WFh5SkkxSGJzWnk0Y3hjamphQ0ZCYUQ0bzlfdkhjUQ?oc=5",
@@ -615,16 +603,16 @@
         "published": "2026-11-27T13:09:19+00:00"
       },
       {
-        "title": "One Illinois Town Celebrates Thanksgiving With a Turkey Testicle Festival",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSS1GRk5ITFFHLVJaMjVUVUtDaEtjRFFpQzNLVWZ4dGhkazNqc3pvUUQ4eEJvM0NVREVnc0RqMHdaczNFY1ZkbnJGOHJYTTBaM0NOWllUU0JPODlieFJnTHhXVFF4SldaYk9yWkU3MUpFOUp4aXNYMUdkV045X1NvN2R6QmFTX0lzTkF0VGFWanFNQkQwY2VxZlJyT2M1dkdZUG11TEl3enF3Zw?oc=5",
-        "source": "Wide Open Country",
-        "published": "2026-11-26T12:00:01+00:00"
-      },
-      {
         "title": "Illinois man wins $1 million on lottery after act of kindness for stranger",
         "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZDcyUllVVHktaGZHZ3loVHk2cVUxTVVKQ2tXUHJBNlhkZENodlZfenhhYWdOMU9OYm5vZDdtZVZ1QlBqSnluYlFTZmNGWjlyd0w5SzFsMWxKX0J2Ymt4UWZmZVBIbjJzZmZEbE1xc3VvSmFoZF9jajFaQ0NWSE5XTUFUWmF5VzlRYlAyNmhlTmxtZHl3eVdDdEgxamZhNDhLUEJUcTdobFdzbGZmZFI1d3VWM2h2WkpnZ1RWSdIBxAFBVV95cUxPMWVkZVhXZVJ5LWxFLWh6Y0RIdHJMWHJXakRCLWFVMUxVLWpPVnVLbUotdTJqak9MM0VZcTJlSXBmTTRFUHRLcUk4S0N4QVN3NlpCYnN3Zl9xRURCSkRJSklwN0ZYRkZfbXV2NkJoUXVfWVNWWkg5OUxNeGlPeVRDUExPMEo1UjNsN3RiT1F0V3FSZ294WnZfWWpkNFdRUjgzeVozdG5KTmM5eUhKSUxfYWI2NWt0MU9QLWdkaThnRTZTd3Mw?oc=5",
         "source": "NBC 5 Chicago",
         "published": "2026-11-26T00:04:55+00:00"
+      },
+      {
+        "title": "Northern Illinois Food bank receives $25K donation from Amazon",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4d3dhaFdfbzNTb2VOVGdlWVdLMzFMQjdOUWJ0Q2FiR3RodW11aHpNTzIybEZrSXplQ3BIbzdXREZSdHNlZzJ6WXNRMVpoZXRSZFhacmZB?oc=5",
+        "source": "ABC7 Chicago",
+        "published": "2026-11-24T17:50:00+00:00"
       },
       {
         "title": "United Way of West Central Illinois Celebrates Success of First ‘Team Up to Fill Up’ Food Drive",
@@ -633,10 +621,10 @@
         "published": "2026-11-24T14:03:57+00:00"
       },
       {
-        "title": "Illinois 17th Circuit Court celebrates 13 adoptions on National Adoption Day",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQM01naXJQU1Vzb2JvZmd6VWVHVmVVMVJUem9JS18tVjhtNzNXbTRIVFlfQ3IxdjdyaGFtRzlMZ2t3QTYwZ1pzSVBhZUJNd0VQdVhQcTFzTVFnM0JvdUx0SGZCc3gyVDc5Y2RXZVFaSjUyYkl3MXlYWmlmSUxKTGhXRV9kdHhVZ0piM1owSUhiZDE?oc=5",
-        "source": "Yahoo",
-        "published": "2026-11-22T03:06:00+00:00"
+        "title": "Lockport High School’s McBride honored as Illinois Superintendent of the year",
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSHRob2FJS1hKX1k2LV9MaXJTUktyZXNtYVotWFUyNjJRZlNvZ1ZmSnlweXFBZkxWMDdSTmNRQnNTQTJRaW42aWdlTWFPa1VtRV9tWUZzOFUxdXdLRVJsNkFKd0ZVZnJ1cm1FMXY0bVdCR2l2WHkySTV3OXNMQS1sRVRqTmNLRkhGNlZSV3ZtcFZvbEN0VEs5VngwaHBZQ1pXN2xGZ0xZYUc3QS1KYU5Rc2laemFYWVh1UWFvM0hBbjdLWXo3al9PUTVR?oc=5",
+        "source": "Shaw Local",
+        "published": "2026-11-22T13:00:00+00:00"
       },
       {
         "title": "State of Illinois Honored with International Startup Ecosystem Award",
@@ -761,6 +749,12 @@
         "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUFZPb3o5MC1IOTU5czRGZ2Y3Zm5fMTNoclRqUFljUHBZRVVTV0FjTFNtbGVJTjJFTGEwelJYNGRTa1ViWUxrS0Y4RnEzRjBzOXdueWxLYkNKU2lBMFRySUlUQmxDRFo3NXh3QTgtSE0tYTVsbHc0cm96QlgxNmNsazlkUnBKUXNWZHFzdUwyc0FGb1RoemswWmlWVGg3bmFCU3llOW0wNTY3S21QczVvUXNJOExoQQ?oc=5",
         "source": "KCCI",
         "published": "2026-11-17T08:00:00+00:00"
+      },
+      {
+        "title": "Keokuk Walmart celebrates remodel | The Hawk Eye - Burlington, Iowa",
+        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTUpSNGczUWF5NkZwOWIzWEtXRjNRbDNuYloySG1oSl9pdWlMdGNNdVg5SlgyeHFKNnUtbU1aN05tOFVkMXljX1YxcWZSWkl3a0pTN0RwTk9aeDlYTFJZaXo3M20zMzZfMG94dG9uSlpnVmRZdzlOcG9ZNVVxdG15NHloV091WnZ4cndlTG9oNXlRZGRDOVNiamloUFlNMkJxdE9YQjNGYXg0bTFzTWpSUHhFd1N0dGIzdVZSM2x4RzRDNm5tV25SeGdWUGc5Tng2M1dXb2V4cw?oc=5",
+        "source": "Daily Gate City",
+        "published": "2026-11-17T08:00:00+00:00"
       }
     ],
     "Kansas": [
@@ -825,6 +819,24 @@
         "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOEV2N2FzTDF2V0Z4dmI4TV9XS0Y2YUItSHU1QWt2ZG9Dbmdla2NkZl9QdXRHNkU0SVNGS2ZXSFRYbGF6ZjdVRUN3UkRSaEZmbmEzdzh0MmZ2OE5COHY0WjhTVmU2dWR4c01kTWtYRXh5RExYaFZJTV9IekcxTmJRSnJNQzZ0ZUtF?oc=5",
         "source": "Parade Magazine",
         "published": "2026-11-26T01:18:00+00:00"
+      },
+      {
+        "title": "UK HealthCare’s ‘Circle of Love’ donates gifts to Central Kentucky children",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcTA0ZmxNU1NPWUpFT1oyalF1ZWNmUE9UMjhVck02WUZEcl9yYkp5eDVqckdHQ2NaN2VYc3QyaFY4LXo0Wm9SYjN1QW94NGlnZEVIZS1wb0lzdXpJZE5ZMWRtbEowcGdlM3RnUUVEOVZHeUJyWUFCd0hJOGlrVUdkUDgtLUlQc0xPdEo0bU5pem9sQ3dGSGhmVVZzOHNNb0500gG0AUFVX3lxTE1wQlh6cTBTM1JKZW9fXzNiOFpZX0xOZW5aaU5ack9ranNOcmFxUFlfR0dQVVJPaDczdjdfVkRTSUM1eEZ1X2JpR3FPWkN6LW9adG50aUZ1OWljOUVBVWpfNC13RlhSZk5seC1zQWdpZnNOV1ZKeUEtM3laSXJ2T3pSRU9YNVRBUUFJaEloOVdDbGNkTVpkVVhPSVpNaTZ1UjdXdGhEYmcxRnhSejJvWjFkcTFEVA?oc=5",
+        "source": "WKYT",
+        "published": "2026-11-20T08:00:00+00:00"
+      },
+      {
+        "title": "Kentucky State Police to collect food donations for annual ‘Cram the Cruiser’ drive",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVXFlTWg2MkQxVlZBZkd0dkNYaHRyZFdQcnVCZ3RMalB6QjNHYUtiZVU1clNES05WYllIWTFwN3k2UThiR3pERzVjUmF3bmxuX0hGWm9mZW5lRDNZRkFZUGVFQTRvQi0tLWxORDZ6UDdHM0wzaklyeG9YZXdWZkloSFhNMDNOcGtSRjAyQmFJWkRTUjlSV0xiejBsYUZuQkc2QnpNZlJMQjRUa0XSAb8BQVVfeXFMUFM3MjNQZnpwX2FrUC1XN3ROUUF0WEFfaFprdzBBOTV1M05Ya1RDN3dEQVJJYnVSU242ODJLRWRPV3NTbkZkUGxkOXlsbVJOcWVPTEx3b1hwZndmeklER2pFdjlZZEVvZFJWLXM4ZklaOEc5QnBBS3Z1NnphYlFpQ1RaQTVWeDZEcGpNZEtPSFRDVUFWOWZLcTVFbzI2c3BOX2lIMC1aam52c1BYa3ZzWmRzbndGNXI1eGRHSWJFWkE?oc=5",
+        "source": "WDRB",
+        "published": "2026-11-19T08:00:00+00:00"
+      },
+      {
+        "title": "University of Kentucky professor, researcher receives international food science award",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYkhhazVJYVZKbXplTXdUeFl3UndGczdyRXdKamtoMEVXQ3pfbW9fbWZORmdTNWxka0pROEdHcjRBOV90YU9QMU83Y3NWS0VWX0JSXzJXcnpTaVBHYmZrQl85RFU0VVlreDV3MHhqZnFZNEtCZWl4YXV4YVlobmVuaVM1V0lKbnFqSnFEUVFFRjh5b3ZkTzZudmF3b0pFa01uQlVPMnROT2txSnEyZThoWjZXVWhQUVZtTnc?oc=5",
+        "source": "University of Kentucky",
+        "published": "2026-11-16T08:00:00+00:00"
       }
     ],
     "Louisiana": [
@@ -853,40 +865,16 @@
         "published": "2026-11-24T07:08:32+00:00"
       },
       {
-        "title": "Source Louisiana Accelerator program celebrates first class, preparing local businesses for major contracting opportunities",
-        "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPUHlnMGlfc3M2ek1IeURyLXBWRHlfNk5RM1F5YjN1OW0yQlB0TzVfdXNGNGNUdGRZV2NfVTZFTXEtSEE1MGRIQXpMTGc0eV96d2VmbnNzS2VHTHBUVmV0eWlqSmlaeXRwTEYyS1BCQlE1UEdabDFqNGlidzZRbUFrY25Nb3RrN1NMcE1VbEVQQ0Vqc3hlbUxxeE40X1AxZWZUQ0txTmJvRTNkS3p5WVF2SlRISnN6czFROVliSjhGdXNhVUQ2NmptOTJCVkpJSFlvVTNIcXFYell2aEdzMWVhN0xhOFhoenhDNkR1MU02Wks5YkFYRkp6eDdhREtWdw?oc=5",
-        "source": "www.kedm.org",
-        "published": "2026-11-19T21:02:00+00:00"
-      },
-      {
-        "title": "Anderson looks for improvement after Louisiana Tech loss",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNc1Y3VDR3SVJqNGJaUUU2cWhJX0FPNGRxaEJEYWlKZjU2VlppZmoxUDJka0R4NHNFMk1IcndMaWVlRXJaREVtR1RKekVwckNiUzJtYVNiU2tnUTA5LUNkeW8xWFAzQ1VlTlpKb3BmTUs0aDkzUTRlQW1nMHNRMnJJZklmT3BHYWp5ZjkyWGQwbkc5ODVjcUExblQ2MlFJalJ2VEE?oc=5",
-        "source": "sm2media.com",
-        "published": "2026-11-18T18:30:32+00:00"
-      },
-      {
         "title": "Statewide movement for cleaner communities delivers measurable results across Louisiana",
         "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPR3Z4RDlGRExwdWVENTBzbEZUMkNZVkFwbG11SXVuUUd0Wl92RUNtSkZSNmpSOC1ZRzJKbnU3RVV3ZDJfYmZRX0pOZUpmRDFuc1JWSDJGMEotckNCYU8tYmdsTTZvT1llaWV6YlJpYjZFZ28yT01WVkc2QmR2MXkwakpiYzJQaWc2Ry1lQXRoUnk2MmhuWGJMSWdDT3UyX2Q1cEVKOXZ0NVYtY2lHalBaX0xoYw?oc=5",
         "source": "Bossier Press-Tribune",
         "published": "2026-11-18T08:00:00+00:00"
       },
       {
-        "title": "Bossier City police officer among 13 Louisiana officers honored with Fricke Cooper Achievement Award",
-        "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOVVJKeUtKTDhqb1V6YVdLQUtQeDIyQnpLTHE1Z1B0amVGMzlSZ2RJR0JvLVc0TEVTWHQxUGZDSDBadlJ4ZGRXa2d1WkdYSlc4WlZlT0xJbXZlLU1NbmRIajVIVGxmaTc0MktaeDJTX1BtUlRpalJqSUNHLW1lRjNNSVB1SnVxWlF0VmN3SmJXWU4xT2s3dkhxWEs2VXFqSkdXc1VEbHFQSVlra1BKcm4yUEtDcVRBQTl1MDRseTE1QXpmaFVOdFNjQ1JFcVJFMnRFY0FKUHRLbUwxQW5KRktrUWd2dw?oc=5",
-        "source": "Shreveport-Bossier Journal",
-        "published": "2026-11-17T11:52:04+00:00"
-      },
-      {
         "title": "𝐋𝐨𝐮𝐢𝐬𝐢𝐚𝐧𝐚 𝐒𝐭𝐚𝐭𝐞 𝐏𝐞𝐧𝐢𝐭𝐞𝐧𝐭𝐢𝐚𝐫𝐲 𝐇𝐨𝐬𝐭𝐞𝐝 𝐕𝐞𝐭𝐞𝐫𝐚𝐧𝐬 𝐃𝐚𝐲 𝐏𝐫𝐨𝐠𝐫𝐚𝐦 𝐚𝐧𝐝 𝐀𝐦𝐞𝐫𝐢𝐜𝐚 𝟐𝟓𝟎 𝐂𝐞𝐫𝐞𝐦𝐨𝐧𝐲 Last week, the Louisiana State Penitentiary (LSP) hosted a Veterans Day program that honored the service of individuals who served i",
         "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNnNIMlNkRkw2MXhrdmpZV2hEMmFZdWo5WTIzci1RQmdKS2ZVQy1rWDZpZUdjRUNCWU5ucEo5UTZZbkpsSmRUbFhDbVA4a3YxcDBQWEdIVzVOQUF6eDRKQk9QTnBieWRTV3JQUUJZUkRWTkVxV2FoMUFWZmFObUt1OUlFZkRqdjNObUV6ZmplRnB2MlN1UnhQZXFISExqU0FFRTJXUzA2VWpoQTJIeFAtMkdwV3ZVUGNDdTZoNzV5eWM0ekRsLXhyanhnM1RpMF9CUmpib1QxV1NyNnFyLUg2Z1lrUQ?oc=5",
         "source": "Facebook",
         "published": "2026-11-17T08:00:00+00:00"
-      },
-      {
-        "title": "A Louisiana Kiwanis Club Will Fry More Than 1,000 Turkeys for Charity",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcUJhMTlYSnduNDdwSHRBdHNuSDQtOWNucTNPYlpwMHRjMENnZ25HVFNOMWQ1Tk4yQk0tY20tcThxQmFBZzZBZHpXcFRaLVo4Y3dLelozUEQ5RmIyY1N1YnpiTFpzOWI2MDVCUG9aQXA3aGpmOXdMM2p4ankycHM1YnBsU3dpNHUwRU1zaUhkNFV2UjdpNWRYUU1iM1RDT2k1Q1E?oc=5",
-        "source": "Parade Magazine",
-        "published": "2026-11-16T08:00:00+00:00"
       }
     ],
     "Maine": [
@@ -897,10 +885,10 @@
         "published": "2026-11-28T15:01:40+00:00"
       },
       {
-        "title": "Ricky Craven donates $5K to Maine Veteran's Home",
-        "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWTZ5ZVVPUkd0RUFyTDRnX1Y0dnBzOUh3Z3htX2VuME1fZ3UxY0tLckRHY1pyZnJQYTU5VXhETUR3eGdyRzRUbFd5eENnNWZXMmZ0a3pvdzFMOF9SOXhIVW5fUmlSMFZLamltUmx5VVFJdnozVjI4MFlVQXBzZW9ub1FPbnZqejN6WXA2R0JaRW0zRVNIYk0yUTZBNUVHV28td3gxR2hSZTRHQVJ0X2ViSXdBZlZ0c0FRTE1BbnEyRWRrenlScmQ3MGhsTHNQR2p3RkVHUVh5dU5YaEl1NV9aV29jWQ?oc=5",
-        "source": "foxbangor.com",
-        "published": "2026-11-26T02:43:00+00:00"
+        "title": "3 Lost Hikers Without Lights Rescued In Maine",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5BTG5OYnh2SmRLVm1WbHFGTm9rMVlGMDRzUzN0WmZwU2ZfZXdGYjZMVldVazJFSnd5Uy13ZkVTNEwyRWphTTJrMXU5RURRU1ZOWjZjam9Db0FDQjNUOFRweXY1bWZvVXozV25LaDdB?oc=5",
+        "source": "Northeast Explorer",
+        "published": "2026-11-28T14:41:23+00:00"
       },
       {
         "title": "Coats and Toys for Kids returns with nine donation locations across Maine",
@@ -913,6 +901,12 @@
         "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSVJybGF4VnNEM0d6X2tUZVdLcjI4RjRVWEl2YnRSYm9ubFQ1SWVjd2pETHZjeTU0bm5rdjY5VDN5dnR4QXlPdEdpb09heEgwZzJ6eGlqcFJJTFpaTUdIOGVQSVY5TG9aWUduYTNPcWUtX204X3dlMlp5OWlaZjFidUJsSUliZjdDU1hCR0xQenFtcDhTVEVTcDhkQXUzUk5kSWpFS1RjdXB4RWRGV0N3bDNVWGFQbVVT?oc=5",
         "source": "AARP",
         "published": "2026-11-25T08:00:00+00:00"
+      },
+      {
+        "title": "Seven companies honored at the 2026 Maine Family Business Awards",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUmVGaEtYQk9jOUFKQ2VVMGtfYWRYdnBOQ1lJQU5lTm0wVU9RaUtLV3lhY2EtbU9tdzFkWDNabV9Cd2RzeFJ2d2JkVDRtMGFUN2lYdXR5YklGY0lvZV9JS3RRb21wOTJVSWJkUGtOQzRqNlZaY3N1RTFrTEN2YUZ4WDVXc2xnTzc2eEluX2RQcXgwb3pfbGJ3bldjdVNXMmpyNTZJS3NNNA?oc=5",
+        "source": "The Portland Press Herald",
+        "published": "2026-11-24T21:51:27+00:00"
       },
       {
         "title": "14th annual Maine Harvest Festival celebrates Maine made goods",
@@ -939,12 +933,6 @@
         "published": "2026-11-18T08:00:00+00:00"
       },
       {
-        "title": "Chinchillas rescued from Ohio breeder available for adoption in Maine",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMGhlVkVNaGdad2VBMU81bC1PWllUUXB4VDZONk8xMExLeThacF94LWFrTjVIRW04RFdUYnk1QWJQMl9KeUprVl9OQU5vN1hoelNJaUxOcE01cE5MaVJoSXBmRjFoMS1jcWVTbjEySURsQkF5YzZfR056WllEbmt0MEpFMXdHajd5OXVyNl8yRXZfTDJCVjczX0JqSzRGQQ?oc=5",
-        "source": "Saco Bay News",
-        "published": "2026-11-17T21:55:27+00:00"
-      },
-      {
         "title": "A town in Maine donated $55,000 to charity after finding unclaimed money in the woods",
         "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbWUzRXVzSVRtbnk1Z0g4cVd4OEtvUWRDZDlEQmswX2hmUGY1ZDBBcHJoZmM3N0dhYmU1VC1zUVFIRU5MWV83eFk3YjBzYk9tak52WlBoTEtPRlRJRnlNdFRWSk9ZUWh0NGVjMHg4eFU2N3lBWmNPQ3dSQnFaNTlPRE0wbXBxUnM5Y0pJQmJvNEpWc3JjWmxtNmQwN2FFSXhaMHhkd0o3ZEROVTVL?oc=5",
         "source": "The Independent",
@@ -966,9 +954,21 @@
       },
       {
         "title": "Maryland volunteers build beds for children who don’t have one",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTmJ6VXhLSHgtRlVtakFFbnBCWmNyRWE1MkxKSjNOT1g0cXUtMFBXQm13NVFVMHhERXFUTzJXbGxjVllTUkdmdWV6NjZFVnNzQkdLYWlDdmJZR0poTExMRzU0MFd1REtZelp2c2F3WFVmajhpUVVQdzJXYUxkemx1dERaeFdWNG56MzFKSzk5dHdTdVRoLXfSAaoBQVVfeXFMTWdabVNKQ21HX3ZfMzA2X1JFSjRtSjBaWmlUNll3eWJhVFNBbWFIUVpLLU85V0puMm1ZdjltWDV1dFNyYk5ObkhGSHhZcEN6aF85UEg1Tnl4RTVTQUZLak5rclhWMndiWTY3VW5OYTU5SHhvN2tJck9nWlRFajdhX28zbmlzdTRvWDFDQnlGbDJkM0hablRYTXN5X0V0TkVLZExVdWk2aGdaeXc?oc=5",
-        "source": "WIS News 10",
-        "published": "2026-11-20T08:00:00+00:00"
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObTdfcVU0dEJUUWdleGszeTFnM2E1eGw4V3g5STVmazJtbUZMWTFMVFE1WmFDVTBVOERHX2kzd3pWbm5RWEJDTm02d2FheU5LcWNnX2YtMVNyZ0dMU2prLVRXVEZfM0VlZVNsdXlYd2k5X1pGNTZKbC1EcVk2VWxzMWJ6ZU9JR1RJV3ZEY3FiWTd6MjV20gGoAUFVX3lxTE9IM1Z4Z1JWb2RBdlhVclFtR3lYU3dEbkxXdzNDWnlOdVVoZ0s2X0Iya2JmSmVaREJBX0xPNGJTVE82RGI5NkFhdFkyLUdfeHdTbnRFMjh4b1NVRUlLOXJaYXFxYkNydHV6a0xXemhZcjdwTFVwb0tyNDdMaWU5NnVMZ09rZnMzZC1DRk1XMHQ4aXdYWngtQlB4bzF3eUNxUzdDb3MtZXZ6aw?oc=5",
+        "source": "WAFF",
+        "published": "2026-11-21T01:34:00+00:00"
+      },
+      {
+        "title": "UMBC celebrates first-generation students, highlighting their impact on Maryland communities",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNanhWUDF4OFRQSUtzcG1qODFhQkZpZlNlMEZLd0dZRHFXS1ROcDgzTExwUWpoWjVjMGk4MWxJR0NiOEYxRGVLQjdmVGxsM3VYbjRJcjg3bmtxcW0ySzlHM19qMDFvZlhWOGRKMmc0UVYxWkhQT3gtNkJPajVQdkNlS2l2eEpDa3N5WmNzSXYxcVY?oc=5",
+        "source": "CBS News",
+        "published": "2026-11-19T08:00:00+00:00"
+      },
+      {
+        "title": "A Legacy Of Distinction: The Southern Maryland Chapter Of Jack And Jill Of America, Inc. Celebrates 20 Years",
+        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOM1E3alhVak8zajEzVkRIRndQRFVPbS1LaWRleFBycWtVVVhwMEo4VFBnbExJZmEwQ0RsYUFpMUpybE5MSTk2a2l3ekw2WkpZOUJyN3hOc3V6a2pCejYteGh0VTJ1WWxqTlhTUkNvR2pjc0pxU01TLVZYbXZvSDdwUXdESzY2bHVUWUVOUWFiaEVTTE43NGdGN0VNdGJOVEVONjFPRWdldDM4TkoxSnFTX1FySG1YaWh6N1JWWm41ZEJjcWhSNzJ3?oc=5",
+        "source": "The BayNet",
+        "published": "2026-11-19T08:00:00+00:00"
       },
       {
         "title": "14 Western Maryland volunteers honored for their impact",
@@ -981,6 +981,18 @@
         "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQb1c4MFNoMHlESlloeHJMOHZET1V4b0JSRlE1RnkxSkgySGRORDhwcVJhb1hwby1USm8wbUdHMXkyc09KeE5NOWtVZ3VfX3hTYmhhMUc0QXZyNWFCV3F0akpyLUdGemhKWm9GdHpBS1NwRG90UHZQYWJBSXZDV3hVaWZ0T196Z1dKMVZTU1BUajNYcWJmQkR6Yl9jTGpoSEd5UVlSbzZuME0?oc=5",
         "source": "The BayNet",
         "published": "2026-11-18T08:00:00+00:00"
+      },
+      {
+        "title": "University of Maryland Medical System Celebrates Opening of the Roslyn and Leonard Stoler Center for Advanced Medicine | Newswise",
+        "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPWHlublJEMkUxamc3WXFCamxjY285NzlpTzY3NzdWWWlxUFE1dl80c0x2eFREU1dxZUFISnFKNl9MNm9sSHJMSWJJdVd4WWVUMy13QmZqX01uNXZXeDBjaTZWUjFpWXNwcE1GRXZiUDY5MlZzT0thQnJUVzlndVI1MDhDSGZxSUhNVnhJZENMdlpxWGhiRnhweHFSWkloQW9Cb29GbGFEU2JTMzV3OS16cjhJRVF3cHc2ZGxhVVluMlAzUUlXY1NLeFFMMWpxcHZzQkNZeDRraklreTlEX3pjMzBHcHRmbGPSAecBQVVfeXFMT1h5bm5SRDJFMWpnN1lxQmpsY2NvOTc5aU82Nzc3VllpcVBRNXZfNHNMdnhURFNXcWVBSEpxSjZfTDZvbEhyTEliSXVXeFllVDMtd0Jmal9NbjV2V3gwY2k2VlIxaVlzcHBNRkV2YlA2OTJWc09LYUJyVFc5Z3VSNTA4Q0hmcUlITVZ4SWRDTHZacVhoYkZ4cHhxUlpJaEFvQm9vRmxhRFNiUzM1dzktenI4SUVRd3B3NmRsYVVZbjJQM1FJV2NTS3hRTDFqcXB2c0JDWXg0a2pJa3k5RF96YzMwR3B0Zmxj?oc=5",
+        "source": "Newswise",
+        "published": "2026-11-17T08:00:00+00:00"
+      },
+      {
+        "title": "WCPS educators honored at SHAPE Maryland Conference - 47abc",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQN2JrcVJ3YkozZ2VWVkJHUzc3UGYxSmMzbEVETWtNSU56eHJCLU1ZMW9KelVoY2czOF9KQzBDMmFvOHNLUXVSM2ZleWxfRmhvM0c4bE5JUWNScEhOLW96V29MWFk4OWo3c0YtaEp5Z0lQYTNYSHF3cHZlU0h1SmZEYUtXektHZEFQ?oc=5",
+        "source": "WMDT",
+        "published": "2026-11-17T08:00:00+00:00"
       }
     ],
     "Massachusetts": [
@@ -989,12 +1001,6 @@
         "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWHI1TFlWM21rMzNLdGRvTTZCRTlHbkhSd0xvYXR2OUFmeGhGS3lKRldueXBzbWxaZkZRMTJhM3ZVRC1YZmdLTkNiVHFaNFlDNmI4bThoU3pEOWVXSkt1N2R1MWFwcDdDSnNtR1NwNzJQSnpkdzdWdzNvdUFmQm9NUlJYYTl3dmVnYmZaRWZNZlJQcnZqNF9KTDd5aVU5azZzZWNSLTZPSUZva0g2c3hpVlczUFRYZzlHS09aYUw2X1haTmRZTklfN0R1aw?oc=5",
         "source": "Fall River Reporter",
         "published": "2026-11-29T02:22:32+00:00"
-      },
-      {
-        "title": "Puppy rescued from tied trash bag in Massachusetts apartment complex",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB1QldKUndQR3k3SHVIR21ZV2NDT3BWeXJCdGJLOWNTdVRDUzdzZ2VsdDl4TTlSU1hwb0NMYTlKcnVZYXJOTkpsU2pHTnJucWNvSzZDd29YVGFzSTdPd3c?oc=5",
-        "source": "The Straits Times",
-        "published": "2026-11-28T10:47:59+00:00"
       },
       {
         "title": "A man rescued 1,132 ancient Mexican artefacts from a Massachusetts dumpster; Connecticut students spent nearly two years documenting the collection | Hindustan Times",
@@ -1021,12 +1027,6 @@
         "published": "2026-11-24T16:39:43+00:00"
       },
       {
-        "title": "RAW VIDEO: Massachusetts Police Rescue Puppy Tossed in Dumpster Inside Trash Bag",
-        "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNaGFWZ3kxaS1BM0dJU0RZb1UzNnJ5S1lmckdxRnMtcWR2dDByV1ZjcUxPU216dWs5WXk2b2x1cHh5SHE0WmlXWlNtSWs4ODZTMW1NZGI0dTI3SWhXUkJNRVFOX2FWZ05kU0hYdGdYbk5PUkk5RjRoXzBELS1zOGpaMHBlcGItNWp2WnFDWjd1SFc4MnBhREtWc2tEeTYtcDJSZGNudGtwWW00WGpzZFpQRmRCeFZiOVhFb1pZWW5WVy1mMnBuNTcwbEc0em0yUUM4b1JVOEktVmRMLWEwekZfcUdiQm5iaUJGa3c?oc=5",
-        "source": "WQOW",
-        "published": "2026-11-23T14:04:00+00:00"
-      },
-      {
         "title": "Massachusetts Innovation Network Celebrates 40 Years of The Eddies and Names Four 2026 Winners",
         "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPWWM3LWpsUDJjN1g3MjlOakY2dU8xZzZXRUtEdlprNF9PUlpRYWhkMjVCSHk1T2dhWmtJaVNlaWdrZ0l6Q0RaQjU4Y2F1LVF0Y1lGRDBTN1VHdERXbzdkemE0UlVLMlFiOFYybENMX3dEYlpyX2RzVGpQdXdHOUlPNlZ4MXJJVHYyY2paaTdPaGFOUlhVN1M2M1BzNmdLQm9OaFNUN0xVa1FCNzllZTAwT1FkZ2ZKczRQS2d6cVQwQklhaGxTdFlGN1BTRHdHMXhManFqQnpXUmJiaDRkNlhKdDZzWlpvZw?oc=5",
         "source": "Business Wire",
@@ -1051,6 +1051,12 @@
         "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQmFSdTUtbGZmdGtHNVdPU3hxU3JtQVV5NHlFQ2JYMXFKZUtkTnMzLVpjSUtsS0FLZ2s0aE9YT2xlY3BWTjZCODZHbFJQcGQ5bnk3a2hTWGJlTUZwZUVDd19PYkRGX0wwTm1sMmwtd3hsNDlYSHVCd2E2VHRLN1dEMUU0YklUZVhlcnlDcks2V1doTTAydF9CcHFJOU1rQ19jeXR3d3N4VlE1X0ZCQlBUUjk1TUpTTFZWcWc?oc=5",
         "source": "Jayski",
         "published": "2026-11-29T08:39:24+00:00"
+      },
+      {
+        "title": "Over 1,000 people enjoy Thanksgiving meal thanks to hundreds of Michigan volunteers",
+        "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxON2hyOWhxYkc3VGFGX0l0N0YyMG9vbDZJQVZpQTktVDFXTkJVUUc3MklTNkNNUkY4MjdYUWw3anNPZERkd2hQeDlYUVdSTmJhOTZXeTJFQ3dXVXp6eDdWN3puaXN1Y3hQOXZuWUlpblRNRm5qUkJGcGJPdEU0WlVRTlYwTnY5V0taN2JVdWl1R0k2R09Rb1dwZ0puajgxNzNsb2Nja2RYN3dWVWlGaHYxdktqYkE4VVVUdnprcHJfTDBpNGxLRUc3a2QtUE5COXR5NWdxVkQwZXJvN2dBVTNscDJPcmhoMVViOENLQ1JqTDJVZ0lj?oc=5",
+        "source": "WZZM13.com",
+        "published": "2026-11-26T04:16:00+00:00"
       },
       {
         "title": "Michigan Legacy embraces giving back in the holiday season through donation drives",
@@ -1092,12 +1098,6 @@
         "title": "A Night to Remember: BBB of Michigan Celebrates Annual Torch and Trust Awards, Announces 2026 Winners and Honorees",
         "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPbnRrYi0wME5JNXo1dUdONzhkSzNWOC1VN1ZLSWk0SEFldlFUcnlZN2sxMTdIX0lyVXYzbXItbXBOMVVsT2xraDROT3FwS3lhYzFXYVhOWDFJSlZxX3k4ejhZWlNlM3ZyN1UydnpxWE4wRTkyWENpUEVHRHZDMGJSeWZTTm5fbUNDdkhtUWRDa0RXa0tTSDVtUjg4RTNoVm0zTm9qY0JkRVlTSlZwZXFPbXY5OERQZkRqbDJydWdxejBsTTdEODY5YVJYdzhpWEkxTVpIUjBhYXlvcHRo?oc=5",
         "source": "Detroit Regional Chamber",
-        "published": "2026-11-16T08:00:00+00:00"
-      },
-      {
-        "title": "Michigan DNR expects more than 120,000 pounds of deer meat for donation this year",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa0dfX2JxZFRXTjVkNGc1aHQyelhTLUVzS082Y3NvNnB5U2ktYV9nOEJMTS1IeDBaSGhOZE0yQV9BaTlxVHgycGg4YUxVTHM3bnp0b3Uwam8xRy1aNUdwNTNBQ2J2ZnN1bkJQTVh4enNwWTcxNjVoZzRsTVUyNzhXWVBEOGpvcW5zdnBkQnBabkEzeXhYdlBiYmJpbkNBU2xBV2k2LWZveWpMZV9KWXVxaXY0bDJ1YUcxVUI0?oc=5",
-        "source": "CBS News",
         "published": "2026-11-16T08:00:00+00:00"
       },
       {
@@ -1239,12 +1239,6 @@
         "published": "2026-11-28T10:00:00+00:00"
       },
       {
-        "title": "Missouri Awards Ball Celebrates Ballroom Legacy, Community, and Health Awareness",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVkRsRGpYU0F6SVZWNTY2N3hXM3lsYjhEejJrbHdqYk5iUlYyUjRwY0hHTkU5aUFROWQzTU5QUGlzMFdzRWI0c2tFQjZpU3ZNWTQ5aTV4NW5OVG5IOTVHVVRSUmZEd1dSZGhBYXRqUTdDdkNkRVdzWGNBSDNMT0RaNjBETmxlMVZPTGpnandXM0ZiNGFHWUNlTFVMOUhac2FRRDk5dVJaQlJXV3dzcmfSAbMBQVVfeXFMTnpkZGNUUGw3bnp1OXc2TjBaQUtJODlZWGgyTTFGSVpRZ0loajRULWE1d3U0aVozazJWX0Q1bHpVdzM0aUJUcDZVV1dVU3hTOUNTdjlISkJhSjlqV3ZvbjAyWWttZ1FvNm5lSGZnQzJoR011TjVuZWt6c1FEcWsyRjJqczVnbjJfbm5rc2ZJRC1Dd2ljQmlEanJ2T2oyXzhLdkVZNDE0cHRQa3BTaEJ6V1ZlTGs?oc=5",
-        "source": "FOX 2",
-        "published": "2026-11-25T20:06:39+00:00"
-      },
-      {
         "title": "Missouri State Highway Patrol employee honored for saving choking infant",
         "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWUozQ3lLLUVrSndqRk5fVkNOM1R5T0lNQ1QxbmtvdjdnWmZucnRRcGk3aGFUMzNrb3MwUW9tZ29rZTFIUjdTYm1fN2pHaVZFcVBGempmZThCaVNDUUZNN0xqWjBFUXEwQW1hRHJKTUJlMFVXaldMaUJBOHNWUl81ak9xb0FfTkQ2U3JtakpxQnVKblBoSlJSSWd6NFVIX0ozb0dN?oc=5",
         "source": "KBSI Fox 23 Cape Girardeau News | Paducah News",
@@ -1257,27 +1251,15 @@
         "published": "2026-11-23T15:21:35+00:00"
       },
       {
-        "title": "Century Casino donates $1,255 to Southeast Missouri Food Bank",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQS2UxNUNEQ3RGT2NuQy1mdTBtZnpDaXFQMzZnQ2FweU02cjFjRzB5QVFfUlFzcmprdXRyOGZlQURqanRlTEREaEluYy1OMF9kS1hiZEsyUDFfclQzbGtLTHAyNUhuSnotRE5Sd2xGb3lpTGVsM0o2WDctOFR6QmxGa3ZvcTlDQkl5eHdydFFrTThEdw?oc=5",
-        "source": "KBSI Fox 23 Cape Girardeau News | Paducah News",
-        "published": "2026-11-20T20:11:36+00:00"
-      },
-      {
-        "title": "Elks volunteers bring Bingo, holiday support to Missouri Veterans Home",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORlh6RXpWZFN2TTNrZnVvNHpPVm9sRTBTeGlDQXA1TVJHSHdndnFFTm80UDk5cnhkYUh3cjNoRkVLU01SLVB1ak05ZmhFSzZyOFpha0hKWkFCOVZPZG1fbkFLQ2NHZy11a3R0ZldwZGtsNW45eE1JQ3lQdDdveWRCR0Ffanh2OWpSZVc0Z0xvcW10SU8tVUxNeTJ4djlCdkExdWNfdjdfRXhBMEJrbVdaSg?oc=5",
-        "source": "The Lake Sun",
-        "published": "2026-11-18T19:41:26+00:00"
-      },
-      {
-        "title": "Volunteers needed to count birds in Missouri",
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1pNzNOX2RwdDdoRkdDcV9yZ0FBaF8xYUotMWJUSndKeGZiUmJfVmdDdmFhYzVzU00xNXZFTEZSbzZoeE5JTW9NY2IwS2VjaEZMZFhnbkgzTlF2TWQ2VXNubTF0ZzBseHFrdnd0MXlnZHp4cXFjbnNLLVhn0gF_QVVfeXFMT19jejZNUjhqSUY5RzlJN1pycVFnQlBPWTM5NHNlcDE0MGpPZ090dnZ4SzVUZEJXUlRlMklhWXh1d28yQnlTT0R3MmNIR1Y4NTdsbDRrUUNpYTFwYTQ5S2ZRdWdYR2F3NjgwVEVjQWg3TzdZbGZpSUpPd1hrYWEwZw?oc=5",
-        "source": "FOX 2",
-        "published": "2026-11-16T08:00:00+00:00"
-      },
-      {
         "title": "Leigh’s Lost and Found: Missouri man reunited with missing dog after search leads him to Texas",
         "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNUdnSW1XRWUyNHVLUWNpTndXTi1xNlpFSk9yS0N5TXhuREVFSV9TT2NHRXI3aUtjRHhsX3pPYktfTkJDb1ZKanpuUEkzdWZpaFlkeDRMMXdET2JJWHp1Z0xMdlgyVjV5VkZrMVp2MG0tdDlGdkF1ZDhsekFZQzdIcnZuaW5zZGxQSVN4ekdwYXMyOVVmU0F1V0JQYWRhZ0hVSld1aExRcTFmYmdtWF9kRUpMckVOdlhQ0gHMAUFVX3lxTE1yaldfOC1JdmhWWDU2YkRyUERSWXB5dVUwSlhaYU8tTWU2Y0RKanVxeEx1dTkxUS1leVNLVmY2RHZoQUM4NDNkOGZmOG1JNURneTJYM3hHUG5fRHI3ZWhhcm9kYjAxV0RPT2hFakhycjNIWGoxN3VZWE8wSERmYWo2ZU1WMEZMd1lhNlhtd0NuTjlSb1lqNUZvTUpvTWZBcnVmTDFwY212WmZaYnBUYTVNc0ZBcGQ4UkdidVZSZF81RkhvMEdRR3E3NWhZZQ?oc=5",
         "source": "KY3",
+        "published": "2026-11-16T08:00:00+00:00"
+      },
+      {
+        "title": "Volunteers needed to count birds in Missouri",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUXRaX2tCbWpIemNBOGhkQTA4aWlIZ01VRlREaFBRRnNjVmluaHNaUFE1ak9mbFJteUV4VFgwbEhPOGZPVnhvbnVqVFM5ODliTmROVnNlbjRwZzM1dm8yS1N2amxiSHhwcEw0NzJ2RUdOSlh2VFpISXFhNE53ZEotVTNJZ1NMQlVoN1RMQXBuNXh3ZlZoOTUzSEVCZmxPQQ?oc=5",
+        "source": "Yahoo",
         "published": "2026-11-16T08:00:00+00:00"
       }
     ],
@@ -1327,12 +1309,6 @@
     ],
     "Nebraska": [
       {
-        "title": "Nebraska Honors Chris Preble for Camper Fire Rescue",
-        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMWRLajZGSXNYM2hsSUpqcE52RnlMRVVWM3lhUURIUEpfNjlTaWIyNkx4SGd3czVhcl9xblFrcko5N2tWQ2EzUmlIekQtbGQ5T0gtcXFPd1YwOTF5cjBrM08zaHpBSTh1SjZneFo3bDNqLUU3TGJiOElXWEpZbTljcDZRaXMtMEFpUFg3aEVhb2tFR2xlMHhv?oc=5",
-        "source": "Wisevoter",
-        "published": "2026-11-27T06:03:56+00:00"
-      },
-      {
         "title": "Nebraska native celebrates new song with hometown concert in Omaha",
         "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSGhRRXBwTEpzdjkwOVJGNF90Mm5mNV83Q3FsdndkVVhTNkFiOUppcmZpekZQMHYwaW83QU5FbGNqQUpobTVpNENyNnJfTzF1LVdlQjVmd21VRWVjbFJIeVJaTF82ZXRVZm5OM0YybXhUeU9DYWhYTmFSS1pEaWRkaV9IclNoeGwtYjQteWRwaHhxeWFyXzN3aTczaDlzUDZURXRzTVp3NWlYTVJUMzBlcFBNZFR3WlJU?oc=5",
         "source": "WOWT",
@@ -1369,18 +1345,6 @@
         "published": "2026-11-18T14:50:00+00:00"
       },
       {
-        "title": "Nebraska Chiropractor Celebrates 100+ Episodes of Health and Wellness Podcast",
-        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWldJd0dzQnI0TzAxNzQyRTdOYTZxbzgzdE5mUzc5c0k1YjdRNEFOcmk0NnQ3NERhc1hBVGZFQmZsRUFhMFVCMUI0N0Y2SjNGMjhJN25hbEFlSVdqMEozS3FfR3plRUs5TDh3VXRHYlp4ZXJuMU5VMmVnSzU1c2tuY0tSbWtWdWRFd2F0a3lRaHNpYXRWQnBMSUdocjB0VGFqZFhkMWxtcm1mV3QzSnhuRUhJUXBmdXoxZ3ZPb09INFpvZ2kx?oc=5",
-        "source": "Detroit Free Press",
-        "published": "2026-11-18T03:50:04+00:00"
-      },
-      {
-        "title": "Registration open for Nebraska Extension Master Gardener Volunteer program | Newswise",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbnAzVzZIY0ZhVlBBWllGTGlObmJUY19fRzNIa2dIU0otRmkzTzhlUXBWMnUwUnJmRFAwNkdoZEg2V3pGN3hDQ1hnY2xaY1FibEY3X3NHcXAxVmgzS0NNZWJuOFFZZzZlQnota09YMzE4MzFrMFlIRGhobTNmUlJ3ZnZMYlhYUDFwRWNJdlVmUWxvZHhPTkRwRFZxa2RJdWM1NDJYUmNpeFNaYllJ0gGsAUFVX3lxTFBucDNXNkhjRmFWUEFaWUZMaU5uYlRjX19HM0hrZ0hTSi1GaTNPOGVRcFYydTBScmZEUDA2R2hkSDZXekY3eENDWGdjbFpjUWJsRjdfc0dxcDFWaDNLQ01lYm44UVlnNmVCei1rT1gzMTgzMWswWUhEaGhtM2ZSUndmdkxiWFhQMXBFY0l2VWZRbG9keE9ORHBEVnFrZEl1YzU0MlhSY2l4U1piWUk?oc=5",
-        "source": "Newswise",
-        "published": "2026-11-17T15:25:00+00:00"
-      },
-      {
         "title": "Greater Grand Island Community Foundation receives AFP Nebraska’s 2026 Outstanding Community Foundation Award",
         "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPTVY1eEVpQVVULWpmMEFWNmZBMU93ckZJWU1JeWx6VlZTY09nUnlxM21nWHVrYTN0X19RTkRCUVZkaGJESFRrUEVxaTdGTG1rZU52NlFjc0tzd25ULTZDUWxXaEZsVU1lZFZZa1FRZVFRcmsxZXJXZVhHWlAzWmRHVEJVaS1HM1V3Y1lobDc5ZzAtZllTNGM1YzZ1LWtIZGE0X2VuZEstSjlzZDc4YmxDb0FXSkdiZ1pGcHFSUEtqNVlZcXRkY0R6c1dFRktTeXRSVzJDdURTOWNvbFR4T2xLUUt2SnFaNGtTUkN6RWlR?oc=5",
         "source": "Central Nebraska Today",
@@ -1414,39 +1378,21 @@
       },
       {
         "title": "Metallica donates $200K to Nevada charities amid Sphere residency",
-        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPT3VmTHE3RXNpektaYmgwYUFBX09teGhxMkx2dHltdzJpYWdibzJyMXhpTndSckYzZ2xLaDlfNW1SMmJOaHBYbWh6Q24zWXAyZ0g2TW5RVXhVTFhOUjdMWDJBY0NvTmJyOHFqVWRkQnQzcDhTZXk1WWM4cjA1YnNxN01sNWVtMVNTRWEw?oc=5",
-        "source": "AOL.com",
-        "published": "2026-11-23T19:33:42+00:00"
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN2gwVVNHckEtbHlIc0hvdk54cC1HZXQteGE2S2JfX0dKb2k5eVFBOTJSYlF2blR3bU1uOVFqQlk0Qlc2SVVhM3gwRnhFbWpUNzNaRUV0RXVvYVRmRHFwYVRuMXV0SGs1T3pDMkhxRjZuOU13OWRmY3JFZ3JrWFFrR3BGOEhmNU5rekhFRGFlTnNwclJyU2lIZ1hGM19qWGdJbEV5LXhyRHh0RnEzay03UjM1QWo?oc=5",
+        "source": "Yahoo",
+        "published": "2026-11-23T19:03:00+00:00"
       },
       {
-        "title": "Goodwill® of Southern Nevada Spreads Early Christmas Cheer With Annual Holiday Shopping Spree",
-        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNV1VxZ2VsdmxWaEQxaXVnYWd4MlJJZVNBMzJnMGl1M0tqUDk5d1hQWjQtNUlLUkxIQVlHZnZRNnlXNVo3ZWZEM0czeHpCV0oxQ2M1RFlnTUd2N05yR0JJTkljWXJUcVdIaXFZMl8wQXREbGM4ZUc4ODB1VjlGM3pFRUdGQVpVa1RZbjlLZnFNcTU4RlZFS2VRRHg4RVU4MXM3Mms4N2l4VzZqMFNpTHVwbGhwM0EtVHQxTG4xVnFJNUd4eGtaVEhnc2hB?oc=5",
-        "source": "Nevada Business Magazine",
-        "published": "2026-11-23T17:33:13+00:00"
-      },
-      {
-        "title": "Metallica Donates $200,000 to Nevada Charities After Vegas Residency",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZDNSTzY5bXRsWWpQQmZrYU9lU1J0RDdOczYtVEdlSmJkb1drRWJkSC1VbU9tZmZuRVRjNlFyeGxzUTFJY0kwX3lvZ050bW5USTYwYlhMcmZUQjRRY244SFc1b25iNXBQSEsta2hzN2pvN0RKTktJbk1NZ0o2YUs0LVhn?oc=5",
-        "source": "AOL.com",
-        "published": "2026-11-22T15:56:17+00:00"
-      },
-      {
-        "title": "CREDA Southern Nevada Volunteers Deliver Thanksgiving Food and Cheer to Families at Ullom Elementary School in East Las Vegas",
-        "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPbW0tQ0JLQWtyOWFvSTN0TFQ0bWRRMEZVNTFGX0FjdjRPMUVOOUtaTnFmdTB1Tkd5TDhpWjFaS3JUbDBKeFI2NmNMRzM4UzdMU2M5UE9LNU4zbWZwYW5Db05SUkRNWnN3Nkp0ZDhYMWgzR2g1LTFOLWdGQUZKNmxFVjRhRnMzeEROekUzeEhXVHZ4OW83eXdCU1BDVHJIR0RyR0EtcEN0eWtqUW5zQjNBYmEzZVpiQ3FseFJiakl4WnNoMDhPWUtFMVFHOWE0WmFkNnpnNWVPc2ZZNlNKTEM4Q0pEVG5qYVNyWGsxTE1nT2NuV2M?oc=5",
-        "source": "Nevada Business Magazine",
-        "published": "2026-11-18T08:00:00+00:00"
+        "title": "Metallica donates $200,000 to support children and families in Nevada",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQ2tiX21XME5yZkJXQnBrQmFfZ3ZJaWZyYWN1SmMzUHBRdGp6c0JtZlhsdVVBdlFnMGxmWnU5N1NpMThVWS1oX05ITFBOOGw1UGZkVjROMnB6Tllzc2dPZ0VCaFNkV1pIUVYySC1PQXFHV3l3d1UxZ0Y2czBabE5GSmJqYmpROXk0RVNnWEZ1c2phZ0d2enlIc29RWUpoekJqRTdmUWpMOA?oc=5",
+        "source": "BGNES",
+        "published": "2026-11-22T23:02:41+00:00"
       },
       {
         "title": "Nevada’s Pagano, other World War II vets, honored for their service",
         "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSUNUWm1QMHlkZE1IYUhFbVVEOWpkRktCMXlUWGpzWW9mRFhYMWR3MFkzM0xCQ2VzcDNJaG1wYUN5T2syR0lnT3JiTW0tOFpMQXl1OFhTM0lhajAtUWd1QjFEYUdUSGNweGJaX1piMktNXzJKVzdWY2pJNjJWYVNCUmJ1TGoyLVN3SDUtXzVUcnd0UGpnSC1NWURWdnpJTHRmN1NDekxUOWtpNC1QeUhJMA?oc=5",
         "source": "Nevada Appeal",
         "published": "2026-11-17T19:30:53+00:00"
-      },
-      {
-        "title": "Nevada State Bank branches collect donations for Reno Rodeo Foundation Denim Drive",
-        "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPdDFiWDdOMENPS3g0ajRNdmdsWW9ZbjlYN2xwTHRBXzVjemdub1hSVHptdTJXRVFYelhyUk9CRXdTbmZIT0l2ZFlfYW9OVFUzM1hrWVdsRmdPR3JjRy1HV3NCU3Q4NFVMY0FiSzdWZ1RBMmgtZUZWQl9qNzM0bF9tMFNiaGs4RUp2TDh1VTQtaVRLQ0JHb1BtbmJiRlVNVVRpbnBDWmhtOUJ6TDJTcmpvQnhPdjhDT1dpSVZqTkNvWE5YWnF1cUNWQVFKci1mZEdTa0xzRTh6OU5GdGVzV05tSWxYU3dSeW9wcXlRTEVfYjRVN2Ywdm1sSQ?oc=5",
-        "source": "KTVN",
-        "published": "2026-11-16T08:00:00+00:00"
       }
     ],
     "New Hampshire": [
@@ -1466,15 +1412,9 @@
     "New Jersey": [
       {
         "title": "United Desi of New Jersey Donates More Than 1,250 Pounds of Food Ahead of Thanksgiving",
-        "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNUndtRUltOEt5RnpJTHUzN0RMRXQtS1gtVnkxcWM0TkRjeklQbm9tS2xlRHhmWjdIT0ZlR1VLZWEtQmlMZEdqb09MZFh2bEpOaDRoYjNqZnFrV18zdkNiLXRTeUNxSEVpb3hKc21ONVdvY3BGTHZrbXhvXzA5NUI4TXZobWdJazE0c2ZRMnFQWXhTR05sOUJTdkdfNDM4RlJvY3dTUUdicC1OYU10alpzSnNSY1BEdjlBM3M1YWVZRTlHZHRFdmtzamZTMXZDaUpLQS1kSHotSXp5cVc0S0liWWg5R0x5T0o1MzA1Sk9pX2xxOFk?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOOWZQWjJGRFpMV28ydzY4NVk1ZjJwd0pjQTN3ZGZPSWU4U2JpVzlDdERNVDJaLV9qNHNtX1NUNzFQaXliRnZkSWEzU21nc3FxSG9ZcmNjaXI0ak10Ym5WYmR3RnZIMDRnaFpzdGZZNkQxVVhqSkVKR2ZWVWVKRzZpdDBxd0dEaGZZMU4tOHhidXlERkFUY2JaSGZjVTN3eHpVSHZzM1JYN3o5SFNrZ2Y5ZDNNR2F0SGp6aWhBbV9aN25qUENsOHFMemRjNzVWdWY3LW5NckYwVTF4OHZJclUxZEpIa04zWTNZQ1RiNg?oc=5",
         "source": "TAPinto",
         "published": "2026-11-27T12:00:00+00:00"
-      },
-      {
-        "title": "Two Frost Elementary Teachers Honored Through New Jersey Exemplary Educator Program",
-        "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQcU80NGZoQmdib1JQemNPekZ4ZFFGdTdyOUhHdlpxUjNuaTlzZ1RIZnMzbURKdnllazRMVWV3TFQ4MzhjNzJDdXhxMHFFcktqb3dlM0hqOFFwWFlKbVNDUkZFV0Zqd2xweXJrY1p4ZXpEZ0cwQXMxRWp4VjBBZEJpQnpfZ05FR1lnQVRBWlNRYzF2S3VabER2NmVHdnk5YjZraWx1SUp6TUdVZTRPTllOOVJSNWlxTVFkTDNRclctNkNrVHdnSjFsS0R6S3J1ZEszSEhpR25kRGhEcDhsMTBJS3YwV3Ytd0NzLWVTRw?oc=5",
-        "source": "TAPinto",
-        "published": "2026-11-24T17:00:00+00:00"
       },
       {
         "title": "Firefighters rescue child stuck inside washing machine in New Jersey",
@@ -1489,9 +1429,27 @@
         "published": "2026-11-23T16:13:32+00:00"
       },
       {
+        "title": "New Jersey shelter seeks help after newborn puppies are abandoned in the cold",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdXVJT1M4eE1leURyLWlaRlk5UjZqczk4c3JQRVdKZWFzckJuaXBtMDAtRVdEMTh4OHlOSUZ6bE9jWEZwUzJwcXFvWTYxd2ZIdUI1bHVMVVNWS0tGeDBuT2lpd0xrUTkxV2xDWGtMTWhVd3ZDdS1uQVFvV3RlLV9RNGtIMWc4ZVlGY2h3V1dLN2Yyak56WmdOQXNmekJjMGI4RXhSejYxSWJNckdjeS1aSU96VnQ3enFHSzdreWhLaGFHd9IBygFBVV95cUxNUE9XdjhSSTQwUGFzZl9JRWNFYnRLcGtjU3ZfcVhNYWdHaEZhSmV5VlY4YVI5X21kbFhDc2xRTkpEaWVsWXRnOS1NLXlPUVIzb3VKbGdhNU1IcjNZajFabEN0MHlaU0tZYVBPRXU1UngyeTRvZHBjNXZKeHRGWnlPVEFQS0FLeDRkc3ZDTXBJaDFFMzFPczc4RE52Z25Ram9uUjI4X2Y4dFBMX3lMWDNNZUh2b3N1WDFiYTJWRXJhQTdpRVdYRXlpTVpR?oc=5",
+        "source": "NBC New York",
+        "published": "2026-11-21T08:00:00+00:00"
+      },
+      {
         "title": "New Jersey Youth Chorus Celebrates the Holiday Season with Performances Across New Jersey in December",
         "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNX3cwcmZ3c21tcF9QNDNHLVkzNXlNYlM2X01ibWliUnlaY2ZUc2hYY1BkbzhOM2dmbHEtVDFSWW81dTFZdmZpNE9HT29OM2xpaEY0QTVFdmpwNlhkdHA4LXloVUJ4M3pjLXlfR1I1elRqV05QYkR4OFJMQWVCejEzTHlCR3V1LURfaUY1aTkxWC15SS0wSUF6Z1otV3dkbjdNQUJQLXMwamc0UXlRbWtnRU84VzJpbVFzRTVtdUloTWl0VjN5cWlLRTVOV1JqTUdHbDhDRUJKUXYwdUttZ3hGUENDUnA3UEJ5blE?oc=5",
         "source": "NewJerseyStage.com",
+        "published": "2026-11-19T08:00:00+00:00"
+      },
+      {
+        "title": "Petfinder donates 300 bags of Purina Pro Plan to a New Jersey shelter",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeUh5Nkc3SzJtSGJmdlRLcGhHTVkxbHBsTWlvX0FkOTFjU1hGS2laelZiNk5RMWVoMm1JVGJ4a3Z0aE1zR3ZNZTdLWDFZUmhwSmZRUTkxS1pjLUhqVVp4UGxmTElXTEllOFZMQXRzNHhSTHVsQXdWVS1MVzZyZUZjWjhBcGp5dGtKd2VIbXh0NS1HZWhQUV9hNVZabW1TMjJDMFNPMw?oc=5",
+        "source": "Mass Market Retailers",
+        "published": "2026-11-19T08:00:00+00:00"
+      },
+      {
+        "title": "Curious cat rescued from chimney by firefighters in Somerville, New Jersey",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUGlxM29sTGRNT213clRsV2NzekRqTFBrREFrenVmSTdQVEYtdzFyT1JERXNiSmthYjhSZnNGZUhrbXBJdVp0T1VuSkpDczB0ZnVjYnY0SHZWZ0Z4ZUtpYlI4N3VvRENERlRhRlZ2cGVRVnlmS284b0xnQk16NzV1UXVBT2ZaMlpGQWxacHVQWFl2Sld4VzJWNTlQeVbSAaIBQVVfeXFMT1ljamczWmdOaDlFZHU1X3lkQThXcWlPYXZuVnZxb0sxRm5tZ2t4U1pQVnZzUHo3SF82VUp4VEZyNzNGc0pGeU9GTVRzcUF4YjdqQ2l2dXpzUjNMbGt4TjZrX0dfdkc0ZnVLOEhQd3lXUXBvNVB2bXRyUnRZQzE2Q19fYkVFekFURDFMQVJwYjdDM1BtMjNnVUlzZk83ZnFlRlNR?oc=5",
+        "source": "ABC7 New York",
         "published": "2026-11-19T08:00:00+00:00"
       },
       {
@@ -1501,27 +1459,15 @@
         "published": "2026-11-18T15:28:49+00:00"
       },
       {
-        "title": "Everleap Fertility Recognized as Only Fertility Provider in New Jersey to be Honored with 2026 NJBIZ Empowering Women Award",
-        "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOS2tBaUZreE4ydHBFdGNQYVg2NWl0cGYyYm1sLWlmVnY3ei00dzY2M3VNYmVGaVhOS2V0dzFueGdLSC1ZYnNLWTdfX3dwcGZhWDBYVUpNak1qWTJPU245TUNRMFljRTZueXhPVkdBUW9LRzVLREJlekttWFEydmhMX0U3d1hFZldUTldBTkZLaW8wYXhLZV9DU0xlejREVi1qaklvRko2eGVTQy1USi13akdaRV9rb2diRVk0UWtxVkJOV01IemZmZjJqeEp3cUxqSmFINWYzVkxGNGNqQUhoVzhXWHIyd2QxTVZQd3ExbVk1dDRnU0l5YjNMVVpIUDhHOWxJbzlmT0wtYV9Y?oc=5",
-        "source": "Business Wire",
-        "published": "2026-11-18T14:57:00+00:00"
+        "title": "New Jersey Society of CPAs Celebrates 39 Ovation Award Winners for Advancing Accounting",
+        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQR3BVWURrU25VZ2lvY0hoLWJTdzNoSjB5RU0yVDY3UUJ3d19JMWxEUXFidVFjVGRsTS1PQWY4SlFsNWdOQXZtaG5IdUIzOU1vQnlyLTdobzZXR3VzZndoOFhITWZxazd2UVFZbWFtRVNLUWdqeDhfQmlFd0hmNE9TUnNJVjF5VEtKN2xEdi1id3l4ZElaNV9uWTdhZkIyMm1zSFQxcklVTG5pdEVqcnB0UjQyaFhnRXl3UThIb09mV2gtbjBUeWtIS0VyYXVWWmdEYjZKZFNmSnE?oc=5",
+        "source": "CPA Practice Advisor",
+        "published": "2026-11-17T18:22:13+00:00"
       },
       {
         "title": "Workers rescued from billboard in Hackensack, New Jersey",
         "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOGdENm4zUjR5WGtFaXhqbjd6SjlBYTlWb1YxZkZCZXlUT29nNU5RUHJoSVZUbmtTMzM1SlJYdjBPV1VpY2I5TUF6cld3Y0Z3NXNlMjNldWZLRjVob0lNMUh3M19CZWZzTUJBYnU3V2g5VDFaNC1yQkdDNTZZRWlsQ01qNDRyaFV4UlBvRFFrYTRHSlFQNUhxMTBn?oc=5",
         "source": "CBS News",
-        "published": "2026-11-17T08:00:00+00:00"
-      },
-      {
-        "title": "Gaudreau brothers to be honored with life-size sculpture in New Jersey",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMllDTTlrYkRsQTktbm5LSEhkNzhVT2w0dUQ1d0tEalNuYkRoUi1KOEx1NXp4UGZEaTFkbXpMQS1mdUlVUURRcmFCY2J2NDBmUzBJRU1oem83bjJzMkxNVElXbVYxdUxPRXlORjF6VUpuVndfQU1kUWI1NUp0UHBqd2NMWEZMd2t2RF9yQ1IxWkdiYS12R2lBV1Ftd1RlYmVGclF1bmp2cXVVQzZiUVYwRUNQWTE?oc=5",
-        "source": "CBS News",
-        "published": "2026-11-17T08:00:00+00:00"
-      },
-      {
-        "title": "LISC New Jersey to Celebrate 40 Years of Community Impact with Resident Leadership Convening in Newark",
-        "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxON3F5NUVWcTdFZjFIWXM4UElGNEpsWGVxV2xfX3g5MkNJUy1KYnFtbzdoNC1sSzF5eGMyV2pxb1FXSHVSUXhaaWZwX1ROY3U4Z3kzOXk5b0ZEMk1PNklkVkJoTkhUcTdqbTBITXhzaWV1S3kwM2JObDFUektlTFctOGxyZmZlVTAtYWFycFhOVWl4V1ZiZlh2WFN0bFRzel9XRE03WGxzUTFhYzBSY1ZqZTFWblZ3dDd4VEJXLVpSaEVyVG5RNy1QZUx6OUQxcjdrN3NrbWEteENOVDkyWm9uT3duaXNyRWljV2hKZjB4cnlOcE8zeDg5VktVTFdTdw?oc=5",
-        "source": "TAPinto",
         "published": "2026-11-17T08:00:00+00:00"
       }
     ],
@@ -1531,6 +1477,12 @@
         "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1QR0xLS3V0aXhxd2ZhSzNvTXlKR0d1UUJVRVRZOFZYRFB5WERfTkIzaU83LTY1X2l3X3A4aWNxVFRUVHpOWFhHdHQ1cTNjXy1rSk1NTngzTmUybUVGWmFWekxReDdxckpwazVjaUZB?oc=5",
         "source": "Albuquerque Journal",
         "published": "2026-11-28T15:56:00+00:00"
+      },
+      {
+        "title": "Albuquerque, New Mexico news today: Albuquerque Fire Rescue saves woman trapped in sinkhole near Rio Grande, south of I40",
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQzNsek5KamJfbzBFY0VGa0w0eTh2MEtvNTFlSGR6bnhVXzdZa1ZWVm16bTlyQ09ZYmdRNnBkSHNBcWJ1UWh2dnIzb0s4VzROUDhmVWIwc2ozRy1OWTdILUl6T0p2TElnZ2hMVkhuN3N2dTlRSjlIdlNjTzE0WkxuZlJzVHhXY2JoVFdsVU9JZ1VoN2NfaG02LVdUOTZURE1oSmpMSF8zQ2RaeFZsYXFJbDZsNFI2V3JqOWZxa0djSTlWdk40XzV2RtIBzgFBVV95cUxOVF9EOGVCQkxsN25UaERlWVFPQ21qbl9aTFYwal9FRXpqU3lFa3ZMT3FXMDFQTmFscTNJSjhxUTZtbTBwM3NoMW1BbkI2cFpHeUpFX3ZKbWtaTnhIVDJucFlTVmpzSVNUSDZFSjZBRnVZbGt4akh6SEV5QzBwU1ZjUjNLUTBtZDdZbG1yU1J5d0trakpmazlkU0V0TXo2cllEV21Tb1RuWW9rSmlDLU9mSlhyazJJX1lPcGExTzR6dVBkOWFMV1N2cW1xU0lDQQ?oc=5",
+        "source": "ABC7 New York",
+        "published": "2026-11-20T08:00:00+00:00"
       }
     ],
     "New York": [
@@ -1539,18 +1491,6 @@
         "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE10TFBOMjNsYUdiZEh4SWhKcDhjUjBWYlRSRTUzSlc1dFhkWXRQbVpZQ1NQV0lLaTAzclZ1VFoxRUlaZFZlTHdUNHpnUEI4dG82XzFocFJESV9xTTBRQzdXSXF6X1pXcWtSRnN1cEgwMUlWZUk?oc=5",
         "source": "Haute Living",
         "published": "2026-11-28T15:07:16+00:00"
-      },
-      {
-        "title": "Martin Scorsese Celebrates a New York Literary Institution",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNlJqNDJ2NU9zRXhfZXpMZWdZT2V6M2lKUHJFS2pDVV9TWURUQmhBWWZGd1lVZi1oM0lzX0x5RTZWRFRjbVR6OFpiRzRRNU9SNWJ1Uy1QMElhUm54aTJzb1NrQzRCcm5adGV5MzFiZHpSa2FhUDhwMTJqNTFpSmRNQTdNN01rMWlCUGMzRHN3?oc=5",
-        "source": "Hyperallergic",
-        "published": "2026-11-26T08:00:00+00:00"
-      },
-      {
-        "title": "New York Artist Celebrates 80th Birthday, Five-Years Cancer Free",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOM0lzeEVSTmZIVlNvR3NWN0lYMFpwcTFJb2UtRUV3OTljVW1VOXNLM0FFdExqZGhhVDR3Y0twUm1IOS12TXQtUXpZS01sbVdkckJETDE1Umw5R0YtRVFxMm9oZUtOVkh3dVJTTlczT2JPWnd4WnVyZFEzOHd2LXN6V1Y1c3VvRXQ3dUNxTmVNU0ZwUElBUU9HWjQyMXZnMkNDbWg3cUs4ZTVBNEd5TC1teQ?oc=5",
-        "source": "Mount Sinai",
-        "published": "2026-11-26T02:05:12+00:00"
       },
       {
         "title": "New York Times reports a mysterious donation of $300 million to an account set up by NPS",
@@ -1589,10 +1529,22 @@
         "published": "2026-11-19T08:00:00+00:00"
       },
       {
+        "title": "Four design leaders to be honored by New York School of Interior Design",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQd0N2XzRQMDhJamRMYVZBNXQ3emo4U2VoXzRMZGJOcXpoMGdLSF9KeDk4ZVFrdzB1a1NrTXZkWkVzNmVtUVlxMllOYzlTRm5odWRVajVFMWdIZHZISmlrTG9nNThFQXBVeVBodGc3aU8tZ1VfWnYzT0dNUFVSWjFIVmU4dGZLa0ZSRUlxNTdJbjhuT0t1UzJacXF0bTZmVElDSG1jcS1ici1ZRWlOb05N?oc=5",
+        "source": "Designers Today",
+        "published": "2026-11-18T18:59:25+00:00"
+      },
+      {
         "title": "A Sound Recipe: Ina Garten Was Honored at the New York Public Radio Gala",
         "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1fNlh2cU1NbV9rSjk3Q1dBNkg3WENFUEFHUVNLYlhGbktrN2RfdUhGSGU0blRUaDlNUHJnejI5ZnQxc0hyWEJ5Sms4dlJoVjdKNTRDWmRrektzenRmTVAtT3hYalZvd2E0SHRFbERfLW1qUWYtWjFNemc4WTNaM2M?oc=5",
         "source": "Vogue",
         "published": "2026-11-18T08:00:00+00:00"
+      },
+      {
+        "title": "The Pancyprian Choir of New York Celebrates 30 Years of Music, Nov. 22",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOV1FHVW5ZN2VoX081ZEdrdkR2QXlDYUU4Z2FUVnhGZ0hTeDhaclJBX1Bsby1qSlpvdERZUmlfTVYzQmI3enFyTS0yZlRyX0RpY2ZaaTZnUGM0NEdYTEV0MExmcXdpUzRKb0tJam5GWEd5Q004Rlo1WkhSdmZPak9DZHBlSVZSaGp5RDVOY09aaEx0OVJjYkRqR3M2ek5XODA?oc=5",
+        "source": "Greek News USA",
+        "published": "2026-11-18T02:17:44+00:00"
       }
     ],
     "North Carolina": [
@@ -1639,12 +1591,6 @@
         "published": "2026-11-19T08:00:00+00:00"
       },
       {
-        "title": "Construction milestone on new North Carolina State Bureau of Investigation headquarters",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPXzRwNmQwZWhzeTFob28xenlMOExkMThUa2NuQkoyMzl4dE0ybzNLdEtlanBmLTlkTmVuOGZ2VzRyekhzclBJVnhnR3lnX1pERTRtQzF4azFsWHVtOXpoR0Z3RjVHSUN2US14Sk1BeWU4dERzeUZ0R2lZY0dNc0RYOGx3Wm95QUlBWk9kQjFmT180VG1GM3NsQTAtYUhFWlNuVWNhM1pfQWJhdEE5OFZwMHU5eDU2enNSdXVobVU5V3ZWSnc?oc=5",
-        "source": "CBS17.com",
-        "published": "2026-11-18T14:33:38+00:00"
-      },
-      {
         "title": "Stuck owl rescued from vehicle's front grille in North Carolina",
         "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQV3dNTEFZdmpoSEpGQjhmTnlXWjgwZ1NpU3cyZUFCQW5XRkc2NFg3cEk1RTdfc1RKNUwtQXJDRjBWTGt0ejdCaExYcHNMLVFucTVkdTBHRlVlcVpsM0RfVXhOLTRPOFFLeEtwUUJ1UGNDY05ocjNLSkxVRHB2aF9DS3hYeWrSAYoBQVVfeXFMTlVqM2VZNk1tcTdBWmZleVZsVWs3NHFnTlVpQVFTOVkxMDBLUk9sRVJ3cDBxMGt4bmtQZDR3RUJQSGJ4N3lockpuUTYzdWJscTg5VzduYWd0djJhNkxzZ0ZvNU1HYV83TEtVT2E5bTRjUGg0THhod3dZeEc4cUMyQ0VxV25oeU1FaC13?oc=5",
         "source": "upi",
@@ -1663,6 +1609,12 @@
         "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSWFwTHhWUUxMbzkyRkJ5SHZEdERXQUc0RFZOYllwemRmaGxLTk93bV81c1E4X1VIRGJmaWdZYWF6TE1Vdkd5ZWUtWG9pZlY1cm90MnZFNDZmRC1pT1VrdElVcWpVMXBPRnhycWpmWEhndFFZYTFzUjlRS2RBQk9iREhpQTNaNTBFWHd0TG9tNC1kNDh5bG85R3ZvWkRGYjB2Z09HaDdVVV9wWlBXOWNWVTVYc2JnTjh3Q2w1Vm5aOUUtSlgtNmxOMHg4SGZBOEQyckFlb2xB?oc=5",
         "source": "CPA Practice Advisor",
         "published": "2026-11-25T20:08:46+00:00"
+      },
+      {
+        "title": "Trista Gemar named North Dakota 4-H Volunteer of the Year",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOd0loa05FbHd2Z1lfZ3JWZUZ5bXVlZVkzMUZGTGFNY0kwd0FMRkgwa0ZURmt3SkpaYWptd0pnSW0zSlNxRC1aZ2hFWV9nUHpGVzB6alNCSVExLTRUZ0Q2a3RqR1RDLTRfdWZDcHRrUWZjekV5Y01MRmRaNW1hb18yUk40VFdvVExEOHhrT3F0QXR6X3pNeExtdTNYTUo?oc=5",
+        "source": "Jamestown Sun",
+        "published": "2026-11-25T13:31:31+00:00"
       }
     ],
     "Ohio": [
@@ -1671,12 +1623,6 @@
         "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTnVwU25QRzVtX1AtVFF0QnVfVnUtOVk2cFNSTzQ4c3RIVE03UGxnQzJKeTl3bnZZVWk3WWZfdXNnTG1tQnJXRVZ0dDRWQUFyZXlnX0p5QTNRcTdaWXB5Y2tQejd6Wm1CMmtZdzR1dkdKNURNTHIyZHlITnc5Mm43UFVjMU1hRTZIM2RQdFM2TQ?oc=5",
         "source": "Wisevoter",
         "published": "2026-11-29T22:24:13+00:00"
-      },
-      {
-        "title": "Florida shelter takes in 24 chinchillas rescued from Ohio breeding facility",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPX2paNWhqMmI5NjdtbkJocEoxelNjWE04N2l1U0RNTmlSREtjRFBsWmk0MllEYmowbHYyQ0pfZThsbkpmWGZaZlBaMm1CdEhQbnZ2cWNTMHpnVGdWZ0c5WkRpZGZrT01YLVk5djFCT09TZGI5QmMxZTlDRXlqQ0FLZkI0NUFKbjRrSXRZUDJFZkJtT25Z?oc=5",
-        "source": "Yahoo",
-        "published": "2026-11-20T17:47:19+00:00"
       },
       {
         "title": "Ohio State’s Pilipino Student Association celebrates Filipino culture at 34th annual Barrio",
@@ -1689,18 +1635,6 @@
         "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTm85REJvUVBQZ1BrRGhtd1p5dTcyYnRYc0toRFkwWW5QUGszeW8zSkpKVGhNa1ZnQ0F5ek5UUmlGUjFsc2FQb1ZsTkRjdkRfMXdZd1NGd1VhNVNxallycDZwZlhSb2xBTTNUV3kzeVI5UkViR0hIN0xVOHpYZ3ZoSjJzZE1RRWVIdERkX3d5N1FTcXpGZVE?oc=5",
         "source": "Spectrum News",
         "published": "2026-11-19T17:43:00+00:00"
-      },
-      {
-        "title": "Chinchillas rescued from Ohio breeding facility now up for adoption in Maine",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSElGVzFaSmlrcFptOGNBNmJCX09zOXdydVpYV1JvRGhBNXhQQ3d6WkpzM1NhLXYweVVtaW9WaTBaakR0VkVobndJY2s5dEo0LTFZZFBMOGEwcU5jeVc0ejBBY3BzT1FubVA0cll2WDdqcGNaV3hxOExneVhrOTVNUjNaWWNaX1FrTWJHcERn?oc=5",
-        "source": "WMTW",
-        "published": "2026-11-19T08:00:00+00:00"
-      },
-      {
-        "title": "From Ohio to Maine: Rescued chinchillas seek loving homes",
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZWhRczdoN2N0MHplSURUbjJoSUlpX2llTzBjalVMaWdQMWJob2lXOTJQY0prOWtuMzhGVm1JYUNld1JXUWh0SGN3LTBkaGdLWEtCUkR0MW90Rlp0XzdVQnZ6THZkckhpLWdDUGNkbEY1Y0RZZUEtdW9jdWlWS3RmajM1OTRRM3VmUzliOQ?oc=5",
-        "source": "WGME",
-        "published": "2026-11-18T08:00:00+00:00"
       },
       {
         "title": "Kennebunk animal shelter seeks homes for chinchillas rescued from Ohio breeder",
@@ -1716,12 +1650,6 @@
       }
     ],
     "Oklahoma": [
-      {
-        "title": "Oklahoma Zoo Celebrates Arrival of Adorable Newborn Giraffe",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUlQwN0NBV08wSExSNC0xMXNvazhpRWZrNXh2NEJWeXAzck9Ma0gtLXZpWnRvVEg3X285MUt1ZlV2S2JNSmtLUUR4cmU3eTZCZWhjNkZEUVVGclExaElQTXdFUHRldEl3eHQ2TEdGWklha2V2b0M1Q3ZvQlVxZ2ljWmp0THNFeU5J?oc=5",
-        "source": "Yahoo News UK",
-        "published": "2026-11-29T21:16:26+00:00"
-      },
       {
         "title": "Volunteers needed for Oklahoma City’s 79th annual Red Andrews Christmas Dinner",
         "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVG9veDg4YmpsamhTdDJsZ2o4V2d3ek8wTWFSZW1jdE9pWUFEQ05LcW9DekM4UElLemw2SWxwYkJKYUY5cTJHaTh3bDNYSGdLNTZObzVXVU9oN09aSkZJYm9mX3ZhOC1MaEl0bW8xTlZqQVVVR01kdUdJZlgtUEUyM0FyV1NmS1VBXzVTQUFB?oc=5",
@@ -1741,15 +1669,45 @@
         "published": "2026-11-22T08:00:00+00:00"
       },
       {
+        "title": "‘Chin Force One’: A Dozen Rescued Chinchillas Touch Down in Oklahoma City Aboard Private Plane",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbWdMTDIwZi1CM2V3aXpqNHZwcGNNOEpETjVFX0ZuLXh6eDZUMFR5amJ6UW11dHBBdmctMjJ4T25CeUlKdkctS3JNUFV6QTZKRXFHQ0FMMUlWX0kzdUZhOFgxaGk1di00RkUxWmVqYVoyczJVcjhEdVdDbVE2TjZqUWJSMExONU84NDZnMUVJRjFKVmtERUZ2VlBlSXZPMDhKUzVTUURLM0ZOQW5sWVQxWXdlUS1Ed2RmWUp3aVI5QVFqblBpa3p3OWxhWmRQQQ?oc=5",
+        "source": "People for the Ethical Treatment of Animals (PETA)",
+        "published": "2026-11-20T23:11:06+00:00"
+      },
+      {
         "title": "Annual McIntyre Law Day of Kindness helps Oklahoma families celebrate thanksgiving",
         "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMkEtT3dYTDdIcmgzcFlBOUF2OE9OUDYyQTdZQ1F0Sjl2dW5hZXBxVk83Ql9EMDVJMmRqMTRhSkpoeVl0amZPVW1ZVXd1YnVRQjhGT1pSLXdOeWR3TUY1d3lya2xrTThfWHdIaXRmYWdWOXYxclh2XzZ3NXBTRnlBcmRjY2hTa0x3QXFMZGZEaXRWTTd0TzlSZjY3dlQ?oc=5",
         "source": "News 9",
         "published": "2026-11-20T08:00:00+00:00"
       },
       {
+        "title": "Former Thunder player Lu Dort stops by Positive Tomorrows while in Oklahoma City, donates $25K",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTFVxX2c3Ql9nSWx1MmduTW5FSVJlRUZveGlDdDJMbjVmX05wUVQzcnliQVdhZnFwOUpKUndTLWl0TDBzVGJzZWcyYmdVMXJZc2VyWURMa2FpQ3JTQWR1bTloVF82cmlhRFZnVUYtZGxiX0xqOWFfdkNGcTR1eUdCckhrX1o2QzZ0S2xsUzEwYWVoYWRDX3RCTTgweGN0aFk3TC1uTXVyNHhQQk9uSGxodW9tcU9ZWEYtOEZjLVNn0gHDAUFVX3lxTE1ZSFkwVXJLTFdFamlmUnZoTmFxR0haVWhSZ0hoUTRmd1piczNiY3hCU2wzUlc2Y3ZEb0J3aE9XOXpIeC03a0tGVDZka1RoZWN4YlZ2YjAxM0hjZ2QzaXRiVmxpVmFXbWhVdXo5ZWtwOEhoQVVBdWp1V0lvZkdKLWtCRTNSOGEwSFNWV19HclNBNmwtdGlrSmJMQ0VJWmtOZm4zWWk4RWlvM1BDeVoxaEFfSWpmcENNZFJaRDFrMlBsQ25xWQ?oc=5",
+        "source": "KFOR.com",
+        "published": "2026-11-18T08:00:00+00:00"
+      },
+      {
+        "title": "FAA ground stop forces Oklahoma organ donation team to race against the clock",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQ3BablczeGxTLVpsU2dubHpoS2tUbDNoaWFsQXJVSld2d0tvWncxNDd6RWJsSUVvVTdyMGV3dUFvUWpaVUcwSjhGYWpqRFBkNmlzeURLNERrVTRfS25sbWxsZl81YlNraXBBcEIxU1FKNGFTU0MybzVndDNxWFlkWTdFQUJTRHpjX2pZQ1MtM2VLUQ?oc=5",
+        "source": "KOCO",
+        "published": "2026-11-16T08:00:00+00:00"
+      },
+      {
+        "title": "Oklahoma celebrates 119 years since becoming the nation’s 46th state",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTVRobUphemxxdFN3Tlc0SnJGbTZqR05lLW1mb2luVW4yeTJOWk5XSjhCZTBXZ0FUbU9aUGlYSHozTVdJLTlPZzlnS3lSb0Rxc05GODJ2UHRKNlVUdjI2R0JCU213SzBlR3pidVk5XzBHWHRhZ042ZzlYem1Ua1pYSEhDS1VFaXlKbkdVVDBqNUl2anZ0?oc=5",
+        "source": "News 9",
+        "published": "2026-11-16T08:00:00+00:00"
+      },
+      {
         "title": "Oklahoma marks 119 years of statehood: How the celebration looked in 1907",
         "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZ05NX3JHY3NUOEFCTV83QnpDcE5RQjhKMnYtRUktZm4yUlVNaWxlMUF6czlZZk85SWZtbDZkaGY4Q3RnUEN4NjBlcWVwZjcxdE1yZTJOWUpnTElrRmdMbzhPZ2RrMFJrTVoyN2NXZ3BFYjhKcURPRHgyZU9Nb3pFMC1Ob2ZERUJLZjE1M2trYmF4OUtDRUdF?oc=5",
         "source": "KOCO",
+        "published": "2026-11-16T08:00:00+00:00"
+      },
+      {
+        "title": "Oklahoma State’s Justin Bowick named semifinalist for 2026 Biletnikoff Award",
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNDIxUDNDX1RfTUdLZXF1ZUhpUUNYTE5hSmxGMzZDS3FZbjJEMjRtMHRCREp5M1hPVUdpWjdEUlZ4ZDJIU3pMbENIczh5ekoxRklsa3JJdWgzd2lYR0xiZVNwa2NCVjB5N1JUNjVRTmF1X0xIVDZMUmRqNzU3bl9QUnlOZGhsblY3UXlFOXIwZkJ5TEJkMERUS19yLXpJNkY4cGZvcXZLandqYnZpY05Kc0tPczZlaW5EQWpuXzloZy00Q0U?oc=5",
+        "source": "News On 6",
         "published": "2026-11-16T08:00:00+00:00"
       }
     ],
@@ -1791,14 +1749,14 @@
         "published": "2026-11-19T08:00:00+00:00"
       },
       {
-        "title": "Bird Alliance of Oregon’s Wild Arts Festival Celebrates its 46th Year at the Wingspan Event Center December 5 & 6, 2026",
-        "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOamFNa0hNdEctcHUzR3ZNRVZXcDRuaFJXVnJYeHNNZnlFcXBRUS0wOXNtX3VBeWFabTZwX2dSbk1OSTlCejNSWFJsNFc4Q0d0emNJSU5hbXI0QWc2TmhnNnJWR21tQUxyQmtfQ0tjZnNXRnNtMzFBZEZ4VGpiZHNXZy1Ia3NYM2FPZ1BYY0xZMThvOTB3MDgwWEtXT3BjanpvNnhfYmxJbVZiMl85b08wT011Yjh0WE9HZTdyMnhZSlJjSGpuQ0NHYV9iN19jbGFRclY2OVJYdWU4QUhm?oc=5",
-        "source": "The Hillsboro Herald",
+        "title": "Oregon State Parks celebrates filling $14M deficit, but $1B maintenance backlog remains",
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQU0Mzd3JhQzNaVzM5LVA4LUFfSEdYTFIxSmVKa1VYaW1PWnI0UEFUSFZqckVDZlZWQTFkeHhEUERpYUUxLXRORmlMbmllNDFtc0c2QTJQUTNsZVBTcHJIX3VSSHVjMjJGZk9RNUpZUkdiMEVORjczRnlyVzhDejhINzhQN19UdWpiSXdJWkhaN1VSUUpidjYwWGJKTWFiSnJYbG5zdUdXcTR0NExKaHFSQWRKN3lyWm5PN2NNbkVwRFpmeUpOMWJ3eHgybw?oc=5",
+        "source": "OregonLive.com",
         "published": "2026-11-19T08:00:00+00:00"
       },
       {
-        "title": "Oregon State Parks celebrates filling $14M deficit, but $1B maintenance backlog remains",
-        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQU0Mzd3JhQzNaVzM5LVA4LUFfSEdYTFIxSmVKa1VYaW1PWnI0UEFUSFZqckVDZlZWQTFkeHhEUERpYUUxLXRORmlMbmllNDFtc0c2QTJQUTNsZVBTcHJIX3VSSHVjMjJGZk9RNUpZUkdiMEVORjczRnlyVzhDejhINzhQN19UdWpiSXdJWkhaN1VSUUpidjYwWGJKTWFiSnJYbG5zdUdXcTR0NExKaHFSQWRKN3lyWm5PN2NNbkVwRFpmeUpOMWJ3eHgybw?oc=5",
+        "title": "A new mural celebrates the women behind Oregon's suffrage story",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQckg5Z0lDcXFibEV0ZmQzaUhycmhENnE4dGc5ZkQtZlZVVUhxZTNjZ1IyWDBsWVlydjhwQThLeUNVZ0tSalBqcXBLWU5FMWw4ZUpHLWgwLXpaYlJaSkszTDBWUWdwdjl1cS1JQ2QxaFIyVDNDSDVRT1g5elAtNmtUVkYydUdDVldCd09rTDY4RFNfZm82Q0VuWXRvc21NbEg5Tmh4RS12U3kwSXBCSVotUTkwc1ZIRGs5STdWc2JRVGRocWlY?oc=5",
         "source": "OregonLive.com",
         "published": "2026-11-19T08:00:00+00:00"
       },
@@ -1909,9 +1867,21 @@
         "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5nY3htY25XblNmQVJJQTNMenhmRGVsMjhVeHk2UGZWYmVlVWtrMGpZeHlWLU9mbVlaLU9mMnRpSWY5eDREVERtVmhaNlRaYWNUT1ZHTERPMjhDcmNmX3VQS0RhVkxicFZtOGN2LV91RmJKUDFl?oc=5",
         "source": "WYFF",
         "published": "2026-11-23T19:53:00+00:00"
+      },
+      {
+        "title": "Upstate charities recognized among South Carolina’s top nonprofits",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbWpKQWhybzdQUk4xTUx1OW84ZFptSExNR1Q5UE5HNERYUmNqRWVfRzMxMVVGb0wyT3JrUGFsajVCUzZSZ1VpZnVLaTYwYW9kOGdLNjBSeDlfUkJ2T2VGbmdLVVpueGpMQm1EaTgwYW96SklDWV8zVzN6SWJ6dGxybmxRVnZrNXl3ZDk2eGcxSjNqMHNocGxN0gGcAUFVX3lxTFB0Q1BVR3BsSVI5eHJycElEd1g0SVFOX0k4NnZXVFYtTUN3aDcwel9GSXYzTmo4dWdwR3dBRFVyN21YaXhFajRLTFpyN2hIeUVWQ2xJRUltTGlEMnMySHZuSzFWbzl3UVVnSGstLUhldW53YjRhbkZNVm9DeWM4RXZWVDd2anY4UDhlbFR4NkVYVEhrSnpKb3dPcG5TYQ?oc=5",
+        "source": "WSPA 7News",
+        "published": "2026-11-18T08:00:00+00:00"
       }
     ],
     "South Dakota": [
+      {
+        "title": "A South Dakota Cheer Squad Reaches $7,000 Goal After Macy’s Parade Delay",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZzUyYm9WcTJpanRFZUcxcVNaNHhqS1ZYZDNZbHA5U2dQaXRNU01tT1E3MVdUS3N0QXdZbHhkRWdpTGdGMXl5TS1Td3BGaU44dG1zN2x6bU1ldXRNOG1HT2JvSC1UQ2duOFRnNHJQMHVYVUhVY0lDLVJvenNLUGZpSmdFZV8?oc=5",
+        "source": "AOL.co.uk",
+        "published": "2026-11-28T02:04:00+00:00"
+      },
       {
         "title": "South Dakota Capitol celebrates \"250 years of Christmas in America\"",
         "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPaDhWRXBUT2Q0MTBTRGJCSFgyMjI1YzJyQmRZLW14NFBCZzFPTzZGQ3VlOGxkWEN6b082RlJYN291bVVETncyYVhLZUxwVFR6Nm5MMVMxZFFqbkI3ejhhaWU1OHdaVnRkaDV1SXFKaGM4Y0haLU5uNDJEazBZNHRZNVJ4N3N6SGR1SURBR1pBRDRHb2dMOTBadGpDS1RXYndaSi1vMEJsZ0xBSVZpR0szLUJVSzdmUzlGM0VnNXZya0hLR09OWlQxX3B1cVg?oc=5",
@@ -1949,6 +1919,12 @@
         "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMkdQR2dXYlhUWjdHM3lCSHZ5eDVWSWZWcnNXWlNZUksyNGU3eGFqVlFfVTR4NGZNd0t3bURtbktJTmx5b2Z4b0k2b0Fic3VYTlgxbk5SYm1tdzhvZl9VRHNwaXJFY1ctUk51YTY4VmV4MUtBSmdyMmR3SGpoNDJmc2JpTmFnNHcxMTYyaWpR?oc=5",
         "source": "Parade Magazine",
         "published": "2026-11-19T08:00:00+00:00"
+      },
+      {
+        "title": "Tennessee Man Rescued After Becoming Trapped Neck-Deep in Soybeans",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTVREdGc0eXcyNldsTXVhTDZ5T3lOUDhmak9KU2F3NnhJVjFHbVNpSGhSa3Z5c0RGc3F2UGd0dmhMTWVWVnNUR1Vkbk42TkVtVkMya2IyWTVuckJJUlZlODV2TUhHLXlReWJSZm9yWDBVdTNEME9vWW5SS01NODJsZjJsdzFjY0llQl9XY1ZDUDR3UVl2Z0MxWTJGb0k?oc=5",
+        "source": "nationalenquirer.com",
+        "published": "2026-11-17T08:00:00+00:00"
       }
     ],
     "Texas": [
@@ -1965,22 +1941,28 @@
         "published": "2026-11-25T17:00:00+00:00"
       },
       {
+        "title": "Texas Borders Bar & Grill celebrates 30 years of serving the Katy area",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNakxzek50QkJfeXpGNFFWbW9qMnFOcTJJcHlFWFhqZUNrZ1RWeDVod2JabGRyaVJGTzJpUm1memtVRDN0dDV0bEdaa01BMEVneVJIcDc1eFdxbktZMU81d1U1Z3NuUFlXVVN3ZEI5SC01QmhqOFN4TE9fSmdIZkQyOVd1SE15ajcxeEZRWWZQVlMzd0VoajMxSWR6bEFnejdvakU0X2NfTUZBYk95d0xZeGpDNW9kaDB6aWc?oc=5",
+        "source": "Community Impact Newspaper",
+        "published": "2026-11-25T03:00:00+00:00"
+      },
+      {
         "title": "CAIR-Texas Honored with Houston Peace & Justice Center’s 2026 Peacemaker Award",
         "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSktMZ1hocUEtdGJ4ZjVYRHBTMDFjN3BfV1VHSm5raENlNTI3bVdRemM2V2pQOHJybm1sUDJDMVd5eDF5YmZqSnZPdG1PenFjREJhVnlJb2hONUt6Q1pseTFUNFdsUXp6Y2RuSEp0QXJMTi02Y0VfTzl4czhteWZnbmxhSi1hMEF2X0MtQ0tBMHFOZDMtM2RkbHpZSFFDMjRZN1RlMGJHREM2MXRBQlZtRWlB?oc=5",
         "source": "CAIR",
         "published": "2026-11-24T19:18:23+00:00"
       },
       {
-        "title": "Judge orders Texas hospital to keep patient on ventilator support while dispute over organ donation proceeds",
-        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxORExyb0k1Zmw5c3dNX0JuOG9kN1RmZC12d2JweDBrSVRnWnFhZHZlbWRvNWJnN2Q3WXBKV2lwUnkzVlB6cVhaWUFGM0dZWDFwWVdLLWNqSF95OF83cmNvTkZvREpCM01zVjh1Nm9vR1dLR0JoQUZtRXMzdGw1ams1dkJKTjhjNWVnUENXT2FXSkFieXJNeTF4cHRXR0hJck9mZUFtc1R5NTRfZm5zUHhYeUd5SzM3LUNWY0d5UHpaMVpiQlY0VW95RmlPSVAwVlQ4OVFGWGhJcFgzVXdSVjBpZ3VR?oc=5",
-        "source": "WFAA",
-        "published": "2026-11-24T01:12:33+00:00"
-      },
-      {
         "title": "5 North Texas police officers among 30 nationwide honored by Justice Department",
         "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQRU9ac1lRVGE1cUNXZ3lSbGpYQ2xxVTQxZDVDYWFGUEpPY2NQdHZfcFVkRXJVNDdmbGlETzV3ZE1UdE9EeDVnLUtkS2p3YjBkZXN5OXR1OGtrRWoteDF4RkpXNWM5dUgxZUFxaEhSTVlHejM3QzdsZ3NOZWYyVGVGWmhWOGVfclViV2lSdFNSd1RHT24xYzY5dno5MUxWaktNR3djeExHa0ZQUFB5LWQteFptekFHSHAxQW13bGJRYnQ1LTdFU1RNd0dxcjRQbXdMWERpT25janNWb1NMbXZjOHdFWngtdFZIYnFtU0F4a3Qyd042Y0VEcnZJQ0hQNUlBb29xWEZrSVY?oc=5",
         "source": "WFAA",
         "published": "2026-11-22T01:36:14+00:00"
+      },
+      {
+        "title": "Texas A&M-Corpus Christi celebrates 20 years of Islander Lights with first-ever fun run",
+        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObDhudlRnNEFiazNwR3IwRUNpOXl6SUdvX0JxVjhoSm5RbEJjREtKWkhHR2ZPd1N1TV9UQmNtN0JGRmhXRTZRZzVfa2tFdXVFUm5FOUNPTFdVb204MEpuS0dVM1owOFpWT2Eybng0eGFyUEhXOGRhTmdvQ1BTRDhsOTV5VDZUTnVHZVBuWElhX3JqeDVPRDZTejQyYm11M05YaW9IVGNBU3YtLW1pdVNQaExyaDJnVUsyY1U2R2FpX2d2TEltU1JOZFd4eW8xS195b05UaA?oc=5",
+        "source": "kiiitv.com",
+        "published": "2026-11-19T15:00:22+00:00"
       },
       {
         "title": "North Texas Community Foundation celebrates 45 years, surpasses $600M in grants",
@@ -1993,12 +1975,6 @@
         "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOY2ZMNUJ6SUt2NzZISUttWng4WWFvb0xjLVRuQXJ2Q2pXR0Q4UHB0cFJjaWdzZjBzeHA4YlVFYUF0RG51TWZhOGxQUnJkS0xGRExhZ0ZIOVpoRFZMWnJLdkxjX3YzQzkxc1h1TnMxdGtPTVByeVA5aTNTcEJfWGVTUjI5R1NENEZJZkZtSDVVNTRKQzBCc19Hb1Z1S0JaTzJYNWZzdjZsdG5ING5GYk45T0RkSGhyV1k?oc=5",
         "source": "Texas Tech University Health Sciences Center",
         "published": "2026-11-17T22:54:23+00:00"
-      },
-      {
-        "title": "Nacogdoches Symphony Club donates historical records to SFA's East Texas Research Center",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRmtJUjU0dkxjUHdPb3RjRkotZGZKeHBzdHViZFEzVW1mYmRaZDhPWUNHRXJzbi1QMFU5M3I5TFVVZmpydlVUbjgtWUYzdjR3WTJLdGxRR29JTC1BbFJVcWwyN3FjRjNGZGZ3UVN3VjUteENJYWZiZzByamxrMUJyZjJhYUpEa1hHbUExQndWakVwejFnNDJDWkVMMTI2cl9Ca3E1bDhuellXRy10Q29yR1pYLUJRMUpa?oc=5",
-        "source": "Stephen F. Austin State",
-        "published": "2026-11-17T14:41:32+00:00"
       },
       {
         "title": "Texas RRC honored with IOGCC award for energy education outreach",
@@ -2083,28 +2059,10 @@
         "published": "2026-11-25T15:17:00+00:00"
       },
       {
-        "title": "Vermont Holiday Festival Celebrates 25 Years In Killington",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQ1RLeFBCaWFVUi1tdm5rcGxOQkRISlMwQ25qTHV5a3BpSTd3ZGFOWndEYU5NVzNoTDR6bzFPQ2pvV1p6SVNudXg4cjluU040ODB2VnhVaW9sSjV1OUZtN3B6WUpTbHV2MWdacnRSTC12UElfQ2Z3UXVQSWRIVG1Jc0FtUkRvTl8zRml3dzBLSlF3ZEd3ODJzNVVJR01qdw?oc=5",
-        "source": "Mountain Times",
-        "published": "2026-11-25T11:11:00+00:00"
-      },
-      {
         "title": "Vermont Red Cross seeks volunteers for emergencies",
         "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUWY0MlBKSlRLRmEta095ZTFXZ2g0dWFhUHEzQmtmN3dJbEsydnRhSFYyTFRDMDVlT0VfZ1JGTVVva09aWGdsVk9jbGZid0RocVR1bmw2V1VOeF9abHZXdi1MbDhWUUl0SzhXTU1nZWJ3WEVyTTFkdkhMSkV0NWExNXhLZmE5MG00S0FpNy1FZkNBV2VoZS0yODRTLUhVcGtaQ3E0czhtcnFXTkRGeFhnZ2FPSmFrRjlZNm1FUlhMX0YzbmpkUlJn?oc=5",
         "source": "Burlington Free Press",
         "published": "2026-11-25T09:46:00+00:00"
-      },
-      {
-        "title": "Spotlight New England: “The Vermont Country Store” Celebrates 80 Years",
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNDhEdmNXRDY5TlI5VzVpSlN0VWNrRHJUX3ZkTnJpNTZBcFNLODNuWEJ1OWZUN1BhRlBaYVFfOHFWQ21WVzhacWRJcWZPMlBKREVKMnZ0STZOS0UzN0lOU25XVzg0UmlRV3BkcUNrb3Y1MWJDOUxtWHdNUHlUOTJNRWlpN0dmdTRJQmJWZnRHbnZVMnZIalZOWXA0NU9obTVHeUF0cXJ2S0h5R1pvZWFlaUF1YVY2WEFRZ0lnbEppRQ?oc=5",
-        "source": "WPRI.com",
-        "published": "2026-11-20T20:25:38+00:00"
-      },
-      {
-        "title": "Vermont Wreaths Across America chapters seek donations to honor veterans",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdzgzOXFheHFsSVRNb204bmRSZF9qaURCaGg2VDBqZFNnM0diZ1pJRXdoSERxV2VKQXN5b2lMcnNEd0dPMUdxdkZubTVabFo3RW5yekJ3NWZNak04QmpWYlIwcE42SkxNV0o1cUR4Y3oyVUhRa244OENBbW94LTA2N3BfSG1Gci1yLXpFS01WODBZMXlNWkRYeTladmZXOUhkZjh0dHVvTnA3VDU2VGFtQS13?oc=5",
-        "source": "WPTZ",
-        "published": "2026-11-20T19:02:00+00:00"
       }
     ],
     "Virginia": [
@@ -2133,10 +2091,28 @@
         "published": "2026-11-21T15:20:43+00:00"
       },
       {
+        "title": "GSMA North America Celebrates RIG #100 at Virginia Tech",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdDA4c1phM2lvbUFBalBmbUJaZ2NzbmVCLWdDaDZZRV9JV3pBdlNFZ0pMdDFZc3BhY2tzaHJ3c3B2dFhzenRkUnladElySGstc3BTYkZkQWVxTE1KZXFWbmNydWVtR0tKM0J3UVpXMDA0R2wyRjFNY0pOS19Gc0pTLVd0UkRPU2FXX2M4SEpvRWVtLWt3WGMxQ195aEFxM2VPYlpwQUlNMDE2YVRNWkx2cmxKRTF0M3JpaVE?oc=5",
+        "source": "GSMA",
+        "published": "2026-11-20T15:55:18+00:00"
+      },
+      {
         "title": "Virginia school district celebrates opening of new turf research facility",
         "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQemgtRjMyN2RnY1ZrYmt0TkUtYmVUbkxEdG9FZGdpNW56cnViT3M2V1c0WWpBWGtLWGxDeWNCODNkWW13dkJxaXg4VDM4ZkI4WFA0d3l0WXM0aDZ2SE5ldFFWck1qLW54WEF0WXF0Wm85dDRuZUJWbDlZS1YxM2FkU3A0NXFUZDBuenlQSW5jcUxRbVBWc2xSUXlqN2dnd0l3?oc=5",
         "source": "TurfNet",
         "published": "2026-11-20T15:02:14+00:00"
+      },
+      {
+        "title": "Carolinas-Virginia Business Brokers Association (CVBBA) Celebrates Success of Its 'Change Your Mix in ’26' Conference",
+        "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPU0lvU1V3a1J3eFBVNDF6Y01RRC1NWm1HV1V1ZUZaRmdYT0laampacGdyWTQ3OU9GNUZxZDVWRFBTNEMwRWVZcm1KcmxGVzkwbzlGUjdaNzFuY0lndllRTnNiLUhyLWlyREMyZ2JCaTNaejRsc1RiTVlMdjBocC1QLUxaN1FPTUpoM0lGcm1vcWNRMFZpTXFjQVFEak9LUnZIbWFueVlWZnVaR0tEeHlncmtNT2ktdmUxYUJGckNnc21QSV82MTFaQXZ6VTFQWWRzclI0dURGUXo5cm90UWZkcEs0cVhzY3NkTUh6QjBoMHBLYkRMT2VDYg?oc=5",
+        "source": "The Columbus Dispatch",
+        "published": "2026-11-18T21:08:07+00:00"
+      },
+      {
+        "title": "Caracal Invests in Future Leaders at Virginia Military Institute with $200K Donation",
+        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQV1FIdU92VHZ5bEQzSEtTaENCZER1UncwNHlkUEhSN1Y4YUZEaW1TOGxOMkk0ZnNRWURDc1U1UnNnTVRndHdCeHB0S0x1MUU3WmtWQ2tTTlVxM3BMeml4eDRhUlk0dGRhYWZCOWhkOTk0TEVEOW1FYkh6QmpTY2cyeHZLMEg0QnR3LXNkdWdKNVhtaEJXdS1uX0UzVjRvMk16UC05bGlkZnRVYS12VUlWLTE1ZWVKUzJGWHQ3M0RReXVPZEpmUHZ3Vy1wYXFTSG1wRXBvNFpR?oc=5",
+        "source": "PR Newswire",
+        "published": "2026-11-17T19:55:00+00:00"
       }
     ],
     "Washington": [
@@ -2167,12 +2143,6 @@
         "published": "2026-11-25T11:10:00+00:00"
       },
       {
-        "title": "Over 1,200 volunteers remove 41,000 pounds of litter during West Virginia Adopt-A-Highway Fall Cleanup",
-        "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPLTFRQVRsZTB3MVg3MHNJUE9uaUhidmtmbUMyMmRucndPLW42S3RCdUE0WDMxLVBXa2NNYXZLUDdtMVR4R0k4VjVMd1lBQjh6bjRwV1c1alIyRDhrQndCWGU4T214Z0s5OXgtMnFCSHltZVIwczV2cU9TRFJhMTBGS1IwcTZ1Y0ZGS2l4VklSX29rV2RmTFpDUWoycUxSNUFwQkQtYWt4WWZlcmdleFl3XzJBSFFnb2ZLcEhnQ1c4LUlkTUtoSXhEc05saE1mbTZqM29CWEtUVlpMNjRMa3I2R3ZSTjF4c1JEOGtsWXNkNkMyOWk1a1RYQmxB?oc=5",
-        "source": "WV News",
-        "published": "2026-11-24T20:59:00+00:00"
-      },
-      {
         "title": "Meeks Mountain volunteers built 34 miles of West Virginia trail; leader honored",
         "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNb3ItdUdnSzY1dm9aMlQ5QXpsQ0J5b2kyN0EyVGFsc1VWOHN3bFEyVjhDSzdJN1lCQXNKdFQwNEgxX3o4cmNlRjZYVXpSdE1UQ2d4Q0pzWEhXQXlPQkVKMTJUaUprZFZfYmVYb2J5cXNvUFdvS3NjWDN4ay1rOUJlZjVwQU8zUWdueldCN1VNVzVsV3dtQWFjTVpYMUZHbTFFY190YQ?oc=5",
         "source": "West Virginia Explorer",
@@ -2180,18 +2150,6 @@
       }
     ],
     "Wisconsin": [
-      {
-        "title": "Wisconsin growers to donate hundreds of Christmas trees to military families",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZU9iNnRjYXFHLXZIV0ktb2ZiRWdIX0E5dGRyQU1EblY4cUhoTnNkdzZPNWoxV3N5R19mZTNTUU5TaWZfNDN4OHhwN1gzQkpJSFVRUllHUkxLakVzbEpKNjNyZUNnMmphcDItXzBlZ3Z5bXQ3d1BQQmF4TlNScHNRNXNJaThnc19TNUh1dFY5SE9Fb3k1MjFrZWFoSnBiNWlRR3fSAbYBQVVfeXFMTnhYWWZfbkNhUmlTQ0tvbGZ5Q1U1WHQtNndWZFJtbGdyWEtaaXV3T3FSMFJBY0MtZ2FkSkU5NDByN3AtSVVfd1B0ZGxRSnE5eldoVnpUbXVzaHIyT3JndjVHOWFaMWFQaGx0ckFtMHBoVUtuZi1mUDNNUm9IX0hSVEF3dWcxbXZybmcxME83YWg3bVF5SUVBeFlJcTk4ZUc4cksxRDJoUzZPVkFvdndVaV9haG5QZ2c?oc=5",
-        "source": "WSAW",
-        "published": "2026-11-29T19:11:00+00:00"
-      },
-      {
-        "title": "See volunteers preserve Wisconsin effigy mounds",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOU1hXQXR6SW1UOFNDZFhkMzNkXzZaV3hGSmFlYUI5RjNYaEFBUTNJc0x3bFNfYWVNZ2lWR05OZmNPbEUxSkZ1MnZJYk0yc0JyTGotbzdCNU1VYzNrNVRVRmZ3c3FLdEkyU2JXVldYZkFNczZHMXR6ZjhNeHBsRExaN1hlYnVneF9pYml3ZVJCbWV2ajk0ekZLblF3a1ZROGJOYXRFWWpxS3lQcE8z?oc=5",
-        "source": "Milwaukee Journal Sentinel",
-        "published": "2026-11-27T11:03:16+00:00"
-      },
       {
         "title": "Wisconsin Deer Donation Program helps fill food pantries",
         "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5FcG1mb3kzNlVUbGFlWE0ySy1VYklXNE1RdTVpa1dweWkyT2lEZm00T3V1UWI0Sk41TjRNeWl5N0ZOSUhheWRaR1l2T0tOQTdYaWRaZzVTZWptcVc3aHJPUjlDb3pzZjRuWHpyTGxQMTVMV3Y2aXZWQ1NR?oc=5",
@@ -2217,6 +2175,12 @@
         "published": "2026-11-19T08:00:00+00:00"
       },
       {
+        "title": "Young buck rescued from Wisconsin swimming pool",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSU1DLVIzNkRqa1BlMzVvRl9OWkh0Nld1ZWtpeWh2dmw2ZlZhY0cza2VSTzZkM05tYzY1a25Xb0FwQXRrODF1c29GbVVPRC1TNFU3R1hxYzdHTlJ0cWdJU2J3LUI1SkVRRDlGOURKMjdHRHBmZGxIR19HbmZGUGVNdi1SNjVKSV9VRXdVZk0xUWEwUQ?oc=5",
+        "source": "Yahoo",
+        "published": "2026-11-18T18:28:22+00:00"
+      },
+      {
         "title": "Oconto County Christmas Tree Grower Honored with Second Straight Selection for Wisconsin State Capitol",
         "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPd3dpVy1yeUJKcTVWMFNxSHlaTXZYQlJBMFplS1RMWXNGbEZLQnRqaEtWNnFMeTR1VDktN2dNemN1bXBnaTVGSzJtMlkzQ3UwaVM1X0U2YVJuUUZiU1l3QWpnYUN6RlNaUW4zWmwyYTJBR2tSX3dmWnZyMmQ1X2xRTXo4LXU0bjZITm1zN2lVYVR1Ym5QSFVnVWRBYWtHVFNHRHFpQTNrSG5Xdjk3MmRZQzNJWDh5OEFwRUpDMkxSeERFbDlINjdVOUxzRzk?oc=5",
         "source": "TCH Daily News",
@@ -2239,9 +2203,33 @@
         "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMFJISHNNSG54OTJGcDBhR3pUTWtHTDc5Sl8zaWM4cVFrUkZnbld6Q0VQSGlfMWJMYXQ0OG1GZEdzbjltYnVkUU5aSVd3MGJsbWVuMjlTZ0lYMEY0eGRUZGtRZXRUSXVGYXA4MTdzTDZZSTNNbmd0VzFNcERmNzZkeUtNaEZYdnVuX1JvWWlIbVdKTU0x?oc=5",
         "source": "Isthmus | Madison, Wisconsin",
         "published": "2026-11-16T18:05:00+00:00"
+      },
+      {
+        "title": "Wisconsin hunters can help fight food insecurity by donating harvested deer",
+        "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQOTE1X2FHNXdYeldmUDJ3eVpDZGJOLWZZVnBDWHE5dWVHUjh0TDg2THp1OEhwMVpja0M0V0pPSF9yVnVMa21FWDBmejlHbXFfNElucVJCSEQ5UUZkY3JWTFJNUURuZnVIb3JTRzhfLVBieFNJSnhjSHBYdGhRaTRNWkJIWWNwWFVfNXh4NXZLYlNjNzBOYzFxcndqejNpZ2FYYnpKemRKR3FwX21ZUkdyU1lSa0h2NTh4LWRvYU8yeG96NTdJWWd1QUhDSWVaVnF0UHBwcmFSTjluMVV0NFNyNFprRndwdU80MTdkUEFCMWQxRTJ4SWc?oc=5",
+        "source": "WQOW",
+        "published": "2026-11-16T08:00:00+00:00"
       }
     ],
     "Wyoming": [
+      {
+        "title": "Powder River Energy Foundation donates $30,000 to nonprofits in northeast Wyoming",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeHpicDZYY1ZTdGJlZ3RFeF82STF0WUs4aEtSRUw1LUNQNnVMeG1PaDRPTF9IWnVlX25mZXBkWFJLLXIwWEd1S21tdGhmZUNQLWJxYTJoSTQ5c212cE1valpZb3VoRW9SUDRFb1RPQTZZZWsyUDU2aFg4eXdkdmFyaW9qek9zNV9vREtjbUFKSVpuaEthV1ZEcHZ5bw?oc=5",
+        "source": "Gillette News Record",
+        "published": "2026-11-21T13:00:00+00:00"
+      },
+      {
+        "title": "A Wyoming thrift store received an old red book among donations; staff found a 1904 police docket listing",
+        "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxON0d6VHpXci1ZMzhhM01Oa0J0Sm5xcWRrYWZNa3NoMVJFQ09TSFdWZzRGWUx3ZjJTQ0d6ckRubDBaXzNnaGtjUDFLbmxjc3MwUk9MZjdqeF8zekItRGtjS0tEdjhWbl9VWG0tY0lhN3VkVFBPOTJCNkxxRTRaWlBKWm1GQVE0aDJfM3dyMUphVlpwRktHR2NRYzlBZkptRTBwWGhrbTB1ZjRRT3NrelZmYUVkZS1PcDJyaGxOakhkMnRubTZEV0s4NjlyaURIWHVKR3ZydUc2NmhDWGxoWWVXR3VrWjI2N2s3aGdsRFZRTlJxY2ZETHpMeG9JMkVpNzJoYlYxNXFpbDNPY1BnSDJhN0xFbk9DNEtCMnpoUDdDQzZRSm5ObUpnYnVRVDlXUnlkNDhzcERrSWQ3Q0pMRHM1Y1FTN1Q2Vnc2dDc2RzZ2X092aW5uMURn0gHcAkFVX3lxTE9OSEZMaFBRUU4zNXpSRlhZZHpnZEFHdmNHalRXcUZJUUVPNzNNcDNQU2o0SzFqUUZlNnZ4TGhiQmRhOVNZVlhlNWRnRmdyVUdmN0ZiUFNMcndIUWNMcDJ5akZRWHU4dUxEZGk5djI4akF3SWNHTHdJMXAyVUZhUGMzWThHbmgwbnV2blZQdk1iSjFqaUtrY0l1MERtN2tXNUIzRUY5bnlqWlVjTVdoc1o3aThGbEZlbHhWTFVNZXBFb2dTYzNvVVBnQUZnMlV1ajN4Z3hpQ0Yyb1J3RWNjeEhzb0Z1WDRHeFBLVTFmRURkRmxZbnJ2T19SSmM0UHhpdEpHV2JwcFpOQlZtVm9aV01vQ2JwRUJJVDlsZ2xOb2lfZDdTNFZWMW1LZGxDc20zMDlPVUM0c0kySm5vbWg2UE54SjdweTZvZ3dVeXJIemluWDdvZUZFNU5IU0tETQ?oc=5",
+        "source": "The Economic Times",
+        "published": "2026-11-20T09:30:00+00:00"
+      },
+      {
+        "title": "Wyoming Trucks Celebrates 26 Years in Business with Anniversary Sale and Customer Appreciation Event",
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMXdOM1NHTDU1c09tYUZVRGF5dDdfc3kzaXN2VzVtNDhxS1RxSGJ2UzctWE5uNlp2OGtScEEyV29ZMUdBU3I2SDN0LVA3MTBFWlJMVVVhQnJFXzBQc1VkUWJDcWJsV2RkTkh0cmtjOTFLSzlWTDV0U1pENm0wYk13N01IUHZwRGpDaklFSDJZRVN6V0wySmFFaUJtLVA1X3BsRTZraW10TVpxZVRiTDdiQ2FVMGFlNTRJV1hyOFFBYkJZSzBRYWs0Q2ZKSQ?oc=5",
+        "source": "SweetwaterNOW",
+        "published": "2026-11-18T08:00:00+00:00"
+      },
       {
         "title": "UW’s Wyoming Infrared Observatory Celebrates 50 Years",
         "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNFRGdVZiY0hRUUNJbWpiVVhlYzc4Uk9kSW56LXJ5bXh6VmlTRzdwVW9veVhBTDRsZWlGdXk4ZWtkRHlfLWl1aEl5UFVIdklfal91SlNoN3lsTkk0aW54dlVlMnl5Y1ZKMVpHemc4d1ptQ0F0NGlveUkxTThrN0JPMC1KZXFXeXk3SG1tZXJPd1BaYVdsRWc?oc=5",
