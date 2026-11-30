@@ -1,0 +1,211 @@
+"""
+fetch_news.py - collects positive news headlines from RSS feeds and saves news.json.
+
+Run it with: python fetch_news.py
+It only uses Python's built-in tools, so nothing to install.
+It saves headline + link + source only (no article text).
+"""
+
+import html
+import json
+import re
+import urllib.request
+import xml.etree.ElementTree as ET
+from datetime import datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime
+
+SOURCES = [
+    {"name": "Good News Network", "url": "https://www.goodnewsnetwork.org/feed/", "kind": "positive"},
+    {"name": "Positive News", "url": "https://www.positive.news/feed/", "kind": "positive"},
+    {"name": "Reasons to be Cheerful", "url": "https://reasonstobecheerful.world/feed/", "kind": "positive"},
+    {"name": "BBC News", "url": "https://feeds.bbci.co.uk/news/rss.xml", "kind": "general"},
+    {"name": "BBC World", "url": "https://feeds.bbci.co.uk/news/world/rss.xml", "kind": "general"},
+    {"name": "PBS NewsHour", "url": "https://www.pbs.org/newshour/feeds/rss/headlines", "kind": "general"},
+]
+
+MAX_AGE_DAYS = 7
+MAX_PER_SOURCE = 10
+MAX_TOTAL = 60
+OUTPUT_FILE = "news.json"
+
+POSITIVE_STEMS = [
+    "breakthrough", "celebrat", "rescu", "recover", "reunit", "volunteer",
+    "donat", "charit", "kindness", "generous", "inspir", "hopeful",
+    "milestone", "achiev", "triumph", "thriv", "flourish",
+    "restor", "reforest", "reviv", "innovat", "discover", "invent",
+    "renewable", "graduat", "reopen", "grateful", "gratitude", "heroic",
+    "improv", "cleanup", "pioneer",
+]
+
+POSITIVE_WORDS = [
+    "win", "wins", "won", "winning", "victory", "victories", "cure", "cures", "cured", "saved",
+    "saves", "hero", "heroes", "joy", "happy", "happiest", "smile",
+    "smiles", "proud", "award", "awarded", "honored", "honoured", "peace",
+    "ceasefire", "healed", "healing", "solar",
+    "boost", "boosts", "cheer", "friendship", "thanks",
+    "thank", "puppy", "puppies", "kitten", "kittens", "record-breaking",
+    "first-ever", "affordable", "cleaner", "greener", "healthier",
+    "wedding", "reunion",
+]
+
+NEGATIVE_STEMS = ["massacre", "tortur", "kidnap", "evacuat", "terror", "tragic", "tragedy", "disaster"]
+NEGATIVE_WORDS = [
+    "kill", "kills", "killed", "murder", "murdered", "shooting", "shot",
+    "stabbing", "attack", "attacks", "bomb", "bombing", "war", "airstrike",
+    "crash", "crisis", "scandal", "arrest", "arrested", "charged", "indicted",
+    "convicted", "lawsuit", "sues", "collapse", "explosion", "fire",
+    "wildfire", "threat", "threatens", "warns", "fears", "layoffs",
+    "recession", "hostage", "hostages", "assault", "flood", "floods",
+    "earthquake", "hurricane", "storm", "missing", "body", "shutdown",
+]
+
+REVERSIBLE_WORDS = [
+    "dead", "death", "deaths", "dies", "died", "victim", "victims",
+    "injured", "injury", "injuries", "outbreak", "famine", "scam", "fraud",
+    "abuse", "trafficking", "cancer", "toll", "crime", "poverty", "pollution",
+]
+
+REVERSAL_WORDS = [
+    "fall", "falls", "fell", "drop", "drops", "dropped", "decline", "declines",
+    "declined", "lowest", "low", "cut", "cuts", "reduced", "reduce", "down",
+    "ends", "ended", "stops", "stopped", "survive", "survives", "survived",
+    "beats", "beat", "defeat", "defeats", "eradicated", "eliminated",
+]
+
+
+def _make_pattern(stems, words):
+    parts = [r"\b" + re.escape(s) + r"\w*" for s in stems]
+    parts += [r"\b" + re.escape(w) + r"\b" for w in words]
+    return re.compile("|".join(parts), re.IGNORECASE)
+
+
+POSITIVE_RE = _make_pattern(POSITIVE_STEMS, POSITIVE_WORDS)
+NEGATIVE_RE = _make_pattern(NEGATIVE_STEMS, NEGATIVE_WORDS)
+REVERSIBLE_RE = _make_pattern([], REVERSIBLE_WORDS)
+REVERSAL_RE = _make_pattern([], REVERSAL_WORDS)
+
+
+def is_positive(title):
+    """True if a headline looks like good news."""
+    if NEGATIVE_RE.search(title):
+        return False
+    if REVERSIBLE_RE.search(title):
+        return bool(REVERSAL_RE.search(title))
+    return bool(POSITIVE_RE.search(title))
+
+
+ATOM = "{http://www.w3.org/2005/Atom}"
+
+
+def fetch(url):
+    """Download a feed. Returns bytes, or None if it fails."""
+    request = urllib.request.Request(url, headers={"User-Agent": "GoodNewsDaily/0.1"})
+    try:
+        with urllib.request.urlopen(request, timeout=15) as response:
+            return response.read()
+    except Exception as error:
+        print(f"  could not fetch {url}: {error}")
+        return None
+
+
+def parse_date(text):
+    """Turn a feed date into a datetime, or None if it can't be read."""
+    if not text:
+        return None
+    try:
+        date = parsedate_to_datetime(text)
+    except (TypeError, ValueError):
+        try:
+            date = datetime.fromisoformat(text.replace("Z", "+00:00"))
+        except ValueError:
+            return None
+    if date.tzinfo is None:
+        date = date.replace(tzinfo=timezone.utc)
+    return date
+
+
+def child_text(element, *names):
+    for name in names:
+        found = element.find(name)
+        if found is not None and found.text:
+            return found.text.strip()
+    return ""
+
+
+def read_feed(data):
+    """Return a list of (title, link, date) from an RSS or Atom feed."""
+    root = ET.fromstring(data)
+    stories = []
+
+    for item in root.iter("item"):
+        title = child_text(item, "title")
+        link = child_text(item, "link")
+        date = parse_date(child_text(item, "pubDate"))
+        stories.append((title, link, date))
+
+    for entry in root.iter(ATOM + "entry"):
+        title = child_text(entry, ATOM + "title")
+        link_tag = entry.find(ATOM + "link")
+        link = link_tag.get("href", "") if link_tag is not None else ""
+        date = parse_date(child_text(entry, ATOM + "published", ATOM + "updated"))
+        stories.append((title, link, date))
+
+    return stories
+
+
+def normalize(title):
+    """Lowercase letters/numbers only, used to spot duplicates."""
+    return re.sub(r"[^a-z0-9]+", " ", title.lower()).strip()
+
+
+def main():
+    cutoff = datetime.now(timezone.utc) - timedelta(days=MAX_AGE_DAYS)
+    seen = set()
+    results = []
+
+    for source in SOURCES:
+        print(f"Reading {source['name']}...")
+        data = fetch(source["url"])
+        if data is None:
+            continue
+        try:
+            stories = read_feed(data)
+        except ET.ParseError:
+            print("  feed could not be read, skipping")
+            continue
+
+        kept = 0
+        for title, link, date in stories:
+            title = html.unescape(title)
+            if not title or not link.startswith("https://"):
+                continue
+            if date and date < cutoff:
+                continue
+            if source["kind"] == "general" and not is_positive(title):
+                continue
+            key = normalize(title)
+            if key in seen:
+                continue
+            seen.add(key)
+            results.append({
+                "title": title,
+                "link": link,
+                "source": source["name"],
+                "published": date.isoformat() if date else None,
+            })
+            kept += 1
+            if kept >= MAX_PER_SOURCE:
+                break
+        print(f"  kept {kept} stories")
+
+    results.sort(key=lambda s: s["published"] or "", reverse=True)
+    results = results[:MAX_TOTAL]
+
+    output = {"updated": datetime.now(timezone.utc).isoformat(), "stories": results}
+    with open(OUTPUT_FILE, "w", encoding="utf-8") as file:
+        json.dump(output, file, indent=2, ensure_ascii=False)
+    print(f"Saved {len(results)} stories to {OUTPUT_FILE}")
+
+
+if __name__ == "__main__":
+    main()
