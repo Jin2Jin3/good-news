@@ -22,7 +22,13 @@ main{max-width:680px;margin:0 auto;padding:28px 18px 56px}
 h1{font-family:var(--head);font-weight:800;font-size:clamp(2rem,8vw,3rem);line-height:1.05;margin:0 0 6px;letter-spacing:-.02em}
 .date{color:var(--muted);margin:0 0 22px}
 a{color:inherit}
-a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+a:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.tabs{display:flex;gap:8px;margin-bottom:14px}
+.tabs button{font:inherit;font-weight:600;padding:9px 18px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
+.tabs button[aria-pressed="true"]{background:var(--sun);color:var(--sun-ink);border-color:var(--sun)}
+.place{margin:0 0 14px}
+.place label{margin-right:8px;color:var(--muted)}
+.place select{font:inherit;padding:8px 10px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--ink);max-width:100%}
 .lead{background:var(--sun);color:var(--sun-ink);border-radius:18px;padding:24px 22px;margin-bottom:8px}
 .lead h2{font-family:var(--head);font-size:clamp(1.4rem,6vw,1.9rem);line-height:1.2;margin:0 0 8px}
 .story{padding:16px 2px;border-bottom:1px solid var(--line)}
@@ -37,14 +43,28 @@ footer{margin-top:26px;color:var(--muted);font-size:.85rem}
 <main>
   <h1>Good News Daily</h1>
   <p class="date" id="date"></p>
+
+  <div class="tabs" role="group" aria-label="News area">
+    <button id="tab-global" aria-pressed="true">Global</button>
+    <button id="tab-local" aria-pressed="false">My state</button>
+  </div>
+
+  <div class="place" id="place" hidden>
+    <label for="state">Your state</label>
+    <select id="state"><option value="">Choose a state</option></select>
+  </div>
+
   <div id="list" aria-live="polite"><p class="msg">Loading today's good news...</p></div>
   <footer id="foot"></footer>
 </main>
 
 <script>
-const list = document.getElementById("list");
-document.getElementById("date").textContent =
+const $ = id => document.getElementById(id);
+const list = $("list"), foot = $("foot");
+$("date").textContent =
   new Date().toLocaleDateString(undefined, {weekday:"long", month:"long", day:"numeric"});
+
+let globalData = null, localData = null;
 
 function el(tag, cls, text){
   const e = document.createElement(tag);
@@ -66,20 +86,74 @@ function card(story, isLead){
   return box;
 }
 
+function showStories(stories, emptyText){
+  list.textContent = "";
+  if (!stories.length) { list.appendChild(el("p", "msg", emptyText)); return; }
+  stories.forEach((s, i) => list.appendChild(card(s, i === 0)));
+}
+
+function setUpdated(iso){
+  foot.textContent = iso ? "Updated " + new Date(iso).toLocaleString() : "";
+}
+
+function showGlobal(){
+  $("place").hidden = true;
+  if (!globalData) { list.textContent = "Loading..."; return; }
+  showStories(globalData.stories || [], "No stories yet today. Check back soon.");
+  setUpdated(globalData.updated);
+}
+
+function showLocal(){
+  $("place").hidden = false;
+  const state = $("state").value;
+  if (!localData) { list.textContent = "Loading state news..."; return; }
+  if (!state) {
+    list.textContent = "";
+    list.appendChild(el("p", "msg", "Choose your state to see its good news."));
+    return;
+  }
+  showStories((localData.states || {})[state] || [],
+    "No positive stories found for " + state + " this week. Check back tomorrow.");
+  setUpdated(localData.updated);
+}
+
+function setMode(mode){
+  $("tab-global").setAttribute("aria-pressed", mode === "global");
+  $("tab-local").setAttribute("aria-pressed", mode === "local");
+  if (mode === "global") { showGlobal(); return; }
+  if (localData) { showLocal(); return; }
+  showLocal();
+  fetch("local.json")
+    .then(r => { if (!r.ok) throw new Error("not found"); return r.json(); })
+    .then(data => {
+      localData = data;
+      Object.keys(data.states || {}).forEach(name => {
+        const o = el("option", "", name); o.value = name; $("state").appendChild(o);
+      });
+      try {
+        const saved = localStorage.getItem("gnd-state");
+        if (saved && data.states[saved]) $("state").value = saved;
+      } catch (e) {}
+      if ($("tab-local").getAttribute("aria-pressed") === "true") showLocal();
+    })
+    .catch(() => {
+      list.textContent = "";
+      list.appendChild(el("p", "msg", "State news isn't available yet. Try again after the next daily update."));
+    });
+}
+
+$("tab-global").onclick = () => setMode("global");
+$("tab-local").onclick = () => setMode("local");
+$("state").onchange = () => {
+  try { localStorage.setItem("gnd-state", $("state").value); } catch (e) {}
+  showLocal();
+};
+
 fetch("news.json")
   .then(r => { if (!r.ok) throw new Error("not found"); return r.json(); })
   .then(data => {
-    const stories = data.stories || [];
-    list.textContent = "";
-    if (!stories.length) {
-      list.appendChild(el("p", "msg", "No stories yet today. Check back soon."));
-      return;
-    }
-    stories.forEach((s, i) => list.appendChild(card(s, i === 0)));
-    if (data.updated) {
-      document.getElementById("foot").textContent =
-        "Updated " + new Date(data.updated).toLocaleString();
-    }
+    globalData = data;
+    if ($("tab-global").getAttribute("aria-pressed") === "true") showGlobal();
   })
   .catch(() => {
     list.textContent = "";

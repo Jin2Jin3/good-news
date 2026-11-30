@@ -1,31 +1,33 @@
 name: Daily news
- 
+
 on:
   schedule:
     - cron: "0 11 * * *"   # every day at 11:00 UTC
   workflow_dispatch:        # lets you run it by hand from the Actions tab
- 
+
 permissions:
   contents: write
- 
+
 jobs:
   fetch:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
- 
+
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
- 
+
       - name: Fetch positive news
         run: python fetch_news.py
- 
-      - name: Save news.json
+
+      - name: Fetch state news
+        run: python fetch_local.py
+
+      - name: Save news files
         run: |
           git config user.name "news-bot"
           git config user.email "news-bot@users.noreply.github.com"
-          git add news.json
+          git add news.json local.json
           git diff --staged --quiet || git commit -m "Update news"
           git push
- 
