@@ -1,6 +1,96 @@
 {
-  "updated": "2026-12-24T11:40:44.347386+00:00",
+  "updated": "2026-12-25T11:35:48.677563+00:00",
   "stories": [
+    {
+      "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+      "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-25T09:57:25+00:00"
+    },
+    {
+      "title": "Good News in History, December 25",
+      "link": "https://www.goodnewsnetwork.org/events061225/",
+      "source": "Good News Network",
+      "published": "2026-12-25T08:00:00+00:00"
+    },
+    {
+      "title": "'We're on constant combat alert': Unease near front line as ceasefire begins",
+      "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-24T20:56:02+00:00"
+    },
+    {
+      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+      "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published": "2026-12-24T20:56:02+00:00"
+    },
+    {
+      "title": "Green-Thumbed Coder Builds App for Locating Nearby Ancient Trees That Are ‘Worth a Detour’",
+      "link": "https://www.goodnewsnetwork.org/green-thumbed-coder-builds-app-for-locating-nearby-ancient-trees-that-are-worth-a-detour/",
+      "source": "Good News Network",
+      "published": "2026-12-24T20:00:59+00:00"
+    },
+    {
+      "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
+      "link": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published": "2026-12-24T19:53:56+00:00"
+    },
+    {
+      "title": "New book explores why 'Joy Is a Risk Worth Taking,' even in difficult times",
+      "link": "https://www.pbs.org/newshour/show/new-book-explores-why-joy-is-a-risk-worth-taking-even-in-difficult-times",
+      "source": "PBS NewsHour",
+      "published": "2026-12-24T18:35:20-05:00"
+    },
+    {
+      "title": "'It's so nice to see them smile' - the staff making Christmas special for children in hospital",
+      "link": "https://www.bbc.co.uk/news/articles/c3grry28wkkzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Health",
+      "published": "2026-12-24T17:34:32+00:00"
+    },
+    {
+      "title": "Judge orders ICE to restore detainee locations after immigrants vanished from online tracker",
+      "link": "https://www.pbs.org/newshour/nation/judge-orders-ice-to-restore-detainee-locations-after-immigrants-vanished-from-online-tracker",
+      "source": "PBS NewsHour",
+      "published": "2026-12-24T17:00:47-05:00"
+    },
+    {
+      "title": "Seoul Sees Return of Eurasian Otters After 30 Years of Absence in the Han River",
+      "link": "https://www.goodnewsnetwork.org/seoul-sees-return-of-eurasian-otters-after-30-years-of-absence-in-the-han-river/",
+      "source": "Good News Network",
+      "published": "2026-12-24T16:30:59+00:00"
+    },
+    {
+      "title": "Three Inmates Rush Into Burning Home to Rescue 2 Children and Their Grandmother",
+      "link": "https://www.goodnewsnetwork.org/kentucky-inmates-rescue-children-grandmother-burning-home/",
+      "source": "Good News Network",
+      "published": "2026-12-24T15:00:26+00:00"
+    },
+    {
+      "title": "Twins Born at 23 Weeks Spend First Christmas Together After 509 Days in the NICU",
+      "link": "https://www.goodnewsnetwork.org/nicu-twins-first-christmas/",
+      "source": "Good News Network",
+      "published": "2026-12-24T13:00:09+00:00"
+    },
+    {
+      "title": "Russia and Ukraine accuse each other of violating 2-day Christmas ceasefire",
+      "link": "https://www.pbs.org/newshour/world/russia-and-ukraine-accuse-each-other-of-violating-2-day-christmas-ceasefire",
+      "source": "PBS NewsHour",
+      "published": "2026-12-24T11:45:08-05:00"
+    },
+    {
+      "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+      "link": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+      "source": "NPR",
+      "published": "2026-12-24T09:40:34-05:00"
+    },
+    {
+      "title": "Stranger Rents Home for 12-Year-Old Girl Paralyzed in Accident So Her Family Can Be Together for Christmas",
+      "link": "https://www.sunnyskyz.com/good-news/6384/Stranger-Rents-Home-for-12-Year-Old-Girl-Paralyzed-in-Accident-So-Her-Family-Can-Be-Together-for-Christmas",
+      "source": "Sunny Skyz",
+      "published": "2026-12-24T08:00:00-05:00"
+    },
     {
       "title": "Good News in History, December 24",
       "link": "https://www.goodnewsnetwork.org/events061224/",
@@ -8,16 +98,22 @@
       "published": "2026-12-24T08:00:00+00:00"
     },
     {
-      "title": "'Isolating' but 'hopeful': Making the most of Christmas without a job",
-      "link": "https://www.bbc.co.uk/news/articles/cr62p6vgvjyxo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-24T07:51:44+00:00"
-    },
-    {
       "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
       "link": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
       "source": "NPR",
       "published": "2026-12-24T06:30:18-05:00"
+    },
+    {
+      "title": "Scientists discover a surprisingly human trait in baboons",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
+      "source": "ScienceDaily",
+      "published": "2026-12-24T05:24:55-05:00"
+    },
+    {
+      "title": "Stanford scientists discover a surprising way to reverse memory loss through the gut",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261218221310.htm",
+      "source": "ScienceDaily",
+      "published": "2026-12-24T00:33:48-05:00"
     },
     {
       "title": "Thailand’s bigger rooftop solar subsidy could make small systems free",
@@ -56,12 +152,6 @@
       "published": "2026-12-23T16:00:04+00:00"
     },
     {
-      "title": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
-      "link": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "published": "2026-12-23T14:08:12+00:00"
-    },
-    {
       "title": "102-Year-Old ‘Mimmie’ Has Hand-Stitched About 129 Christmas Ornaments for Her 9 Great-Grandchildren",
       "link": "https://www.goodnewsnetwork.org/102-year-old-mimmie-129-christmas-ornaments-great-grandchildren/",
       "source": "Good News Network",
@@ -72,12 +162,6 @@
       "link": "https://www.goodnewsnetwork.org/largest-wind-farm-in-the-world-starts-powering-1-million-uk-homes/",
       "source": "Good News Network",
       "published": "2026-12-23T12:30:38+00:00"
-    },
-    {
-      "title": "Family donates 19ft Christmas tree to cathedral in memory of mum",
-      "link": "https://www.bbc.co.uk/news/articles/cwp99rpeee17o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Health",
-      "published": "2026-12-23T12:02:03+00:00"
     },
     {
       "title": "Reasons to be Cheerful’s 2026 Annual Report",
@@ -96,12 +180,6 @@
       "link": "https://www.goodnewsnetwork.org/events061223/",
       "source": "Good News Network",
       "published": "2026-12-23T08:00:00+00:00"
-    },
-    {
-      "title": "SpaceX completes first full recovery of Starship rocket",
-      "link": "https://www.bbc.co.uk/news/videos/cqe88v2gn5nmo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "published": "2026-12-23T01:19:18+00:00"
     },
     {
       "title": "Old mice regained youthful bone-building cells after three months of this treatment",
@@ -152,18 +230,6 @@
       "published": "2026-12-22T14:00:55+00:00"
     },
     {
-      "title": "Three Fifth Graders Raise More Than $4,500 for Their Teacher After Her Husband’s Brain Cancer Diagnosis",
-      "link": "https://www.goodnewsnetwork.org/utah-fifth-graders-hot-chocolate-stand-teacher/",
-      "source": "Good News Network",
-      "published": "2026-12-22T13:30:33+00:00"
-    },
-    {
-      "title": "New York Becomes Second US City to Ban Surveillance Pricing",
-      "link": "https://www.goodnewsnetwork.org/new-york-becomes-second-us-city-to-ban-surveillance-pricing/",
-      "source": "Good News Network",
-      "published": "2026-12-22T12:00:45+00:00"
-    },
-    {
       "title": "'Extraordinary response' as charity raises £13m to save historic estate",
       "link": "https://www.bbc.co.uk/news/articles/c85yy395w999o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Science",
@@ -182,22 +248,10 @@
       "published": "2026-12-22T08:00:00-05:00"
     },
     {
-      "title": "Good News in History, December 22",
-      "link": "https://www.goodnewsnetwork.org/events061222/",
-      "source": "Good News Network",
-      "published": "2026-12-22T08:00:00+00:00"
-    },
-    {
       "title": "Ancient forests swallowed by the ocean have become thriving underwater reefs",
       "link": "https://www.sciencedaily.com/releases/2026/12/261212075351.htm",
       "source": "ScienceDaily",
       "published": "2026-12-22T06:51:55-05:00"
-    },
-    {
-      "title": "Seven of the biggest scientific discoveries this year - and an exclusive reveal",
-      "link": "https://www.bbc.co.uk/news/articles/cwlym70y08n7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "published": "2026-12-22T01:03:42+00:00"
     },
     {
       "title": "The science of surviving holiday sleep loss, from 10-minute naps to brisk walks",
@@ -212,22 +266,16 @@
       "published": "2026-12-22T00:00:31+00:00"
     },
     {
+      "title": "Famous fans celebrate 50 years of Aardman's animation magic",
+      "link": "https://www.bbc.co.uk/iplayer/episode/m0033hjn?at_mid=lFkHAWY4c2&at_campaign=Cracking_Job_Gromit_Aardman_at_50&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033hjn&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Cracking_Job_Gromit_Aardman_at_50&at_bbc_team=BBC",
+      "source": "BBC News",
+      "published": "2026-12-21T22:01:00+00:00"
+    },
+    {
       "title": "A potluck brought 500 New Yorkers together around one table. Now more than 80,000 neighbors have taken part",
       "link": "https://www.goodgoodgood.co/articles/the-longest-table-community-potluck-nonprofit",
       "source": "Good Good Good",
       "published": "2026-12-21T20:32:00+00:00"
-    },
-    {
-      "title": "Solar Panels Power Ohio Water Treatment Plant While Floating on its Reservoir",
-      "link": "https://www.goodnewsnetwork.org/solar-panels-power-ohio-water-treatment-plant-while-floating-on-its-reservoir/",
-      "source": "Good News Network",
-      "published": "2026-12-21T19:30:28+00:00"
-    },
-    {
-      "title": "Singing Amazon Driver Receives More than $5,000 After Viral Video",
-      "link": "https://www.goodnewsnetwork.org/singing-amazon-driver-amos-jackson-5170-christmas-surprise/",
-      "source": "Good News Network",
-      "published": "2026-12-21T16:40:35+00:00"
     },
     {
       "title": "Scientists discover a bizarre worm that deletes 61% of its own DNA",
@@ -302,46 +350,10 @@
       "published": "2026-12-18T16:30:35+00:00"
     },
     {
-      "title": "The Traveling Museum of Palestinian Nature",
-      "link": "https://reasonstobecheerful.world/traveling-museum-of-palestinian-nature/",
-      "source": "Reasons to be Cheerful",
-      "published": "2026-12-18T08:00:27+00:00"
-    },
-    {
       "title": "Tennessee Fan Raises $21,000 to Fill Rival Teamand#039;s Childrenand#039;s Hospital With Christmas Gifts",
       "link": "https://www.sunnyskyz.com/good-news/6380/Tennessee-Fan-Raises-21-000-to-Fill-Rival-Teamand-039-s-Childrenand-039-s-Hospital-With-Christmas-Gifts",
       "source": "Sunny Skyz",
       "published": "2026-12-18T08:00:00-05:00"
-    },
-    {
-      "title": "UK students are pushing fossil fuel recruitment off campus",
-      "link": "https://www.optimistdaily.com/2026/12/uk-students-are-pushing-fossil-fuel-recruitment-off-campus/",
-      "source": "The Optimist Daily",
-      "published": "2026-12-18T00:00:51+00:00"
-    },
-    {
-      "title": "New study finds that nearly 84 million Americans volunteered last year — a 24-year high",
-      "link": "https://www.goodgoodgood.co/articles/new-study-points-of-light-volunteering-rates",
-      "source": "Good Good Good",
-      "published": "2026-12-17T20:28:00+00:00"
-    },
-    {
-      "title": "The largest salmon restoration project in history provided a ‘step-by-step’ guide for the future of conservation",
-      "link": "https://www.goodgoodgood.co/articles/undam-the-klamath-river-restoration-project",
-      "source": "Good Good Good",
-      "published": "2026-12-17T18:07:00+00:00"
-    },
-    {
-      "title": "Mother Dingo Leads Stranger To Her Trapped Puppy In The Australian Desert",
-      "link": "https://www.sunnyskyz.com/good-news/6379/Mother-Dingo-Leads-Stranger-To-Her-Trapped-Puppy-In-The-Australian-Desert",
-      "source": "Sunny Skyz",
-      "published": "2026-12-17T08:00:00-05:00"
-    },
-    {
-      "title": "Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm",
-      "source": "ScienceDaily",
-      "published": "2026-12-17T07:15:25-05:00"
     }
   ]
 }
