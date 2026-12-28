@@ -1,17 +1,89 @@
 {
-  "updated": "2026-12-27T11:33:24.514337+00:00",
+  "updated": "2026-12-28T11:42:14.182200+00:00",
   "stories": [
     {
-      "title": "Commanders keep play-off hopes alive as Bengals win",
-      "link": "https://www.bbc.co.uk/sport/american-football/articles/cjlyy29z0vexo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-27T10:44:03+00:00"
+      "title": "Good News in History, December 28",
+      "link": "https://www.goodnewsnetwork.org/events061228/",
+      "source": "Good News Network",
+      "published": "2026-12-28T08:00:00+00:00"
     },
     {
-      "title": "Rare The Hobbit book found in charity shop sells for £5,200",
-      "link": "https://www.bbc.co.uk/news/articles/c5n44x07mrx8o?at_medium=RSS&at_campaign=rss",
+      "title": "Lost your mojo? Take inspiration from these resolute humans we profiled in 2026",
+      "link": "https://www.npr.org/2026/12/28/g-s1-156764/inspiration-profiles-global-health",
+      "source": "NPR",
+      "published": "2026-12-28T05:00:00-05:00"
+    },
+    {
+      "title": "Serbia's student-led movement declares victory in presidential election",
+      "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
-      "published": "2026-12-27T09:59:54+00:00"
+      "published": "2026-12-28T03:10:33+00:00"
+    },
+    {
+      "title": "The Great Bubble Barrier: bubble curtains are intercepting 86 percent of river plastic",
+      "link": "https://www.optimistdaily.com/2026/12/the-great-bubble-barrier-bubble-curtains-are-intercepting-86-percent-of-river-plastic-2/",
+      "source": "The Optimist Daily",
+      "published": "2026-12-28T00:00:29+00:00"
+    },
+    {
+      "title": "How Niger restored 5 million hectares without planting a single tree",
+      "link": "https://www.optimistdaily.com/2026/12/how-niger-restored-5-million-hectares-without-planting-a-single-tree-2/",
+      "source": "The Optimist Daily",
+      "published": "2026-12-28T00:00:25+00:00"
+    },
+    {
+      "title": "China’s Great Green Wall turns Taklamakan desert into a growing carbon sink",
+      "link": "https://www.optimistdaily.com/2026/12/chinas-great-green-wall-turns-taklamakan-desert-into-a-growing-carbon-sink-2/",
+      "source": "The Optimist Daily",
+      "published": "2026-12-28T00:00:24+00:00"
+    },
+    {
+      "title": "Mexico’s desert ecosystem is healing months after bison reintroduction",
+      "link": "https://www.optimistdaily.com/2026/12/mexicos-desert-ecosystem-is-healing-months-after-bison-reintroduction-2/",
+      "source": "The Optimist Daily",
+      "published": "2026-12-28T00:00:17+00:00"
+    },
+    {
+      "title": "The Ocean Cleanup removed a record 25 million kilos of plastic in 2025 (and they’re just getting started)",
+      "link": "https://www.optimistdaily.com/2026/12/the-ocean-cleanup-removed-a-record-25-million-kilos-of-plastic-in-2025-and-theyre-just-getting-started-2/",
+      "source": "The Optimist Daily",
+      "published": "2026-12-28T00:00:05+00:00"
+    },
+    {
+      "title": "Greaves makes history with win to reach last 16",
+      "link": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-27T23:45:03+00:00"
+    },
+    {
+      "title": "Real-life Scenes of Love Actually: Families Reunite in Airport, Coming Home for Christmas",
+      "link": "https://www.goodnewsnetwork.org/real-life-scenes-of-love-actually-as-families-reunite-in-airport-home-for-christmas/",
+      "source": "Good News Network",
+      "published": "2026-12-27T23:04:42+00:00"
+    },
+    {
+      "title": "LA Collects 3.3 Bil. Gallons of Water During Recent Storms–Equal to 5,000 Olympic-sized Pools",
+      "link": "https://www.goodnewsnetwork.org/la-collects-3-bil-gallons-of-rainwater-during-storms/",
+      "source": "Good News Network",
+      "published": "2026-12-27T19:28:23+00:00"
+    },
+    {
+      "title": "Greeks Uncover Ancient Mosaic Floor in Hall Where Aristotle Taught, Made of Thousands of Pebbles",
+      "link": "https://www.goodnewsnetwork.org/greeks-uncover-ancient-mosaic-floor-in-hall-where-aristotle-taught/",
+      "source": "Good News Network",
+      "published": "2026-12-27T16:39:05+00:00"
+    },
+    {
+      "title": "Couple’s Back-Road Whim Leads Them to Save Motorists Crashed in a Frozen Lake",
+      "link": "https://www.goodnewsnetwork.org/couples-back-road-whim-leads-to-save-motorists-crashed-in-frozen-lake/",
+      "source": "Good News Network",
+      "published": "2026-12-27T12:21:32+00:00"
+    },
+    {
+      "title": "Serbia's student movement says its candidate Radomir Saicic won the presidential election",
+      "link": "https://www.pbs.org/newshour/world/serbia-votes-in-presidential-election-as-students-remove-parts-of-vucics-power-structure",
+      "source": "PBS NewsHour",
+      "published": "2026-12-27T11:10:01-05:00"
     },
     {
       "title": "Good News in History, December 27",
@@ -74,12 +146,6 @@
       "published": "2026-12-26T07:50:01-05:00"
     },
     {
-      "title": "Rescuers search for survivors after deadly Ecuador landslides",
-      "link": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "published": "2026-12-26T03:50:18+00:00"
-    },
-    {
       "title": "Scientists accidentally discover a 100-million-year-old flower hidden inside a rock",
       "link": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm",
       "source": "ScienceDaily",
@@ -110,52 +176,16 @@
       "published": "2026-12-25T13:00:43+00:00"
     },
     {
-      "title": "Good News in History, December 25",
-      "link": "https://www.goodnewsnetwork.org/events061225/",
-      "source": "Good News Network",
-      "published": "2026-12-25T08:00:00+00:00"
-    },
-    {
-      "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
-      "link": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "published": "2026-12-24T19:53:56+00:00"
-    },
-    {
       "title": "'It's so nice to see them smile' - the staff making Christmas special for children in hospital",
       "link": "https://www.bbc.co.uk/news/articles/c3grry28wkkzo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Health",
       "published": "2026-12-24T17:34:32+00:00"
     },
     {
-      "title": "Seoul Sees Return of Eurasian Otters After 30 Years of Absence in the Han River",
-      "link": "https://www.goodnewsnetwork.org/seoul-sees-return-of-eurasian-otters-after-30-years-of-absence-in-the-han-river/",
-      "source": "Good News Network",
-      "published": "2026-12-24T16:30:59+00:00"
-    },
-    {
-      "title": "Three Inmates Rush Into Burning Home to Rescue 2 Children and Their Grandmother",
-      "link": "https://www.goodnewsnetwork.org/kentucky-inmates-rescue-children-grandmother-burning-home/",
-      "source": "Good News Network",
-      "published": "2026-12-24T15:00:26+00:00"
-    },
-    {
-      "title": "Twins Born at 23 Weeks Spend First Christmas Together After 509 Days in the NICU",
-      "link": "https://www.goodnewsnetwork.org/nicu-twins-first-christmas/",
-      "source": "Good News Network",
-      "published": "2026-12-24T13:00:09+00:00"
-    },
-    {
       "title": "Stranger Rents Home for 12-Year-Old Girl Paralyzed in Accident So Her Family Can Be Together for Christmas",
       "link": "https://www.sunnyskyz.com/good-news/6384/Stranger-Rents-Home-for-12-Year-Old-Girl-Paralyzed-in-Accident-So-Her-Family-Can-Be-Together-for-Christmas",
       "source": "Sunny Skyz",
       "published": "2026-12-24T08:00:00-05:00"
-    },
-    {
-      "title": "Good News in History, December 24",
-      "link": "https://www.goodnewsnetwork.org/events061224/",
-      "source": "Good News Network",
-      "published": "2026-12-24T08:00:00+00:00"
     },
     {
       "title": "Scientists discover a surprisingly human trait in baboons",
@@ -242,12 +272,6 @@
       "published": "2026-12-22T00:00:33+00:00"
     },
     {
-      "title": "This food packaging breaks down like an orange peel, and it’s made from seaweed",
-      "link": "https://www.optimistdaily.com/2026/12/this-food-packaging-breaks-down-like-an-orange-peel-and-its-made-from-seaweed/",
-      "source": "The Optimist Daily",
-      "published": "2026-12-22T00:00:31+00:00"
-    },
-    {
       "title": "Famous fans celebrate 50 years of Aardman's animation magic",
       "link": "https://www.bbc.co.uk/iplayer/episode/m0033hjn?at_mid=lFkHAWY4c2&at_campaign=Cracking_Job_Gromit_Aardman_at_50&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033hjn&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Cracking_Job_Gromit_Aardman_at_50&at_bbc_team=BBC",
       "source": "BBC News",
@@ -266,46 +290,10 @@
       "published": "2026-12-21T08:00:53-05:00"
     },
     {
-      "title": "How Bogotá Took Back Its Streets With Paint and Plants",
-      "link": "https://reasonstobecheerful.world/bogota-barrios-vitales/",
-      "source": "Reasons to be Cheerful",
-      "published": "2026-12-21T08:00:20+00:00"
-    },
-    {
       "title": "Three Kentucky Inmates Rush Into Burning Home to Save Grandmother and Two Young Children",
       "link": "https://www.sunnyskyz.com/good-news/6381/Three-Kentucky-Inmates-Rush-Into-Burning-Home-to-Save-Grandmother-and-Two-Young-Children",
       "source": "Sunny Skyz",
       "published": "2026-12-21T08:00:00-05:00"
-    },
-    {
-      "title": "Australian great-grandmother conquers Everest Base Camp at 81",
-      "link": "https://www.thegoodnewsmovement.com/australian-great-grandmother-conquers-everest-base-camp-at-81/?utm_source=rss&utm_medium=rss&utm_campaign=australian-great-grandmother-conquers-everest-base-camp-at-81",
-      "source": "The Good News Movement",
-      "published": "2026-12-21T06:33:44+00:00"
-    },
-    {
-      "title": "Host gifts, decoded: gifts to bring and gifts to ditch this season",
-      "link": "https://www.optimistdaily.com/2026/12/host-gifts-decoded-gifts-to-bring-and-gifts-to-ditch-this-season/",
-      "source": "The Optimist Daily",
-      "published": "2026-12-21T00:00:58+00:00"
-    },
-    {
-      "title": "Why surgical trainees could soon practice on 3D-printed body parts",
-      "link": "https://www.optimistdaily.com/2026/12/why-surgical-trainees-could-soon-practice-on-3d-printed-body-parts/",
-      "source": "The Optimist Daily",
-      "published": "2026-12-21T00:00:03+00:00"
-    },
-    {
-      "title": "Scientists discover a better way to make materials glow in the dark",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261218015834.htm",
-      "source": "ScienceDaily",
-      "published": "2026-12-20T23:01:18-05:00"
-    },
-    {
-      "title": "Scientists discover a hidden weakness in “forever chemicals”",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261218015830.htm",
-      "source": "ScienceDaily",
-      "published": "2026-12-20T07:30:54-05:00"
     }
   ]
 }
